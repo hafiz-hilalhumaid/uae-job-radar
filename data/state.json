@@ -1870,7 +1870,7 @@
    "seeded": true
   },
   "workable:adia": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/adia",
    "seeded": true
   },
@@ -1883,12 +1883,12 @@
    "seeded": true
   },
   "workable:ahsproperties": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/ahsproperties",
    "seeded": true
   },
   "workable:al-jomaih-energy-and-water": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/al-jomaih-energy-and-water",
+   "fails": 0,
    "seeded": true
   },
   "workable:alex-staff-agency-careers": {
@@ -1896,7 +1896,7 @@
    "seeded": true
   },
   "workable:apt-resources": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/apt-resources",
    "seeded": true
   },
@@ -1921,12 +1921,12 @@
    "seeded": true
   },
   "workable:beond": {
-   "fails": 2,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/beond",
+   "fails": 0,
    "seeded": true
   },
   "workable:blacklinesafety": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/blacklinesafety",
    "seeded": true
   },
   "workable:blackstone-eit-2": {
@@ -2358,12 +2358,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 366,
+   "fails": 367,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -7976,6 +7976,7 @@
   "ashby:Airwallex:4b470f84-dab8-494d-8565-2de6a0ab8355": "2026-11-13T00:19:54+00:00",
   "ashby:Airwallex:4c2b2ec8-91ae-4579-bd9d-72dc381a0f2a": "2026-11-09T21:37:36+00:00",
   "ashby:Airwallex:4d814cd4-d55d-405b-a9c1-5f2faaeb55d3": "2026-11-04T19:37:38+00:00",
+  "ashby:Airwallex:4dd7b61b-bb2a-4163-95cb-7a63cd5cc70d": "2026-11-29T22:37:35+00:00",
   "ashby:Airwallex:4e664854-06c6-41ef-a66b-7cbd7c67c534": "2026-11-13T00:19:54+00:00",
   "ashby:Airwallex:5031c6ab-8fd3-4b2f-8c1d-4271e85075b0": "2026-11-13T00:19:54+00:00",
   "ashby:Airwallex:504dbff2-2557-4570-b6bb-c92fc136816b": "2026-11-13T00:19:54+00:00",
@@ -8357,6 +8358,7 @@
   "ashby:Airwallex:efb5bfb6-a623-483f-94a1-cba1cfc4e207": "2026-11-13T00:19:54+00:00",
   "ashby:Airwallex:f0e85c9a-19bc-4219-85a8-364d5e6b695d": "2026-11-13T00:19:54+00:00",
   "ashby:Airwallex:f16a3b2c-2573-476d-9a48-67801f854839": "2026-10-31T06:37:33+00:00",
+  "ashby:Airwallex:f1940450-49c8-4423-87ed-a7684858be0a": "2026-11-29T22:37:35+00:00",
   "ashby:Airwallex:f217b125-5639-4e88-befd-7b070cc1b701": "2026-11-13T00:19:54+00:00",
   "ashby:Airwallex:f24a33dd-3fe3-460a-bc6c-6adc78fc90e7": "2026-11-13T00:19:54+00:00",
   "ashby:Airwallex:f30c261a-28e3-4d6f-b53d-155be22db05d": "2026-11-13T00:19:54+00:00",
@@ -11813,6 +11815,7 @@
   "ashby:airwallex:4b470f84-dab8-494d-8565-2de6a0ab8355": "2026-11-13T00:19:54+00:00",
   "ashby:airwallex:4c2b2ec8-91ae-4579-bd9d-72dc381a0f2a": "2026-11-09T21:37:36+00:00",
   "ashby:airwallex:4d814cd4-d55d-405b-a9c1-5f2faaeb55d3": "2026-11-04T19:37:38+00:00",
+  "ashby:airwallex:4dd7b61b-bb2a-4163-95cb-7a63cd5cc70d": "2026-11-29T22:37:35+00:00",
   "ashby:airwallex:4e664854-06c6-41ef-a66b-7cbd7c67c534": "2026-11-13T00:19:54+00:00",
   "ashby:airwallex:5031c6ab-8fd3-4b2f-8c1d-4271e85075b0": "2026-11-13T00:19:54+00:00",
   "ashby:airwallex:504dbff2-2557-4570-b6bb-c92fc136816b": "2026-11-13T00:19:54+00:00",
@@ -12194,6 +12197,7 @@
   "ashby:airwallex:efb5bfb6-a623-483f-94a1-cba1cfc4e207": "2026-11-13T00:19:54+00:00",
   "ashby:airwallex:f0e85c9a-19bc-4219-85a8-364d5e6b695d": "2026-11-13T00:19:54+00:00",
   "ashby:airwallex:f16a3b2c-2573-476d-9a48-67801f854839": "2026-10-31T06:37:33+00:00",
+  "ashby:airwallex:f1940450-49c8-4423-87ed-a7684858be0a": "2026-11-29T22:37:35+00:00",
   "ashby:airwallex:f217b125-5639-4e88-befd-7b070cc1b701": "2026-11-13T00:19:54+00:00",
   "ashby:airwallex:f24a33dd-3fe3-460a-bc6c-6adc78fc90e7": "2026-11-13T00:19:54+00:00",
   "ashby:airwallex:f30c261a-28e3-4d6f-b53d-155be22db05d": "2026-11-13T00:19:54+00:00",
@@ -25149,7 +25153,6 @@
   "greenhouse:artefactlinkedin:8883361002": "2026-11-26T15:37:35+00:00",
   "greenhouse:artefactlinkedin:8883374002": "2026-11-26T16:37:33+00:00",
   "greenhouse:artefactlinkedin:8891211002": "2026-11-29T14:37:34+00:00",
-  "greenhouse:artefactlinkedin:8893475002": "2026-10-15T21:37:35+00:00",
   "greenhouse:artefactlinkedin:8899701002": "2026-10-19T10:37:35+00:00",
   "greenhouse:artefactlinkedin:8905041002": "2026-10-21T07:39:28+00:00",
   "greenhouse:artefactlinkedin:8911397002": "2026-10-23T15:37:38+00:00",
@@ -25796,6 +25799,7 @@
   "greenhouse:axon:7726388003": "2026-11-13T00:19:54+00:00",
   "greenhouse:axon:7726390003": "2026-11-13T00:19:54+00:00",
   "greenhouse:axon:7728075003": "2026-11-13T00:19:54+00:00",
+  "greenhouse:axon:7736203003": "2026-11-29T22:37:35+00:00",
   "greenhouse:axon:7742807003": "2026-11-13T00:19:54+00:00",
   "greenhouse:axon:7748612003": "2026-11-13T00:19:54+00:00",
   "greenhouse:axon:7748930003": "2026-11-13T00:19:54+00:00",
@@ -26370,6 +26374,7 @@
   "greenhouse:beyondtrust:8256255": "2026-11-21T23:37:15+00:00",
   "greenhouse:beyondtrust:8265515": "2026-11-09T17:37:33+00:00",
   "greenhouse:beyondtrust:8279053": "2026-10-19T17:37:41+00:00",
+  "greenhouse:beyondtrust:8279128": "2026-11-29T22:37:35+00:00",
   "greenhouse:beyondtrust:8279438": "2026-10-16T13:37:42+00:00",
   "greenhouse:beyondtrust:8300876": "2026-10-23T16:37:38+00:00",
   "greenhouse:beyondtrust:8305807": "2026-10-22T10:37:39+00:00",
@@ -30423,7 +30428,6 @@
   "greenhouse:coinbase:8259870": "2026-11-20T23:37:34+00:00",
   "greenhouse:coinbase:8260052": "2026-11-21T00:37:37+00:00",
   "greenhouse:coinbase:8260302": "2026-11-29T21:37:34+00:00",
-  "greenhouse:coinbase:8260306": "2026-10-15T21:37:35+00:00",
   "greenhouse:coinbase:8262841": "2026-11-21T23:37:15+00:00",
   "greenhouse:coinbase:8265422": "2026-11-26T10:37:39+00:00",
   "greenhouse:coinbase:8265721": "2026-11-23T21:37:34+00:00",
@@ -36475,6 +36479,7 @@
   "greenhouse:gitlab:8891698002": "2026-11-11T09:37:34+00:00",
   "greenhouse:gitlab:8891730002": "2026-11-04T22:37:38+00:00",
   "greenhouse:gitlab:8891752002": "2026-11-24T17:37:36+00:00",
+  "greenhouse:gitlab:8891827002": "2026-11-29T22:37:35+00:00",
   "greenhouse:gitlab:8891836002": "2026-10-23T16:37:38+00:00",
   "greenhouse:gitlab:8892561002": "2026-11-09T19:37:35+00:00",
   "greenhouse:gitlab:8893054002": "2026-11-05T21:37:34+00:00",
@@ -36710,8 +36715,8 @@
   "greenhouse:guidepoint:8859975002": "2026-11-19T23:37:32+00:00",
   "greenhouse:guidepoint:8868866002": "2026-10-21T16:37:37+00:00",
   "greenhouse:guidepoint:8868896002": "2026-10-22T17:37:40+00:00",
-  "greenhouse:guidepoint:8887923002": "2026-10-15T21:37:35+00:00",
-  "greenhouse:guidepoint:8888020002": "2026-10-15T21:37:35+00:00",
+  "greenhouse:guidepoint:8887598002": "2026-11-29T22:37:35+00:00",
+  "greenhouse:guidepoint:8887932002": "2026-11-29T22:37:35+00:00",
   "greenhouse:guidepoint:8893804002": "2026-10-21T15:37:45+00:00",
   "greenhouse:guidepoint:8899741002": "2026-10-19T12:37:33+00:00",
   "greenhouse:guidepoint:8901900002": "2026-10-20T10:02:28+00:00",
@@ -37286,6 +37291,7 @@
   "greenhouse:intersystems:7998006003": "2026-11-13T00:19:54+00:00",
   "greenhouse:intersystems:7998010003": "2026-11-13T00:19:54+00:00",
   "greenhouse:intersystems:7999298003": "2026-11-13T00:19:54+00:00",
+  "greenhouse:intersystems:8003446003": "2026-11-29T22:37:35+00:00",
   "greenhouse:intersystems:8005242003": "2026-10-21T05:37:41+00:00",
   "greenhouse:intersystems:8009257003": "2026-11-26T10:37:39+00:00",
   "greenhouse:intersystems:8013454003": "2026-10-22T09:37:36+00:00",
@@ -40130,6 +40136,7 @@
   "greenhouse:planetlabs:8276009": "2026-11-27T10:37:36+00:00",
   "greenhouse:planetlabs:8276027": "2026-10-27T15:37:35+00:00",
   "greenhouse:planetlabs:8276282": "2026-10-16T15:37:36+00:00",
+  "greenhouse:planetlabs:8280824": "2026-11-29T22:37:35+00:00",
   "greenhouse:planetlabs:8284784": "2026-10-16T10:37:34+00:00",
   "greenhouse:planetlabs:8287081": "2026-10-16T10:37:34+00:00",
   "greenhouse:planetlabs:8287776": "2026-10-28T15:59:28+00:00",
@@ -46498,6 +46505,7 @@
   "greenhouse:wppmedia:5437635008": "2026-11-13T14:37:37+00:00",
   "greenhouse:wppmedia:5439401008": "2026-11-24T05:37:43+00:00",
   "greenhouse:wppmedia:5439409008": "2026-11-24T05:37:43+00:00",
+  "greenhouse:wppmedia:5439449008": "2026-11-29T22:37:35+00:00",
   "greenhouse:wppmedia:5439465008": "2026-11-14T08:37:36+00:00",
   "greenhouse:wppmedia:5439503008": "2026-11-16T09:39:48+00:00",
   "greenhouse:wppmedia:5439513008": "2026-11-14T10:22:34+00:00",
@@ -84059,6 +84067,7 @@
   "workable:d2b-1:5DFE0E4679": "2026-11-13T00:19:54+00:00",
   "workable:d2b-1:5E83A44A9E": "2026-11-13T00:19:54+00:00",
   "workable:d2b-1:603B587B0D": "2026-11-22T06:37:38+00:00",
+  "workable:d2b-1:60F3A97AB3": "2026-11-29T22:37:35+00:00",
   "workable:d2b-1:6111D01AEE": "2026-11-13T00:19:54+00:00",
   "workable:d2b-1:61607F8432": "2026-11-13T00:19:54+00:00",
   "workable:d2b-1:6177F84BF3": "2026-11-13T00:19:54+00:00",
