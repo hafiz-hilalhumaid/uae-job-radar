@@ -6348,28 +6348,5 @@
   "uid": "workable:stakefish:5218ED958E",
   "url": "https://apply.workable.com/j/5218ED958E",
   "workplace": "Remote"
- },
- "workable:whiteshield:4902818A47": {
-  "category": "ai",
-  "closed_at": "2026-09-30T18:37:34+00:00",
-  "company": "Whiteshield",
-  "company_key": "workable:whiteshield",
-  "fingerprint": "whiteshield|forward deployed policy architect|dubai",
-  "first_seen": "2026-09-29T13:32:09+00:00",
-  "flags": [
-   "Arabic required"
-  ],
-  "loc_type": "uae",
-  "location": "Dubai, Dubai, United Arab Emirates",
-  "notified": "none",
-  "posted_at": "2026-09-29",
-  "salary": "",
-  "score": 27,
-  "source": "workable",
-  "status": "closed",
-  "title": "Forward Deployed Policy Architect (FDPA)",
-  "uid": "workable:whiteshield:4902818A47",
-  "url": "https://apply.workable.com/j/4902818A47",
-  "workplace": ""
  }
 }
