@@ -3873,15 +3873,6 @@
   "uae_jobs": 31,
   "via": "sweep"
  },
- "workable:ai-acquisition": {
-  "ats": "workable",
-  "found": "2026-09-28",
-  "id": "ai-acquisition",
-  "last_uae": "2026-11-29",
-  "name": "Ai Acquisition",
-  "uae_jobs": 1,
-  "via": "sweep"
- },
  "workable:al-jomaih-energy-and-water": {
   "ats": "workable",
   "found": "2026-09-30",
