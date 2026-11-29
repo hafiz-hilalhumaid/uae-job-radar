@@ -1870,8 +1870,7 @@
    "seeded": true
   },
   "workable:adia": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/adia",
+   "fails": 0,
    "seeded": true
   },
   "workable:advansys-esc-1": {
@@ -1879,7 +1878,8 @@
    "seeded": true
   },
   "workable:agility": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/agility",
    "seeded": true
   },
   "workable:ahsproperties": {
@@ -1887,13 +1887,12 @@
    "seeded": true
   },
   "workable:ai-acquisition": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/ai-acquisition",
    "seeded": true
   },
   "workable:al-jomaih-energy-and-water": {
-   "fails": 2,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/al-jomaih-energy-and-water",
+   "fails": 0,
    "seeded": true
   },
   "workable:alex-staff-agency-careers": {
@@ -1909,12 +1908,12 @@
    "seeded": true
   },
   "workable:arcsen": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/arcsen",
    "seeded": true
   },
   "workable:bask-health-1": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/bask-health-1",
    "seeded": true
   },
@@ -2227,13 +2226,11 @@
    "seeded": true
   },
   "workable:kaizenams": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/kaizenams",
+   "fails": 0,
    "seeded": true
   },
   "workable:kayali": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/kayali",
+   "fails": 0,
    "seeded": true
   },
   "workable:keller-executive-search": {
@@ -2241,13 +2238,11 @@
    "seeded": true
   },
   "workable:libertexgroup": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/libertexgroup",
+   "fails": 0,
    "seeded": true
   },
   "workable:lmax": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/lmax",
+   "fails": 0,
    "seeded": true
   },
   "workable:logifuture": {
@@ -2255,18 +2250,15 @@
    "seeded": true
   },
   "workable:luxarabia-1": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/luxarabia-1",
+   "fails": 0,
    "seeded": true
   },
   "workable:manna-1": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/manna-1",
+   "fails": 0,
    "seeded": true
   },
   "workable:maqsam": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/maqsam",
+   "fails": 0,
    "seeded": true
   },
   "workable:matific": {
@@ -2274,23 +2266,19 @@
    "seeded": true
   },
   "workable:max-accelerate": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/max-accelerate",
+   "fails": 0,
    "seeded": true
   },
   "workable:mira-construction-l-dot-l-c-1": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/mira-construction-l-dot-l-c-1",
+   "fails": 0,
    "seeded": true
   },
   "workable:mm-coaching-limited": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/mm-coaching-limited",
+   "fails": 0,
    "seeded": true
   },
   "workable:mozn-ai": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/mozn-ai",
+   "fails": 0,
    "seeded": true
   },
   "workable:mullers-solutions-1": {
@@ -2298,23 +2286,19 @@
    "seeded": true
   },
   "workable:mysigrid": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/mysigrid",
+   "fails": 0,
    "seeded": true
   },
   "workable:nawy-real-estate": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/nawy-real-estate",
+   "fails": 0,
    "seeded": true
   },
   "workable:nobox-hr-outsourcing-solutions": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/nobox-hr-outsourcing-solutions",
+   "fails": 0,
    "seeded": true
   },
   "workable:obrela-security-industries-sa": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/obrela-security-industries-sa",
+   "fails": 0,
    "seeded": true
   },
   "workable:optasia": {
@@ -2322,47 +2306,40 @@
    "seeded": true
   },
   "workable:parrot-analytics-4": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/parrot-analytics-4",
-   "seeded": true
-  },
-  "workable:pavago": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/pavago",
-   "seeded": true
-  },
-  "workable:pepperstone": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/pepperstone",
-   "seeded": true
-  },
-  "workable:petlab-co": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/petlab-co",
-   "seeded": true
-  },
-  "workable:pfm-global-fzco": {
    "fails": 0,
    "seeded": true
   },
-  "workable:platinum-list": {
+  "workable:pavago": {
+   "fails": 0,
+   "seeded": true
+  },
+  "workable:pepperstone": {
+   "fails": 0,
+   "seeded": true
+  },
+  "workable:petlab-co": {
+   "fails": 0,
+   "seeded": true
+  },
+  "workable:pfm-global-fzco": {
    "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/platinum-list",
+   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/pfm-global-fzco",
+   "seeded": true
+  },
+  "workable:platinum-list": {
+   "fails": 0,
    "seeded": true
   },
   "workable:progressoft": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/progressoft",
+   "fails": 0,
    "seeded": true
   },
   "workable:pxgeo": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/pxgeo",
+   "fails": 0,
    "seeded": true
   },
   "workable:re7-capital": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/re7-capital",
+   "fails": 0,
    "seeded": true
   },
   "workable:remofirst": {
@@ -2370,18 +2347,15 @@
    "seeded": true
   },
   "workable:remotepass": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/remotepass",
+   "fails": 0,
    "seeded": true
   },
   "workable:rentokil-initial": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/rentokil-initial",
+   "fails": 0,
    "seeded": true
   },
   "workable:robusta": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/robusta",
+   "fails": 0,
    "seeded": true
   },
   "workable:weorbit": {
@@ -2389,12 +2363,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 79,
+   "fails": 80,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 347,
+   "fails": 348,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -22213,6 +22187,7 @@
   "greenhouse:andurilindustries:5152196007": "2026-11-13T00:19:54+00:00",
   "greenhouse:andurilindustries:5152227007": "2026-11-13T00:19:54+00:00",
   "greenhouse:andurilindustries:5153003007": "2026-11-13T00:19:54+00:00",
+  "greenhouse:andurilindustries:5153030007": "2026-11-29T05:37:32+00:00",
   "greenhouse:andurilindustries:5153052007": "2026-11-13T00:19:54+00:00",
   "greenhouse:andurilindustries:5153187007": "2026-11-13T00:19:54+00:00",
   "greenhouse:andurilindustries:5153218007": "2026-11-13T00:19:54+00:00",
@@ -23519,6 +23494,7 @@
   "greenhouse:andurilindustries:5260387007": "2026-11-21T20:37:36+00:00",
   "greenhouse:andurilindustries:5260431007": "2026-11-21T20:37:36+00:00",
   "greenhouse:andurilindustries:5260436007": "2026-11-21T20:37:36+00:00",
+  "greenhouse:andurilindustries:5260514007": "2026-11-29T05:37:32+00:00",
   "greenhouse:andurilindustries:5260575007": "2026-11-27T19:37:34+00:00",
   "greenhouse:andurilindustries:5260584007": "2026-11-21T21:37:35+00:00",
   "greenhouse:andurilindustries:5260601007": "2026-10-27T19:37:36+00:00",
@@ -23624,6 +23600,7 @@
   "greenhouse:andurilindustries:5266146007": "2026-11-28T23:37:35+00:00",
   "greenhouse:andurilindustries:5266209007": "2026-11-29T01:37:37+00:00",
   "greenhouse:andurilindustries:5266256007": "2026-11-29T02:37:35+00:00",
+  "greenhouse:andurilindustries:5266274007": "2026-11-29T05:37:32+00:00",
   "greenhouse:andurilindustries:5266291007": "2026-10-21T13:46:13+00:00",
   "greenhouse:andurilindustries:5266303007": "2026-10-15T12:37:39+00:00",
   "greenhouse:andurilindustries:5266460007": "2026-10-15T15:37:36+00:00",
@@ -38656,6 +38633,7 @@
   "greenhouse:monks:6222772004": "2026-11-27T02:37:34+00:00",
   "greenhouse:monks:6222791004": "2026-11-27T02:37:34+00:00",
   "greenhouse:monks:6222837004": "2026-11-17T08:37:34+00:00",
+  "greenhouse:monks:6222860004": "2026-11-29T05:37:32+00:00",
   "greenhouse:monks:6224665004": "2026-11-10T17:37:41+00:00",
   "greenhouse:monks:6225242004": "2026-11-11T21:55:40+00:00",
   "greenhouse:monks:6225334004": "2026-10-21T18:37:17+00:00",
@@ -80261,6 +80239,7 @@
   "teamtailor:https://cartrackasiacareerpage.teamtailor.com:4b98baf3-55fc-4dd2-b921-a144ab87884a": "2026-11-13T00:19:54+00:00",
   "teamtailor:https://cartrackasiacareerpage.teamtailor.com:4d487048-694d-4166-89e8-6caa498e1442": "2026-11-28T05:37:44+00:00",
   "teamtailor:https://cartrackasiacareerpage.teamtailor.com:50d9c25e-31ad-497c-ba9a-ecdd21be4d3e": "2026-11-13T07:37:46+00:00",
+  "teamtailor:https://cartrackasiacareerpage.teamtailor.com:529e6852-0fe4-44fa-ac5b-e56b943ef7ec": "2026-11-29T05:37:32+00:00",
   "teamtailor:https://cartrackasiacareerpage.teamtailor.com:5323c5f4-ff5c-47d5-bc39-5280a5401915": "2026-10-30T06:37:35+00:00",
   "teamtailor:https://cartrackasiacareerpage.teamtailor.com:544bee17-9c1c-48f5-b07f-6384b855d6e8": "2026-10-19T02:37:34+00:00",
   "teamtailor:https://cartrackasiacareerpage.teamtailor.com:56b303b8-4126-42cc-b91c-7949f45477f8": "2026-11-13T00:19:54+00:00",
@@ -82395,6 +82374,7 @@
   "workable:bayutdubizzle:FA0B0EC667": "2026-11-26T07:37:35+00:00",
   "workable:bayutdubizzle:FDA69F38E7": "2026-11-22T09:37:37+00:00",
   "workable:bbgc:005E30AD55": "2026-11-15T01:37:34+00:00",
+  "workable:bbgc:202A11EF48": "2026-11-29T05:37:32+00:00",
   "workable:bbgc:2614B2BBAC": "2026-11-15T01:37:34+00:00",
   "workable:bbgc:358A14BFD5": "2026-10-15T06:37:34+00:00",
   "workable:bbgc:379896BA2A": "2026-11-15T01:37:34+00:00",
