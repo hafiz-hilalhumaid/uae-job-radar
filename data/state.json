@@ -7747,21 +7747,14 @@
   "lever:xtb": "eu",
   "lever:zippi": "global"
  },
- "last_digest": "2026-11-27",
+ "last_digest": "2026-11-30",
  "last_sweep": {
   "added": 4,
   "checked": 12200,
   "date": "2026-11-27",
   "total": 23518
  },
- "queue": [
-  "workable:blackstone-eit-2:04B49FC2B5",
-  "workable:blackstone-eit-2:C5340CFF19",
-  "fantastic:2489404128",
-  "fantastic:2492983863",
-  "fantastic:2492929902",
-  "fantastic:2492614553"
- ],
+ "queue": [],
  "rejected": {
   "ashby:115ventures:c72f8983-033a-4a23-b41e-5b524621d29c": "2026-11-03T23:37:37+00:00",
   "ashby:115ventures:ffcaf72b-bd58-4b49-aa9f-6b6905879825": "2026-11-03T23:37:37+00:00",
