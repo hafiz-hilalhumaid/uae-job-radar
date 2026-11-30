@@ -3956,27 +3956,6 @@
   "url": "https://job-boards.greenhouse.io/datacamp/jobs/7754782",
   "workplace": ""
  },
- "greenhouse:esri:5242145007": {
-  "category": "software",
-  "closed_at": "2026-10-01T12:37:38+00:00",
-  "company": "Esri",
-  "company_key": "greenhouse:esri",
-  "fingerprint": "esri|software development engineer i|sharjah",
-  "first_seen": "2026-09-28T23:32:12+00:00",
-  "flags": [],
-  "loc_type": "uae",
-  "location": "Sharjah, AE, Redlands, CA",
-  "notified": "seed",
-  "posted_at": "2026-09-25T17:11:34-04:00",
-  "salary": "",
-  "score": 63,
-  "source": "greenhouse",
-  "status": "closed",
-  "title": "Software Development Engineer I",
-  "uid": "greenhouse:esri:5242145007",
-  "url": "https://www.esri.com/careers/5242145007?gh_jid=5242145007",
-  "workplace": ""
- },
  "greenhouse:esri:5273965007": {
   "category": "software",
   "company": "Esri",
