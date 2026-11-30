@@ -1870,12 +1870,12 @@
    "seeded": true
   },
   "workable:adia": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/adia",
    "seeded": true
   },
   "workable:advansys-esc-1": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/advansys-esc-1",
+   "fails": 0,
    "seeded": true
   },
   "workable:agility": {
@@ -1895,8 +1895,7 @@
    "seeded": true
   },
   "workable:apt-resources": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/apt-resources",
+   "fails": 0,
    "seeded": true
   },
   "workable:arabicai": {
@@ -1924,8 +1923,7 @@
    "seeded": true
   },
   "workable:blacklinesafety": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/blacklinesafety",
+   "fails": 0,
    "seeded": true
   },
   "workable:blackstone-eit-2": {
@@ -2321,7 +2319,8 @@
    "seeded": true
   },
   "workable:progressoft": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/progressoft",
    "seeded": true
   },
   "workable:pxgeo": {
@@ -2353,12 +2352,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 4,
+   "fails": 5,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 372,
+   "fails": 373,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -28370,6 +28369,7 @@
   "greenhouse:capco:8284958": "2026-11-29T14:37:34+00:00",
   "greenhouse:capco:8286577": "2026-11-29T21:37:34+00:00",
   "greenhouse:capco:8287605": "2026-11-05T19:37:36+00:00",
+  "greenhouse:capco:8287960": "2026-11-30T03:37:33+00:00",
   "greenhouse:capco:8287981": "2026-10-16T03:37:36+00:00",
   "greenhouse:capco:8287991": "2026-10-16T03:37:36+00:00",
   "greenhouse:capco:8288511": "2026-10-16T08:37:38+00:00",
@@ -39067,6 +39067,7 @@
   "greenhouse:nebius:5017726101": "2026-11-05T21:37:34+00:00",
   "greenhouse:nebius:5017733101": "2026-10-29T15:37:36+00:00",
   "greenhouse:nebius:5017776101": "2026-10-28T16:37:36+00:00",
+  "greenhouse:nebius:5017847101": "2026-11-30T03:37:33+00:00",
   "greenhouse:nebius:5017938101": "2026-10-29T10:37:34+00:00",
   "greenhouse:nebius:5017942101": "2026-10-30T14:37:35+00:00",
   "greenhouse:nebius:5017949101": "2026-10-30T16:37:38+00:00",
@@ -45335,6 +45336,7 @@
   "greenhouse:verkada:4135267007": "2026-11-13T00:19:54+00:00",
   "greenhouse:verkada:4135271007": "2026-11-13T00:19:54+00:00",
   "greenhouse:verkada:4135277007": "2026-11-13T00:19:54+00:00",
+  "greenhouse:verkada:4140280007": "2026-11-30T03:37:33+00:00",
   "greenhouse:verkada:4140391007": "2026-11-13T00:19:54+00:00",
   "greenhouse:verkada:4140486007": "2026-11-13T00:19:54+00:00",
   "greenhouse:verkada:4140525007": "2026-11-20T01:37:33+00:00",
@@ -47973,6 +47975,7 @@
   "greenhouse:zscaler:5307787007": "2026-11-24T09:37:35+00:00",
   "greenhouse:zscaler:5308660007": "2026-11-26T10:37:39+00:00",
   "greenhouse:zscaler:5309055007": "2026-11-25T15:37:35+00:00",
+  "greenhouse:zscaler:5310378007": "2026-11-30T03:37:33+00:00",
   "greenhouse:zscaler:5310678007": "2026-11-27T11:37:36+00:00",
   "lever:1inch:3b5b2924-4210-419e-b02a-9536bb039c59": "2026-11-28T10:23:28+00:00",
   "lever:1inch:c0f5bff7-fd8b-40d9-9f6d-5caeda1b63b2": "2026-11-08T21:37:34+00:00",
@@ -84025,6 +84028,7 @@
   "workable:d2b-1:088DC69174": "2026-11-13T00:19:54+00:00",
   "workable:d2b-1:089E9BF03F": "2026-11-13T00:19:54+00:00",
   "workable:d2b-1:0D726C7438": "2026-11-13T00:19:54+00:00",
+  "workable:d2b-1:0D900F7434": "2026-11-30T03:37:33+00:00",
   "workable:d2b-1:0E16EF1598": "2026-11-13T00:19:54+00:00",
   "workable:d2b-1:0EE69C22A5": "2026-11-19T13:00:19+00:00",
   "workable:d2b-1:0F58300764": "2026-11-13T00:19:54+00:00",
@@ -86021,6 +86025,7 @@
   "workable:fuku:0F706343BC": "2026-11-13T00:19:54+00:00",
   "workable:fuku:0F7C603B7C": "2026-11-13T00:19:54+00:00",
   "workable:fuku:10842BE54F": "2026-11-13T00:19:54+00:00",
+  "workable:fuku:10CC564ACD": "2026-11-30T03:37:33+00:00",
   "workable:fuku:1132E42862": "2026-11-13T00:19:54+00:00",
   "workable:fuku:113EBB8AA6": "2026-11-11T08:37:34+00:00",
   "workable:fuku:116043A368": "2026-11-11T06:37:34+00:00",
