@@ -902,7 +902,6 @@
  },
  "ashby:tenex:2d7af4e6-8cba-464f-af02-dcf6d2451f1a": {
   "category": "ai",
-  "closed_at": "2026-10-26T17:37:34+00:00",
   "company": "Tenex",
   "company_key": "ashby:tenex",
   "fingerprint": "tenex|forward deployed implementation engineer|uae",
@@ -915,7 +914,7 @@
   "salary": "",
   "score": 64,
   "source": "ashby",
-  "status": "closed",
+  "status": "open",
   "title": "Forward Deployed Implementation Engineer (EMEA)",
   "uid": "ashby:tenex:2d7af4e6-8cba-464f-af02-dcf6d2451f1a",
   "url": "https://jobs.ashbyhq.com/tenex/2d7af4e6-8cba-464f-af02-dcf6d2451f1a",
