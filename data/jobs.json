@@ -3999,6 +3999,7 @@
  },
  "greenhouse:esri:5297038007": {
   "category": "software",
+  "closed_at": "2026-11-30T12:37:35+00:00",
   "company": "Esri",
   "company_key": "greenhouse:esri",
   "fingerprint": "esri|product engineer i raster imagery|sharjah",
@@ -4011,7 +4012,7 @@
   "salary": "",
   "score": 52,
   "source": "greenhouse",
-  "status": "open",
+  "status": "closed",
   "title": "Product Engineer I - Raster & Imagery",
   "uid": "greenhouse:esri:5297038007",
   "url": "https://www.esri.com/careers/5297038007?gh_jid=5297038007",
@@ -4257,6 +4258,7 @@
  },
  "lever:1inch:6d94cd07-e9e6-4230-a107-25fe4f3a5c9b": {
   "category": "software",
+  "closed_at": "2026-11-30T12:37:35+00:00",
   "company": "1inch",
   "company_key": "lever:1inch",
   "fingerprint": "1inch|senior software engineer smart order router|dubai",
@@ -4269,7 +4271,7 @@
   "salary": "",
   "score": 50,
   "source": "lever",
-  "status": "open",
+  "status": "closed",
   "title": "Senior Software Engineer, Smart Order Router",
   "uid": "lever:1inch:6d94cd07-e9e6-4230-a107-25fe4f3a5c9b",
   "url": "https://jobs.lever.co/1inch/6d94cd07-e9e6-4230-a107-25fe4f3a5c9b",
