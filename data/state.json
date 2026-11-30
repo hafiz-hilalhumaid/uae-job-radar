@@ -1761,10 +1761,6 @@
    "fails": 0,
    "seeded": true
   },
-  "teamtailor:https://cartrackasiacareerpage.teamtailor.com": {
-   "fails": 0,
-   "seeded": true
-  },
   "teamtailor:https://davidkennedyrecruitment.teamtailor.com": {
    "fails": 0,
    "seeded": true
@@ -1874,7 +1870,7 @@
    "seeded": true
   },
   "workable:advansys-esc-1": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/advansys-esc-1",
    "seeded": true
   },
@@ -1883,8 +1879,7 @@
    "seeded": true
   },
   "workable:ahsproperties": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/ahsproperties",
+   "fails": 0,
    "seeded": true
   },
   "workable:al-jomaih-energy-and-water": {
@@ -1924,12 +1919,12 @@
    "seeded": true
   },
   "workable:blacklinesafety": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/blacklinesafety",
    "seeded": true
   },
   "workable:blackstone-eit-2": {
-   "fails": 1,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/blackstone-eit-2",
+   "fails": 0,
    "seeded": true
   },
   "workable:brainlake-agency": {
@@ -2153,7 +2148,8 @@
    "seeded": true
   },
   "workable:hudabeauty": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/hudabeauty",
    "seeded": true
   },
   "workable:huzzle": {
@@ -2280,10 +2276,6 @@
    "fails": 0,
    "seeded": true
   },
-  "workable:mysigrid": {
-   "fails": 0,
-   "seeded": true
-  },
   "workable:nawy-real-estate": {
    "fails": 0,
    "seeded": true
@@ -2357,12 +2349,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 369,
+   "fails": 370,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -23628,7 +23620,6 @@
   "greenhouse:andurilindustries:5266897007": "2026-11-29T21:37:34+00:00",
   "greenhouse:andurilindustries:5267096007": "2026-11-30T00:10:03+00:00",
   "greenhouse:andurilindustries:5267106007": "2026-11-20T00:37:37+00:00",
-  "greenhouse:andurilindustries:5267122007": "2026-10-16T00:23:26+00:00",
   "greenhouse:andurilindustries:5267147007": "2026-10-22T00:37:35+00:00",
   "greenhouse:andurilindustries:5267150007": "2026-10-16T01:37:36+00:00",
   "greenhouse:andurilindustries:5267204007": "2026-10-16T05:37:35+00:00",
@@ -29415,7 +29406,6 @@
   "greenhouse:chaosindustries:5263379007": "2026-11-26T18:37:34+00:00",
   "greenhouse:chaosindustries:5263782007": "2026-10-16T22:37:33+00:00",
   "greenhouse:chaosindustries:5263785007": "2026-10-16T22:37:33+00:00",
-  "greenhouse:chaosindustries:5265238007": "2026-10-16T00:23:26+00:00",
   "greenhouse:chaosindustries:5265242007": "2026-11-29T18:37:33+00:00",
   "greenhouse:chaosindustries:5265657007": "2026-11-28T18:37:33+00:00",
   "greenhouse:chaosindustries:5265804007": "2026-11-28T19:37:34+00:00",
@@ -30135,6 +30125,7 @@
   "greenhouse:cloudflare:8403466": "2026-11-19T20:37:35+00:00",
   "greenhouse:cloudflare:8404184": "2026-11-20T20:13:23+00:00",
   "greenhouse:cloudflare:8404438": "2026-11-21T00:37:37+00:00",
+  "greenhouse:cloudflare:8404671": "2026-11-30T00:37:34+00:00",
   "greenhouse:cloudflare:8404716": "2026-11-20T02:37:33+00:00",
   "greenhouse:cloudflare:8404717": "2026-11-20T02:37:33+00:00",
   "greenhouse:cloudflare:8405066": "2026-11-27T05:37:37+00:00",
@@ -30441,7 +30432,6 @@
   "greenhouse:coinbase:8285182": "2026-10-16T17:37:33+00:00",
   "greenhouse:coinbase:8286487": "2026-11-16T21:37:34+00:00",
   "greenhouse:coinbase:8287662": "2026-10-16T06:37:41+00:00",
-  "greenhouse:coinbase:8287668": "2026-10-16T00:23:26+00:00",
   "greenhouse:coinbase:8287670": "2026-10-27T19:37:36+00:00",
   "greenhouse:coinbase:8289787": "2026-10-20T22:18:51+00:00",
   "greenhouse:coinbase:8289798": "2026-10-23T17:37:36+00:00",
@@ -37489,8 +37479,6 @@
   "greenhouse:jensenhughes:5453666008": "2026-11-29T11:37:33+00:00",
   "greenhouse:jensenhughes:5453672008": "2026-11-29T11:37:33+00:00",
   "greenhouse:jensenhughes:5454783008": "2026-11-30T00:10:03+00:00",
-  "greenhouse:jensenhughes:5454796008": "2026-10-16T00:23:26+00:00",
-  "greenhouse:jensenhughes:5454802008": "2026-10-16T00:23:26+00:00",
   "greenhouse:jensenhughes:5455647008": "2026-10-19T19:37:36+00:00",
   "greenhouse:jensenhughes:5456773008": "2026-10-19T19:37:36+00:00",
   "greenhouse:jensenhughes:5457036008": "2026-10-27T01:37:36+00:00",
@@ -40710,7 +40698,6 @@
   "greenhouse:purestorage:8265574": "2026-10-16T20:37:35+00:00",
   "greenhouse:purestorage:8265636": "2026-11-23T13:37:34+00:00",
   "greenhouse:purestorage:8266627": "2026-10-26T09:37:38+00:00",
-  "greenhouse:purestorage:8267376": "2026-10-16T00:23:26+00:00",
   "greenhouse:purestorage:8267672": "2026-10-16T11:21:02+00:00",
   "greenhouse:purestorage:8267807": "2026-11-23T21:37:34+00:00",
   "greenhouse:purestorage:8268406": "2026-11-29T18:37:33+00:00",
@@ -46316,6 +46303,7 @@
   "greenhouse:wppmedia:5397322008": "2026-11-13T00:19:54+00:00",
   "greenhouse:wppmedia:5398043008": "2026-11-13T00:19:54+00:00",
   "greenhouse:wppmedia:5399256008": "2026-11-13T00:19:54+00:00",
+  "greenhouse:wppmedia:5404553008": "2026-11-30T00:37:34+00:00",
   "greenhouse:wppmedia:5404559008": "2026-11-13T00:19:54+00:00",
   "greenhouse:wppmedia:5404648008": "2026-11-18T12:37:34+00:00",
   "greenhouse:wppmedia:5404706008": "2026-11-13T00:19:54+00:00",
@@ -48653,7 +48641,6 @@
   "lever:jobgether:016d8231-875d-45f2-ac07-d5ece3a96a39": "2026-11-18T09:37:37+00:00",
   "lever:jobgether:016ddac1-c250-44f8-beac-954dac71bb6b": "2026-10-27T01:37:36+00:00",
   "lever:jobgether:016ed322-64b9-4b59-80c8-1a3fc88afc57": "2026-10-21T12:37:35+00:00",
-  "lever:jobgether:016f5968-ec2f-4f64-8b3b-d176a5f990cf": "2026-10-16T00:23:26+00:00",
   "lever:jobgether:017228bc-33dd-4abb-9f97-b13efc381ae7": "2026-11-19T02:37:43+00:00",
   "lever:jobgether:017460d4-fe2e-4dad-8871-b690226666d5": "2026-11-17T06:37:49+00:00",
   "lever:jobgether:0179cd99-2baf-4e42-9eda-860f4a269948": "2026-11-03T05:37:33+00:00",
@@ -49586,7 +49573,6 @@
   "lever:jobgether:0c1f228a-bb50-4af5-9c8a-0997b84ff46e": "2026-11-17T08:37:34+00:00",
   "lever:jobgether:0c21152d-6e5b-447f-a254-907fe1467322": "2026-10-21T05:37:41+00:00",
   "lever:jobgether:0c2449d6-6387-4856-b2e9-3019772d15ca": "2026-11-25T20:37:35+00:00",
-  "lever:jobgether:0c25118d-576d-40c8-ad8f-36113d30552a": "2026-10-16T00:23:26+00:00",
   "lever:jobgether:0c27072c-9a20-4f36-88de-959478ee2ce5": "2026-10-19T08:37:35+00:00",
   "lever:jobgether:0c283a8d-6190-4326-acea-e12a22f0bc12": "2026-11-09T12:37:38+00:00",
   "lever:jobgether:0c2a0a77-b352-4fb7-b873-0a63dc2bb2c9": "2026-11-27T07:37:45+00:00",
@@ -53799,7 +53785,6 @@
   "lever:jobgether:3c1f29e3-b551-4bd8-bbee-c3f32e11de5a": "2026-11-11T05:37:34+00:00",
   "lever:jobgether:3c1f8fbe-4511-4439-bead-15dbb5496a37": "2026-10-21T11:37:37+00:00",
   "lever:jobgether:3c25c377-78e5-4980-a17b-932fe8ef3084": "2026-11-08T20:37:36+00:00",
-  "lever:jobgether:3c2715cc-624f-403d-bc26-f1aff2325947": "2026-10-16T00:23:26+00:00",
   "lever:jobgether:3c2c3c26-18d7-49da-98c7-a9bcdc342e52": "2026-11-05T11:37:36+00:00",
   "lever:jobgether:3c316f52-3df0-4ceb-9de9-f6390878ca4f": "2026-11-24T16:37:34+00:00",
   "lever:jobgether:3c345980-8720-468f-a976-8c3a5f8d62ca": "2026-10-16T10:37:34+00:00",
@@ -55225,7 +55210,6 @@
   "lever:jobgether:4ca61f08-6c18-4469-8f2c-0bcab8ac373c": "2026-11-27T05:37:37+00:00",
   "lever:jobgether:4caa0d3c-ce67-42a4-bafb-8740e58fb3a3": "2026-10-30T08:37:35+00:00",
   "lever:jobgether:4caf76e7-3ac8-4ec8-90dc-ec402c6a9d12": "2026-11-24T20:37:36+00:00",
-  "lever:jobgether:4cb047f1-3b56-4cb5-b0c3-1deecef42683": "2026-10-16T00:23:26+00:00",
   "lever:jobgether:4cb08b28-d5cf-4427-a30d-fc16dafb09aa": "2026-11-02T16:37:37+00:00",
   "lever:jobgether:4cb103cd-b01e-4b1e-a284-b459a587e414": "2026-10-19T12:37:33+00:00",
   "lever:jobgether:4cb2d474-acb8-4b89-9573-0fddf1691000": "2026-10-27T11:37:36+00:00",
@@ -70291,7 +70275,6 @@
   "lever:jobgether:fb3600ac-55e2-4800-a53d-bc5afcf3c463": "2026-11-25T11:37:34+00:00",
   "lever:jobgether:fb3793d8-c4e1-4fc2-b130-87d88f41235d": "2026-11-25T09:37:35+00:00",
   "lever:jobgether:fb3b51a6-c3e6-4c4a-a828-173a369060bd": "2026-10-30T05:37:35+00:00",
-  "lever:jobgether:fb3eedcc-2651-4738-9b51-d58e734ecc21": "2026-10-16T00:23:26+00:00",
   "lever:jobgether:fb4195da-4a80-47cb-b177-843e0c133fcd": "2026-11-12T04:37:39+00:00",
   "lever:jobgether:fb430532-ffa2-4b4d-b823-e836276e7c26": "2026-10-19T09:37:35+00:00",
   "lever:jobgether:fb4a1d4b-a58e-43e5-b6d5-4b43b02006ab": "2026-11-17T08:37:34+00:00",
@@ -84005,7 +83988,6 @@
   "workable:d2b-1:3F04F2D756": "2026-11-27T11:37:36+00:00",
   "workable:d2b-1:3F99B9F78A": "2026-11-13T00:19:54+00:00",
   "workable:d2b-1:40E430DF0D": "2026-10-26T09:37:38+00:00",
-  "workable:d2b-1:419EFED207": "2026-10-16T00:23:26+00:00",
   "workable:d2b-1:41B8DC2E87": "2026-11-13T00:19:54+00:00",
   "workable:d2b-1:4212DA8659": "2026-11-23T04:37:34+00:00",
   "workable:d2b-1:424CCCCA69": "2026-11-13T00:19:54+00:00",
@@ -93771,7 +93753,6 @@
   "workable:stranger-soccer-1:19DCB5119B": "2026-10-24T09:37:33+00:00",
   "workable:stranger-soccer-1:19E7411944": "2026-11-25T02:37:39+00:00",
   "workable:stranger-soccer-1:19FA6D1222": "2026-11-05T13:37:37+00:00",
-  "workable:stranger-soccer-1:1A4D319185": "2026-10-16T00:23:26+00:00",
   "workable:stranger-soccer-1:1A816E0274": "2026-10-30T07:37:35+00:00",
   "workable:stranger-soccer-1:1ACAE609C1": "2026-11-02T03:37:36+00:00",
   "workable:stranger-soccer-1:1AF259A126": "2026-10-16T15:37:36+00:00",
@@ -93823,7 +93804,6 @@
   "workable:stranger-soccer-1:2013B51341": "2026-10-22T10:37:39+00:00",
   "workable:stranger-soccer-1:204D7311D6": "2026-11-13T13:37:35+00:00",
   "workable:stranger-soccer-1:20524C8AA6": "2026-10-28T16:37:36+00:00",
-  "workable:stranger-soccer-1:21358ECCFF": "2026-10-16T00:23:26+00:00",
   "workable:stranger-soccer-1:217E374E2D": "2026-11-26T13:37:34+00:00",
   "workable:stranger-soccer-1:21BBDA0501": "2026-11-19T16:37:40+00:00",
   "workable:stranger-soccer-1:21CE56041C": "2026-10-29T13:37:36+00:00",
@@ -94296,7 +94276,6 @@
   "workable:stranger-soccer-1:6B28280726": "2026-11-21T13:37:34+00:00",
   "workable:stranger-soccer-1:6BDCF15BE9": "2026-11-03T14:37:39+00:00",
   "workable:stranger-soccer-1:6C2332E599": "2026-11-02T10:37:35+00:00",
-  "workable:stranger-soccer-1:6C255796AA": "2026-10-16T00:23:26+00:00",
   "workable:stranger-soccer-1:6C3309ABE7": "2026-11-26T13:37:34+00:00",
   "workable:stranger-soccer-1:6C34666DBA": "2026-10-20T15:03:56+00:00",
   "workable:stranger-soccer-1:6C8A97F85D": "2026-11-10T13:37:33+00:00",
@@ -94397,7 +94376,6 @@
   "workable:stranger-soccer-1:7DE1461044": "2026-11-18T23:37:36+00:00",
   "workable:stranger-soccer-1:7E007E7785": "2026-10-30T06:37:35+00:00",
   "workable:stranger-soccer-1:7E4BC62EEF": "2026-10-29T13:37:36+00:00",
-  "workable:stranger-soccer-1:7E83DD54F7": "2026-10-16T00:23:26+00:00",
   "workable:stranger-soccer-1:7E887A28E8": "2026-10-28T16:37:36+00:00",
   "workable:stranger-soccer-1:7E9C542709": "2026-10-28T03:37:37+00:00",
   "workable:stranger-soccer-1:7EBFD108C3": "2026-11-10T16:37:37+00:00",
