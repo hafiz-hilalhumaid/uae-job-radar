@@ -1114,7 +1114,7 @@
    "seeded": true
   },
   "greenhouse:xai": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "NotFound: us: https://boards-api.greenhouse.io/v1/boards/xai/jobs; eu_page: https://job-boards.eu.greenhouse.io/xai",
    "seeded": true
   },
@@ -2339,12 +2339,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 31,
+   "fails": 32,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 21,
+   "fails": 22,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -13002,6 +13002,7 @@
   "ashby:checkout.com:f148b36e-0e7a-4bc9-ba8c-35b68742178a": "2026-11-23T16:37:37+00:00",
   "ashby:checkout.com:f1c7d4b8-3cf8-4806-b58e-3edab9c63916": "2026-10-18T16:37:36+00:00",
   "ashby:checkout.com:f2bca5a3-69be-4968-8b8f-ccbb1ec7270b": "2026-11-14T10:22:34+00:00",
+  "ashby:checkout.com:f378c319-59f6-4d96-9acd-19414d162dce": "2026-12-01T03:37:35+00:00",
   "ashby:checkout.com:f4748ffa-af1e-4261-b4f7-8727e683bf88": "2026-11-13T00:19:54+00:00",
   "ashby:checkout.com:f5a9d0d2-9414-42aa-9d1a-5e6af807a976": "2026-11-30T10:37:55+00:00",
   "ashby:checkout.com:f7410742-8f9a-4562-83b3-d61e56fb1f02": "2026-11-16T13:37:40+00:00",
@@ -20162,6 +20163,7 @@
   "ashby:trm-labs:1167ee73-5d20-40c0-9f0d-cdf6f1e8988f": "2026-11-17T18:37:50+00:00",
   "ashby:trm-labs:13abf238-3475-4227-91cd-ac470973080f": "2026-11-13T00:19:54+00:00",
   "ashby:trm-labs:16660699-5a97-42da-a8b7-9b91f81cf199": "2026-11-13T00:19:54+00:00",
+  "ashby:trm-labs:16fba123-ff74-4fd0-b01d-2db1aa451fb7": "2026-12-01T03:37:35+00:00",
   "ashby:trm-labs:178c4bed-36ac-4705-97fa-48ed08d5876d": "2026-11-13T00:19:54+00:00",
   "ashby:trm-labs:1eff4d33-7cf1-4682-a548-dcc4abd913f3": "2026-11-13T00:19:54+00:00",
   "ashby:trm-labs:1f9b3bac-2ac3-4b74-b5b9-4ea1de8a347b": "2026-11-15T00:37:35+00:00",
@@ -26879,6 +26881,7 @@
   "greenhouse:binance:5025781101": "2026-11-04T16:37:37+00:00",
   "greenhouse:binance:5025783101": "2026-11-13T03:37:33+00:00",
   "greenhouse:binance:5025838101": "2026-11-25T08:37:35+00:00",
+  "greenhouse:binance:5025840101": "2026-12-01T03:37:35+00:00",
   "greenhouse:binance:5025842101": "2026-11-23T06:37:34+00:00",
   "greenhouse:binance:5025885101": "2026-11-05T08:37:33+00:00",
   "greenhouse:binance:5026804101": "2026-11-10T05:37:34+00:00",
@@ -28027,6 +28030,7 @@
   "greenhouse:bybit:5005977101": "2026-11-12T14:37:36+00:00",
   "greenhouse:bybit:5006829101": "2026-11-09T09:37:33+00:00",
   "greenhouse:bybit:5007387101": "2026-11-29T16:37:43+00:00",
+  "greenhouse:bybit:5007982101": "2026-12-01T03:37:35+00:00",
   "greenhouse:bybit:5008499101": "2026-11-09T15:37:35+00:00",
   "greenhouse:bybit:5008561101": "2026-11-16T13:37:40+00:00",
   "greenhouse:bybit:5008607101": "2026-11-30T14:37:37+00:00",
@@ -38824,7 +38828,6 @@
   "greenhouse:monks:6226609004": "2026-10-26T16:37:36+00:00",
   "greenhouse:monks:6227004004": "2026-10-22T13:37:36+00:00",
   "greenhouse:monks:6227268004": "2026-11-30T21:27:20+00:00",
-  "greenhouse:monks:6227269004": "2026-10-17T03:37:33+00:00",
   "greenhouse:monks:6227274004": "2026-10-20T15:03:56+00:00",
   "greenhouse:monks:6227277004": "2026-10-19T17:37:41+00:00",
   "greenhouse:monks:6227293004": "2026-11-05T21:37:34+00:00",
@@ -48240,6 +48243,7 @@
   "greenhouse:zscaler:5291922007": "2026-11-18T06:37:36+00:00",
   "greenhouse:zscaler:5291924007": "2026-11-18T06:37:36+00:00",
   "greenhouse:zscaler:5291926007": "2026-11-24T00:37:36+00:00",
+  "greenhouse:zscaler:5291928007": "2026-12-01T03:37:35+00:00",
   "greenhouse:zscaler:5291936007": "2026-11-23T19:37:36+00:00",
   "greenhouse:zscaler:5291938007": "2026-11-16T21:37:34+00:00",
   "greenhouse:zscaler:5292785007": "2026-11-11T21:37:34+00:00",
@@ -48268,6 +48272,7 @@
   "greenhouse:zscaler:5298603007": "2026-11-24T18:37:36+00:00",
   "greenhouse:zscaler:5298605007": "2026-11-18T13:55:56+00:00",
   "greenhouse:zscaler:5298607007": "2026-11-18T19:37:46+00:00",
+  "greenhouse:zscaler:5298629007": "2026-12-01T03:37:35+00:00",
   "greenhouse:zscaler:5298663007": "2026-11-19T16:37:40+00:00",
   "greenhouse:zscaler:5299256007": "2026-11-18T10:37:36+00:00",
   "greenhouse:zscaler:5300374007": "2026-11-20T14:37:36+00:00",
@@ -48282,6 +48287,7 @@
   "greenhouse:zscaler:5304059007": "2026-11-30T13:37:43+00:00",
   "greenhouse:zscaler:5304061007": "2026-12-01T01:40:01+00:00",
   "greenhouse:zscaler:5304063007": "2026-12-01T01:37:36+00:00",
+  "greenhouse:zscaler:5304651007": "2026-12-01T03:37:35+00:00",
   "greenhouse:zscaler:5306440007": "2026-11-24T07:37:35+00:00",
   "greenhouse:zscaler:5306738007": "2026-11-24T09:37:35+00:00",
   "greenhouse:zscaler:5306740007": "2026-11-27T06:37:43+00:00",
@@ -48294,6 +48300,7 @@
   "greenhouse:zscaler:5309055007": "2026-11-25T15:37:35+00:00",
   "greenhouse:zscaler:5310378007": "2026-11-30T03:37:33+00:00",
   "greenhouse:zscaler:5310678007": "2026-11-27T11:37:36+00:00",
+  "greenhouse:zscaler:5311359007": "2026-12-01T03:37:35+00:00",
   "lever:1inch:3b5b2924-4210-419e-b02a-9536bb039c59": "2026-11-28T10:23:28+00:00",
   "lever:1inch:c0f5bff7-fd8b-40d9-9f6d-5caeda1b63b2": "2026-11-08T21:37:34+00:00",
   "lever:1inch:e1d3b43d-4208-4bbe-a4b0-2115037e3874": "2026-11-29T12:37:37+00:00",
@@ -87145,6 +87152,7 @@
   "workable:fuku:5535AB88DB": "2026-11-27T03:37:36+00:00",
   "workable:fuku:556B09BBE2": "2026-11-27T10:37:36+00:00",
   "workable:fuku:5623035A44": "2026-11-13T00:19:54+00:00",
+  "workable:fuku:5648E1CE17": "2026-12-01T03:37:35+00:00",
   "workable:fuku:568C68CDBE": "2026-10-28T05:37:34+00:00",
   "workable:fuku:56CDCF124E": "2026-11-13T00:19:54+00:00",
   "workable:fuku:573691DD86": "2026-11-20T05:37:45+00:00",
