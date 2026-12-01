@@ -1870,7 +1870,8 @@
    "seeded": true
   },
   "workable:agility": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/agility",
    "seeded": true
   },
   "workable:ahsproperties": {
@@ -1878,8 +1879,7 @@
    "seeded": true
   },
   "workable:al-jomaih-energy-and-water": {
-   "fails": 2,
-   "last_error": "RuntimeError: HTTP 429 from https://apply.workable.com/api/v1/widget/accounts/al-jomaih-energy-and-water",
+   "fails": 0,
    "seeded": true
   },
   "workable:alex-staff-agency-careers": {
@@ -2335,12 +2335,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 39,
+   "fails": 40,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 29,
+   "fails": 30,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -8253,6 +8253,7 @@
   "ashby:Airwallex:c7187986-bca1-4b04-9d8d-2c24b4be9981": "2026-11-13T00:19:54+00:00",
   "ashby:Airwallex:c7f7d733-1c53-4202-ac2f-db00cceae6c5": "2026-11-25T15:37:35+00:00",
   "ashby:Airwallex:c8254354-b052-4608-9854-81e255e37683": "2026-11-13T00:19:54+00:00",
+  "ashby:Airwallex:c8a7f1a8-88da-4108-9f22-14354e38faec": "2026-12-01T10:52:52+00:00",
   "ashby:Airwallex:c8ebc2ab-4ad8-40b9-ab8a-59888596f853": "2026-11-15T14:37:36+00:00",
   "ashby:Airwallex:c969fb7f-510a-4909-a89a-72009d22a45e": "2026-11-29T03:37:36+00:00",
   "ashby:Airwallex:c992a940-930c-400f-b73d-1ab303d10b45": "2026-11-18T05:37:36+00:00",
@@ -12163,6 +12164,7 @@
   "ashby:airwallex:c7187986-bca1-4b04-9d8d-2c24b4be9981": "2026-11-13T00:19:54+00:00",
   "ashby:airwallex:c7f7d733-1c53-4202-ac2f-db00cceae6c5": "2026-11-25T15:37:35+00:00",
   "ashby:airwallex:c8254354-b052-4608-9854-81e255e37683": "2026-11-13T00:19:54+00:00",
+  "ashby:airwallex:c8a7f1a8-88da-4108-9f22-14354e38faec": "2026-12-01T10:52:52+00:00",
   "ashby:airwallex:c8ebc2ab-4ad8-40b9-ab8a-59888596f853": "2026-11-15T14:37:36+00:00",
   "ashby:airwallex:c969fb7f-510a-4909-a89a-72009d22a45e": "2026-11-29T03:37:36+00:00",
   "ashby:airwallex:c992a940-930c-400f-b73d-1ab303d10b45": "2026-11-18T05:37:36+00:00",
@@ -15765,6 +15767,7 @@
   "ashby:imagineart:4ca6bfba-2ef6-442f-bd85-7f091cb1e986": "2026-11-13T00:19:54+00:00",
   "ashby:imagineart:5123d166-c1d8-4c23-a18b-b9c10080702b": "2026-11-11T07:37:35+00:00",
   "ashby:imagineart:53d92ea0-56c4-4a4a-951b-4726834be40e": "2026-10-19T07:37:35+00:00",
+  "ashby:imagineart:5f645e27-0aac-4d4d-b7ce-8676b4714cca": "2026-12-01T10:52:52+00:00",
   "ashby:imagineart:73f59806-e38d-47b0-9923-399ef1587880": "2026-12-01T07:37:39+00:00",
   "ashby:imagineart:7cdfeb1a-b3f1-4e6c-936d-ed95cc04aec6": "2026-11-13T00:19:54+00:00",
   "ashby:imagineart:8392ce9a-062d-4660-8e85-731c315a8b1d": "2026-11-25T10:37:44+00:00",
@@ -32580,6 +32583,7 @@
   "greenhouse:databricks:8964086002": "2026-11-27T16:37:34+00:00",
   "greenhouse:databricks:8964093002": "2026-11-27T16:37:34+00:00",
   "greenhouse:databricks:8964095002": "2026-11-27T16:37:34+00:00",
+  "greenhouse:databricks:8966755002": "2026-12-01T10:52:52+00:00",
   "greenhouse:datacamp:5657854": "2026-11-13T00:19:54+00:00",
   "greenhouse:datacamp:7067243": "2026-11-13T00:19:54+00:00",
   "greenhouse:datacamp:7261634": "2026-11-13T00:19:54+00:00",
@@ -34053,6 +34057,7 @@
   "greenhouse:ebury:5055912101": "2026-12-01T10:37:35+00:00",
   "greenhouse:ebury:5055914101": "2026-12-01T10:37:35+00:00",
   "greenhouse:ebury:5055931101": "2026-12-01T10:37:35+00:00",
+  "greenhouse:ebury:5055943101": "2026-12-01T10:52:52+00:00",
   "greenhouse:elastic:7348426": "2026-11-13T00:19:54+00:00",
   "greenhouse:elastic:7349982": "2026-11-13T00:19:54+00:00",
   "greenhouse:elastic:7447236": "2026-11-13T00:19:54+00:00",
@@ -42555,6 +42560,8 @@
   "greenhouse:scaleai:4757344005": "2026-11-20T20:13:23+00:00",
   "greenhouse:scaleai:4757966005": "2026-11-23T21:37:34+00:00",
   "greenhouse:scaleai:4758383005": "2026-11-25T22:29:36+00:00",
+  "greenhouse:scaleai:4758824005": "2026-12-01T10:52:52+00:00",
+  "greenhouse:scaleai:4759479005": "2026-12-01T10:52:52+00:00",
   "greenhouse:schonfeld:5460823": "2026-11-13T00:19:54+00:00",
   "greenhouse:schonfeld:6772399": "2026-11-13T00:19:54+00:00",
   "greenhouse:schonfeld:7402926": "2026-11-13T00:19:54+00:00",
@@ -47297,6 +47304,7 @@
   "greenhouse:wppmedia:5484692008": "2026-11-23T10:37:39+00:00",
   "greenhouse:wppmedia:5484698008": "2026-11-29T13:37:34+00:00",
   "greenhouse:wppmedia:5484711008": "2026-11-20T11:34:59+00:00",
+  "greenhouse:wppmedia:5484772008": "2026-12-01T10:52:52+00:00",
   "greenhouse:wppmedia:5484774008": "2026-11-24T07:37:35+00:00",
   "greenhouse:wppmedia:5484881008": "2026-11-17T14:37:42+00:00",
   "greenhouse:wppmedia:5484901008": "2026-11-26T14:37:35+00:00",
@@ -47417,6 +47425,7 @@
   "greenhouse:wppmedia:5496601008": "2026-11-30T18:37:42+00:00",
   "greenhouse:wppmedia:5497390008": "2026-12-01T09:37:34+00:00",
   "greenhouse:wppmedia:5497412008": "2026-12-01T10:37:35+00:00",
+  "greenhouse:wppmedia:5497441008": "2026-12-01T10:52:52+00:00",
   "greenhouse:xai:4533894007": "2026-10-24T23:22:19+00:00",
   "greenhouse:xai:4559147007": "2026-10-24T23:22:19+00:00",
   "greenhouse:xai:4703144007": "2026-10-24T23:22:19+00:00",
@@ -48397,6 +48406,7 @@
   "greenhouse:zscaler:5310378007": "2026-11-30T03:37:33+00:00",
   "greenhouse:zscaler:5310678007": "2026-11-27T11:37:36+00:00",
   "greenhouse:zscaler:5311359007": "2026-12-01T03:37:35+00:00",
+  "greenhouse:zscaler:5312563007": "2026-12-01T10:52:52+00:00",
   "lever:1inch:3b5b2924-4210-419e-b02a-9536bb039c59": "2026-11-28T10:23:28+00:00",
   "lever:1inch:c0f5bff7-fd8b-40d9-9f6d-5caeda1b63b2": "2026-11-08T21:37:34+00:00",
   "lever:1inch:e1d3b43d-4208-4bbe-a4b0-2115037e3874": "2026-11-29T12:37:37+00:00",
@@ -68139,6 +68149,7 @@
   "lever:jobgether:d6ae474e-6f40-4972-9be8-882a6f29281e": "2026-10-23T14:37:34+00:00",
   "lever:jobgether:d6b2b4e8-e23a-40e4-8ae4-e4a8ff4c7e8c": "2026-11-20T20:13:23+00:00",
   "lever:jobgether:d6b377e6-bea8-4965-a341-e89ba082a22d": "2026-12-01T06:37:37+00:00",
+  "lever:jobgether:d6bb5b8d-f013-4924-a630-0af8d3b53b92": "2026-12-01T10:52:52+00:00",
   "lever:jobgether:d6bef45a-8897-4e9f-b418-91f18b93b365": "2026-11-19T04:37:37+00:00",
   "lever:jobgether:d6c4efb9-7307-4738-b7fd-c9dc9f665988": "2026-10-20T03:37:37+00:00",
   "lever:jobgether:d6c52ad8-db02-4e7c-bda4-2ddcc4119dd4": "2026-11-24T20:37:36+00:00",
@@ -70704,6 +70715,7 @@
   "lever:jobgether:f3351512-7b76-43bc-96cc-5c8697fb3054": "2026-11-23T12:37:46+00:00",
   "lever:jobgether:f33c3583-7c43-4724-897d-06e9ad2ff182": "2026-10-22T06:37:33+00:00",
   "lever:jobgether:f33c700a-d99a-4cd5-bb52-128d0838871c": "2026-11-06T20:37:36+00:00",
+  "lever:jobgether:f33d4ac7-35d5-46d5-81a1-63345fe8cec8": "2026-12-01T10:52:52+00:00",
   "lever:jobgether:f345cb41-47f2-4ff0-a8b6-07cc1db80bf7": "2026-10-28T11:37:37+00:00",
   "lever:jobgether:f3473303-e490-4f88-8695-5a2352ecd389": "2026-10-30T09:37:35+00:00",
   "lever:jobgether:f348a555-9486-4970-aad8-f15b9fa76590": "2026-11-07T20:37:35+00:00",
@@ -77343,6 +77355,7 @@
   "smartrecruiters:AECOM2:744000164509975": "2026-12-01T09:37:34+00:00",
   "smartrecruiters:AECOM2:744000164518832": "2026-12-01T10:37:35+00:00",
   "smartrecruiters:AECOM2:744000164519180": "2026-12-01T10:37:35+00:00",
+  "smartrecruiters:AECOM2:744000164527109": "2026-12-01T10:52:52+00:00",
   "smartrecruiters:AFRY:744000154417664": "2026-11-26T00:37:34+00:00",
   "smartrecruiters:AbbVie:3743990015226106": "2026-11-13T00:19:54+00:00",
   "smartrecruiters:AbbVie:3743990015337116": "2026-11-13T00:19:54+00:00",
@@ -78930,6 +78943,7 @@
   "smartrecruiters:EtihadAirways5:744000164496769": "2026-12-01T08:37:34+00:00",
   "smartrecruiters:EtihadAirways5:744000164518919": "2026-12-01T10:37:35+00:00",
   "smartrecruiters:EtihadAirways5:744000164524010": "2026-12-01T10:37:35+00:00",
+  "smartrecruiters:EtihadAirways5:744000164527722": "2026-12-01T10:52:52+00:00",
   "smartrecruiters:GermanInternationalSchoolDubai:744000083602855": "2026-11-13T00:19:54+00:00",
   "smartrecruiters:GermanInternationalSchoolDubai:744000129704613": "2026-11-13T00:19:54+00:00",
   "smartrecruiters:GermanInternationalSchoolDubai:744000152145079": "2026-11-13T00:19:54+00:00",
@@ -80130,6 +80144,7 @@
   "smartrecruiters:aecom2:744000164509975": "2026-12-01T09:37:34+00:00",
   "smartrecruiters:aecom2:744000164518832": "2026-12-01T10:37:35+00:00",
   "smartrecruiters:aecom2:744000164519180": "2026-12-01T10:37:35+00:00",
+  "smartrecruiters:aecom2:744000164527109": "2026-12-01T10:52:52+00:00",
   "smartrecruiters:afry:744000154417664": "2026-11-26T00:37:34+00:00",
   "smartrecruiters:avaloq1:744000161722539": "2026-11-16T03:37:37+00:00",
   "smartrecruiters:averydennison:744000156866861": "2026-10-21T18:37:17+00:00",
@@ -81424,6 +81439,7 @@
   "teamtailor:https://naffco.teamtailor.com:562e6281-9fc8-45b2-926c-8ba7ea1d8cea": "2026-11-14T07:37:35+00:00",
   "teamtailor:https://naffco.teamtailor.com:564cf56e-3825-4947-9c3a-37b91e6592ab": "2026-10-23T11:37:33+00:00",
   "teamtailor:https://naffco.teamtailor.com:5737c2f6-e950-45f9-b6ad-132cb4160fcd": "2026-11-13T00:19:54+00:00",
+  "teamtailor:https://naffco.teamtailor.com:57a018bf-5e7e-41d4-ab4e-d8bd375a0a99": "2026-12-01T10:52:52+00:00",
   "teamtailor:https://naffco.teamtailor.com:57fdc286-a8de-44f5-b656-d4a32679c6d2": "2026-11-19T10:37:38+00:00",
   "teamtailor:https://naffco.teamtailor.com:5b72602b-8707-433d-ad3c-595d0fd887fb": "2026-11-13T00:19:54+00:00",
   "teamtailor:https://naffco.teamtailor.com:5eabcdca-6eb8-4d9d-8048-9e40a04e6f4b": "2026-11-13T00:19:54+00:00",
@@ -82501,6 +82517,7 @@
   "workable:arabicai:C5718D1144": "2026-11-09T10:37:35+00:00",
   "workable:arabicai:C7AEA49F83": "2026-11-16T17:37:33+00:00",
   "workable:arabicai:C9C45E343A": "2026-11-11T10:37:34+00:00",
+  "workable:arabicai:CC24E59DEC": "2026-12-01T10:52:52+00:00",
   "workable:arabicai:EA0AF0A80E": "2026-11-03T13:37:36+00:00",
   "workable:arabicai:EA5BD41945": "2026-10-18T07:37:34+00:00",
   "workable:arabicai:F2FE43457E": "2026-11-13T00:19:54+00:00",
@@ -85776,6 +85793,7 @@
   "workable:decentralized-masters:58586A4F9D": "2026-10-20T08:37:35+00:00",
   "workable:decentralized-masters:5C5DB6CF5E": "2026-10-21T14:37:36+00:00",
   "workable:decentralized-masters:5C955672EE": "2026-10-26T13:37:36+00:00",
+  "workable:decentralized-masters:5D757940D6": "2026-12-01T10:52:52+00:00",
   "workable:decentralized-masters:8521063FF2": "2026-11-27T15:37:35+00:00",
   "workable:decentralized-masters:C031D8124D": "2026-11-13T11:37:36+00:00",
   "workable:decentralized-masters:CBBA3362D5": "2026-11-20T13:37:33+00:00",
