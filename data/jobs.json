@@ -3879,6 +3879,7 @@
  },
  "greenhouse:audiomob:4988498101": {
   "category": "software",
+  "closed_at": "2026-12-01T09:37:34+00:00",
   "company": "Audiomob",
   "company_key": "greenhouse:audiomob",
   "fingerprint": "audiomob|software engineer|abudhabi",
@@ -3893,7 +3894,7 @@
   "salary": "",
   "score": 65,
   "source": "greenhouse",
-  "status": "open",
+  "status": "closed",
   "title": "Software Engineer (SDK, Unity)",
   "uid": "greenhouse:audiomob:4988498101",
   "url": "https://job-boards.eu.greenhouse.io/audiomob/jobs/4988498101",
@@ -5402,6 +5403,26 @@
   "title": "Staff Software engineer - Backend (Golang)",
   "uid": "smartrecruiters:DeliveryHero:744000163980920",
   "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000163980920-staff-software-engineer-backend-golang-",
+  "workplace": ""
+ },
+ "smartrecruiters:DeliveryHero:744000164502779": {
+  "category": "software",
+  "company": "talabat (Delivery Hero)",
+  "company_key": "smartrecruiters:DeliveryHero",
+  "fingerprint": "talabatdeliveryhero|staff software engineer backend|dubai",
+  "first_seen": "2026-12-01T09:37:34+00:00",
+  "flags": [],
+  "loc_type": "uae",
+  "location": "Dubai, Dubai, United Arab Emirates",
+  "notified": "none",
+  "posted_at": "2026-12-01T08:48:27.679Z",
+  "salary": "",
+  "score": 30,
+  "source": "smartrecruiters",
+  "status": "open",
+  "title": "Staff Software engineer - Backend (Golang)",
+  "uid": "smartrecruiters:DeliveryHero:744000164502779",
+  "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000164502779-staff-software-engineer-backend-golang-",
   "workplace": ""
  },
  "smartrecruiters:GhobashGroup:744000105793435": {
