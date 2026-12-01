@@ -4243,6 +4243,7 @@
  },
  "greenhouse:vaticlabs:7235544": {
   "category": "ai",
+  "closed_at": "2026-12-01T17:37:42+00:00",
   "company": "Vatic Labs",
   "company_key": "greenhouse:vaticlabs",
   "fingerprint": "vaticlabs|ai engineer|abudhabi",
@@ -4255,7 +4256,7 @@
   "salary": "",
   "score": 59,
   "source": "greenhouse",
-  "status": "open",
+  "status": "closed",
   "title": "AI Engineer (UAE)",
   "uid": "greenhouse:vaticlabs:7235544",
   "url": "https://job-boards.greenhouse.io/vaticlabs/jobs/7235544",
