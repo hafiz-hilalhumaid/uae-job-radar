@@ -605,6 +605,7 @@
  },
  "ashby:kraken.com:decc0dbd-51f7-4fee-9635-130211623f07": {
   "category": "software",
+  "closed_at": "2026-12-02T08:59:19+00:00",
   "company": "Kraken.Com",
   "company_key": "ashby:kraken.com",
   "fingerprint": "krakencom|software engineer database bitnomial|uae",
@@ -617,7 +618,7 @@
   "salary": "$96K - $192K",
   "score": 50,
   "source": "ashby",
-  "status": "open",
+  "status": "closed",
   "title": "Software Engineer - Database - Bitnomial",
   "uid": "ashby:kraken.com:decc0dbd-51f7-4fee-9635-130211623f07",
   "url": "https://jobs.ashbyhq.com/kraken.com/decc0dbd-51f7-4fee-9635-130211623f07",
