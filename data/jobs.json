@@ -5271,6 +5271,28 @@
   "url": "https://ewor.com/o/agentic-ai-co-founder-cco-100-remote-mfd-90",
   "workplace": "Remote Solely"
  },
+ "recruitee:eworgmbh:2852753": {
+  "category": "ai",
+  "company": "EWOR GmbH",
+  "company_key": "recruitee:eworgmbh",
+  "fingerprint": "eworgmbh|agentic ai co founder cmo|abudhabi",
+  "first_seen": "2026-12-02T19:37:46+00:00",
+  "flags": [
+   "visa/relocation"
+  ],
+  "loc_type": "uae",
+  "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates",
+  "notified": "instant",
+  "posted_at": "2026-12-02 19:19:40 UTC",
+  "salary": "",
+  "score": 72,
+  "source": "recruitee",
+  "status": "open",
+  "title": "Agentic AI Co-Founder / CMO (100 % remote) (m/f/d)",
+  "uid": "recruitee:eworgmbh:2852753",
+  "url": "https://ewor.com/o/agentic-ai-co-founder-cmo-100-remote-mfd-29",
+  "workplace": ""
+ },
  "recruitee:techbizglobal:2784618": {
   "category": "fullstack",
   "company": "TechBiz Global GmbH",
