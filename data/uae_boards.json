@@ -3639,6 +3639,24 @@
   "uae_jobs": 37,
   "via": "sweep"
  },
+ "teamtailor:https://moonfroglabsbystillfront.teamtailor.com": {
+  "ats": "teamtailor",
+  "found": "2026-12-03",
+  "id": "https://moonfroglabsbystillfront.teamtailor.com",
+  "last_uae": "2026-12-03",
+  "name": "Moonfroglabsbystillfront",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "teamtailor:https://mooveafrica.teamtailor.com": {
+  "ats": "teamtailor",
+  "found": "2026-12-03",
+  "id": "https://mooveafrica.teamtailor.com",
+  "last_uae": "2026-12-03",
+  "name": "Mooveafrica",
+  "uae_jobs": 6,
+  "via": "sweep"
+ },
  "teamtailor:https://naffco.teamtailor.com": {
   "ats": "teamtailor",
   "found": "2026-09-28",
@@ -3690,6 +3708,15 @@
   "id": "https://statsperform.teamtailor.com",
   "last_uae": "2026-12-03",
   "name": "Statsperform",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "teamtailor:https://stillfrontgroup.teamtailor.com": {
+  "ats": "teamtailor",
+  "found": "2026-12-03",
+  "id": "https://stillfrontgroup.teamtailor.com",
+  "last_uae": "2026-12-03",
+  "name": "Stillfrontgroup",
   "uae_jobs": 1,
   "via": "sweep"
  },
@@ -3800,6 +3827,15 @@
   "uae_jobs": 3,
   "via": "sweep"
  },
+ "workable:acs-group-2": {
+  "ats": "workable",
+  "found": "2026-12-03",
+  "id": "acs-group-2",
+  "last_uae": "2026-12-03",
+  "name": "Acs Group 2",
+  "uae_jobs": 9,
+  "via": "sweep"
+ },
  "workable:adia": {
   "ats": "workable",
   "found": "2026-09-28",
@@ -3836,6 +3872,15 @@
   "uae_jobs": 31,
   "via": "sweep"
  },
+ "workable:ai-acquisition": {
+  "ats": "workable",
+  "found": "2026-12-03",
+  "id": "ai-acquisition",
+  "last_uae": "2026-12-03",
+  "name": "Ai Acquisition",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
  "workable:al-jomaih-energy-and-water": {
   "ats": "workable",
   "found": "2026-09-30",
@@ -3852,6 +3897,15 @@
   "last_uae": "2026-12-03",
   "name": "Alex Staff Agency Careers",
   "uae_jobs": 2,
+  "via": "sweep"
+ },
+ "workable:alpheya": {
+  "ats": "workable",
+  "found": "2026-12-03",
+  "id": "alpheya",
+  "last_uae": "2026-12-03",
+  "name": "Alpheya",
+  "uae_jobs": 1,
   "via": "sweep"
  },
  "workable:apt-resources": {
@@ -3879,6 +3933,15 @@
   "last_uae": "2026-12-03",
   "name": "Arcsen",
   "uae_jobs": 6,
+  "via": "sweep"
+ },
+ "workable:astral-media-group-limited": {
+  "ats": "workable",
+  "found": "2026-12-03",
+  "id": "astral-media-group-limited",
+  "last_uae": "2026-12-03",
+  "name": "Astral Media Group Limited",
+  "uae_jobs": 2,
   "via": "sweep"
  },
  "workable:bbgc": {
@@ -3915,6 +3978,15 @@
   "last_uae": "2026-12-03",
   "name": "Blackstone Eit 2",
   "uae_jobs": 75,
+  "via": "sweep"
+ },
+ "workable:blitzed": {
+  "ats": "workable",
+  "found": "2026-12-03",
+  "id": "blitzed",
+  "last_uae": "2026-12-03",
+  "name": "Blitzed",
+  "uae_jobs": 4,
   "via": "sweep"
  },
  "workable:brainlake-agency": {
