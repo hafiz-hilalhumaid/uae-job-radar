@@ -523,6 +523,7 @@
  },
  "ashby:kraken.com:6a623c6c-e0e2-4d67-b0cc-24506cc7464f": {
   "category": "software",
+  "closed_at": "2026-12-04T12:37:40+00:00",
   "company": "Kraken.Com",
   "company_key": "ashby:kraken.com",
   "fingerprint": "krakencom|senior software engineer web mobile kraken pro|uae",
@@ -535,7 +536,7 @@
   "salary": "",
   "score": 65,
   "source": "ashby",
-  "status": "open",
+  "status": "closed",
   "title": "Senior Software Engineer - Web/Mobile - Kraken Pro",
   "uid": "ashby:kraken.com:6a623c6c-e0e2-4d67-b0cc-24506cc7464f",
   "url": "https://jobs.ashbyhq.com/kraken.com/6a623c6c-e0e2-4d67-b0cc-24506cc7464f",
