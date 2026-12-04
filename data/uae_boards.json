@@ -4115,6 +4115,15 @@
   "uae_jobs": 13,
   "via": "sweep"
  },
+ "workable:cxmdirect": {
+  "ats": "workable",
+  "found": "2026-12-04",
+  "id": "cxmdirect",
+  "last_uae": "2026-12-04",
+  "name": "Cxmdirect",
+  "uae_jobs": 2,
+  "via": "sweep"
+ },
  "workable:d2b-1": {
   "ats": "workable",
   "found": "2026-09-28",
