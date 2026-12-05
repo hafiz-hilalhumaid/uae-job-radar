@@ -4540,27 +4540,6 @@
   "url": "https://jobs.lever.co/binance/cf2742fc-27f2-410c-a2be-afa32c771c01",
   "workplace": "remote"
  },
- "lever:binance:d1a13207-95f2-484a-976f-a25593eaa3e9": {
-  "category": "frontend",
-  "closed_at": "2026-10-06T16:37:36+00:00",
-  "company": "Binance",
-  "company_key": "lever:binance",
-  "fingerprint": "binance|senior frontend engineer stablecoin|dubai",
-  "first_seen": "2026-09-24T20:59:40+00:00",
-  "flags": [],
-  "loc_type": "uae",
-  "location": "Asia, Taiwan, Taipei, UAE, Dubai",
-  "notified": "seed",
-  "posted_at": "2026-01-27T07:09:41.713000+00:00",
-  "salary": "",
-  "score": 77,
-  "source": "lever",
-  "status": "closed",
-  "title": "Senior Frontend Engineer - Stablecoin",
-  "uid": "lever:binance:d1a13207-95f2-484a-976f-a25593eaa3e9",
-  "url": "https://jobs.lever.co/binance/d1a13207-95f2-484a-976f-a25593eaa3e9",
-  "workplace": "remote"
- },
  "lever:binance:fdee019b-d17e-4655-99c4-b8d31d8e61c5": {
   "category": "fullstack",
   "closed_at": "2026-10-08T08:37:35+00:00",
