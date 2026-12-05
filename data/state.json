@@ -2362,12 +2362,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 111,
+   "fails": 112,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 143,
+   "fails": 144,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -11123,6 +11123,7 @@
   "ashby:Rogo:84f68ebd-dd54-49de-a62f-b35f702a249a": "2026-11-13T00:19:54+00:00",
   "ashby:Rogo:8583df44-e294-4c32-af7e-4323b4002666": "2026-11-24T14:37:41+00:00",
   "ashby:Rogo:89f4dbe1-cb4e-4d83-852c-692599df52fa": "2026-11-13T00:19:54+00:00",
+  "ashby:Rogo:8acdb4ca-e0e4-4600-b012-ff850b145ebe": "2026-12-05T23:37:35+00:00",
   "ashby:Rogo:8bf8c23a-7138-4fef-91a7-8ade53b3af75": "2026-11-13T00:19:54+00:00",
   "ashby:Rogo:91b2ceda-c980-4dda-b26e-ab060d62d6b0": "2026-12-02T16:37:34+00:00",
   "ashby:Rogo:92c32bce-b734-4129-98da-b27d3649756d": "2026-11-13T00:19:54+00:00",
@@ -19970,6 +19971,7 @@
   "ashby:rogo:84f68ebd-dd54-49de-a62f-b35f702a249a": "2026-11-13T00:19:54+00:00",
   "ashby:rogo:8583df44-e294-4c32-af7e-4323b4002666": "2026-11-24T14:37:41+00:00",
   "ashby:rogo:89f4dbe1-cb4e-4d83-852c-692599df52fa": "2026-11-13T00:19:54+00:00",
+  "ashby:rogo:8acdb4ca-e0e4-4600-b012-ff850b145ebe": "2026-12-05T23:37:35+00:00",
   "ashby:rogo:8bf8c23a-7138-4fef-91a7-8ade53b3af75": "2026-11-13T00:19:54+00:00",
   "ashby:rogo:91b2ceda-c980-4dda-b26e-ab060d62d6b0": "2026-12-02T16:37:34+00:00",
   "ashby:rogo:92c32bce-b734-4129-98da-b27d3649756d": "2026-11-13T00:19:54+00:00",
@@ -37556,6 +37558,7 @@
   "greenhouse:flyzipline:8038186003": "2026-10-22T21:37:36+00:00",
   "greenhouse:flyzipline:8038244003": "2026-12-04T04:37:35+00:00",
   "greenhouse:flyzipline:8039201003": "2026-12-04T20:37:37+00:00",
+  "greenhouse:flyzipline:8040234003": "2026-12-05T23:37:35+00:00",
   "greenhouse:flyzipline:8040626003": "2026-12-05T22:37:33+00:00",
   "greenhouse:flyzipline:8040720003": "2026-10-30T00:37:39+00:00",
   "greenhouse:flyzipline:8040723003": "2026-10-30T00:37:39+00:00",
@@ -48357,6 +48360,7 @@
   "greenhouse:wppmedia:5454213008": "2026-11-29T19:37:35+00:00",
   "greenhouse:wppmedia:5454527008": "2026-12-03T11:32:05+00:00",
   "greenhouse:wppmedia:5454841008": "2026-10-28T17:37:34+00:00",
+  "greenhouse:wppmedia:5454866008": "2026-12-05T23:37:35+00:00",
   "greenhouse:wppmedia:5454869008": "2026-10-26T15:56:23+00:00",
   "greenhouse:wppmedia:5454892008": "2026-11-23T05:37:35+00:00",
   "greenhouse:wppmedia:5454915008": "2026-12-04T16:37:34+00:00",
@@ -94822,6 +94826,7 @@
   "workable:pavago:4FF1AECF8E": "2026-11-13T04:37:33+00:00",
   "workable:pavago:5027B905FB": "2026-12-02T16:37:34+00:00",
   "workable:pavago:5054D6CD92": "2026-11-24T19:37:40+00:00",
+  "workable:pavago:50659E3C1D": "2026-12-05T23:37:35+00:00",
   "workable:pavago:5090C8384C": "2026-11-13T04:37:33+00:00",
   "workable:pavago:50DFC5A057": "2026-11-20T19:37:43+00:00",
   "workable:pavago:5102A4F07A": "2026-11-13T21:37:33+00:00",
@@ -95266,6 +95271,7 @@
   "workable:pavago:9B3EE5EA43": "2026-11-30T21:37:34+00:00",
   "workable:pavago:9B722B9428": "2026-11-13T04:37:33+00:00",
   "workable:pavago:9BFDA25171": "2026-11-18T20:37:37+00:00",
+  "workable:pavago:9C2F8C57D9": "2026-12-05T23:37:35+00:00",
   "workable:pavago:9C7192FA85": "2026-11-12T20:37:37+00:00",
   "workable:pavago:9CC2DC036F": "2026-11-20T20:13:23+00:00",
   "workable:pavago:9D0EAE76C2": "2026-12-01T20:37:34+00:00",
