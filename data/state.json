@@ -2354,12 +2354,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 90,
+   "fails": 91,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 122,
+   "fails": 123,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -12552,6 +12552,7 @@
   "ashby:aleroy:5de8f6c1-c28f-4b59-ae7c-86418782de86": "2026-11-24T02:37:36+00:00",
   "ashby:aleroy:5f7d8d88-45c0-4fca-8a68-866a5889bd8c": "2026-11-25T08:37:35+00:00",
   "ashby:aleroy:c82bae15-bd82-4d1b-864f-a0368ef86f26": "2026-11-24T02:37:36+00:00",
+  "ashby:algodriven:2b9e64ad-8860-478a-9394-94797bcec098": "2026-12-05T05:37:36+00:00",
   "ashby:alta-ares:02db71fb-9524-435e-8f96-4053011581c1": "2026-11-13T23:37:33+00:00",
   "ashby:alta-ares:03a92673-92db-484e-962f-ba086f6f53c4": "2026-11-13T23:37:33+00:00",
   "ashby:alta-ares:0b8b9a87-8df5-4619-81e7-53160ce14dfe": "2026-11-13T23:37:33+00:00",
@@ -24551,6 +24552,7 @@
   "greenhouse:andurilindustries:5270660007": "2026-10-23T07:29:52+00:00",
   "greenhouse:andurilindustries:5270680007": "2026-12-05T01:37:42+00:00",
   "greenhouse:andurilindustries:5270712007": "2026-12-05T02:37:37+00:00",
+  "greenhouse:andurilindustries:5270752007": "2026-12-05T05:37:36+00:00",
   "greenhouse:andurilindustries:5270839007": "2026-11-10T21:37:40+00:00",
   "greenhouse:andurilindustries:5270855007": "2026-10-28T22:37:36+00:00",
   "greenhouse:andurilindustries:5270947007": "2026-10-21T13:37:37+00:00",
@@ -24729,6 +24731,7 @@
   "greenhouse:andurilindustries:5277825007": "2026-10-28T01:19:19+00:00",
   "greenhouse:andurilindustries:5277829007": "2026-10-28T00:37:33+00:00",
   "greenhouse:andurilindustries:5277864007": "2026-10-28T17:37:34+00:00",
+  "greenhouse:andurilindustries:5277870007": "2026-12-05T05:37:36+00:00",
   "greenhouse:andurilindustries:5277872007": "2026-11-06T02:37:36+00:00",
   "greenhouse:andurilindustries:5277890007": "2026-10-28T04:37:35+00:00",
   "greenhouse:andurilindustries:5277965007": "2026-11-11T12:37:34+00:00",
@@ -77488,6 +77491,7 @@
   "recruitee:hudsonmanpower:2846203": "2026-11-30T13:37:43+00:00",
   "recruitee:hudsonmanpower:2848584": "2026-12-01T12:37:40+00:00",
   "recruitee:hudsonmanpower:2853342": "2026-12-03T07:37:36+00:00",
+  "recruitee:hudsonmanpower:2853957": "2026-12-05T05:37:36+00:00",
   "recruitee:hudsonmanpower:2855811": "2026-12-04T07:53:55+00:00",
   "recruitee:hudsonmanpower:2855823": "2026-12-04T08:37:36+00:00",
   "recruitee:hudsonmanpower:2857094": "2026-12-04T12:37:40+00:00",
@@ -81690,6 +81694,7 @@
   "smartrecruiters:RHG:744000155493989": "2026-11-28T13:37:35+00:00",
   "smartrecruiters:RHG:744000155731630": "2026-11-29T13:37:34+00:00",
   "smartrecruiters:RHG:744000156320730": "2026-12-03T14:37:36+00:00",
+  "smartrecruiters:RHG:744000156555140": "2026-12-05T05:37:36+00:00",
   "smartrecruiters:RHG:744000156766155": "2026-10-21T10:37:36+00:00",
   "smartrecruiters:RHG:744000157037571": "2026-10-22T05:37:35+00:00",
   "smartrecruiters:RHG:744000157040679": "2026-10-22T06:37:33+00:00",
@@ -88268,6 +88273,7 @@
   "workable:d2b-1:9F3E480B92": "2026-11-13T00:19:54+00:00",
   "workable:d2b-1:9FD85635B8": "2026-10-29T04:37:34+00:00",
   "workable:d2b-1:A028F6FC28": "2026-11-13T00:19:54+00:00",
+  "workable:d2b-1:A06C8AD975": "2026-12-05T05:37:36+00:00",
   "workable:d2b-1:A08C6F5A30": "2026-11-17T13:37:34+00:00",
   "workable:d2b-1:A2D46D9EC1": "2026-11-23T06:37:34+00:00",
   "workable:d2b-1:A31210BEE4": "2026-11-13T00:19:54+00:00",
@@ -90661,6 +90667,7 @@
   "workable:fuku:B36E041BDC": "2026-11-11T08:37:34+00:00",
   "workable:fuku:B3820A4A0A": "2026-11-13T00:19:54+00:00",
   "workable:fuku:B4057F4F1E": "2026-11-13T00:19:54+00:00",
+  "workable:fuku:B44D3D22E3": "2026-12-05T05:37:36+00:00",
   "workable:fuku:B493FD01AC": "2026-11-16T14:37:35+00:00",
   "workable:fuku:B4F851E9F3": "2026-11-16T14:37:35+00:00",
   "workable:fuku:B530CF6093": "2026-11-18T07:37:33+00:00",
