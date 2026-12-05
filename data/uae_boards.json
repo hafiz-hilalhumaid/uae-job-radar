@@ -4268,6 +4268,15 @@
   "uae_jobs": 1,
   "via": "sweep"
  },
+ "workable:flatgigs": {
+  "ats": "workable",
+  "found": "2026-12-05",
+  "id": "flatgigs",
+  "last_uae": "2026-12-05",
+  "name": "Flatgigs",
+  "uae_jobs": 3,
+  "via": "sweep"
+ },
  "workable:flexxon-1": {
   "ats": "workable",
   "found": "2026-09-30",
@@ -4283,6 +4292,15 @@
   "id": "flowerbx",
   "last_uae": "2026-10-13",
   "name": "Flowerbx",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "workable:focus-interpreting": {
+  "ats": "workable",
+  "found": "2026-12-05",
+  "id": "focus-interpreting",
+  "last_uae": "2026-12-05",
+  "name": "Focus Interpreting",
   "uae_jobs": 1,
   "via": "sweep"
  },
