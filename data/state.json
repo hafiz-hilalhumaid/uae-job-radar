@@ -2354,12 +2354,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 87,
+   "fails": 88,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 119,
+   "fails": 120,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -13939,6 +13939,7 @@
   "ashby:clickhouse:368bda6e-28bf-43ff-b2ec-3e3a6ad66a8d": "2026-11-13T00:19:54+00:00",
   "ashby:clickhouse:3787b9f2-3184-4ed5-b78e-6454d5631f3d": "2026-10-27T18:37:37+00:00",
   "ashby:clickhouse:38d11d05-ca9b-416a-90f8-2fa28e8cee38": "2026-12-02T18:37:37+00:00",
+  "ashby:clickhouse:399ca6d5-9a30-40f7-ba58-7a712bb17831": "2026-12-05T02:37:37+00:00",
   "ashby:clickhouse:39e42a38-1cbf-40c7-b373-717b4cdddbac": "2026-11-13T11:37:36+00:00",
   "ashby:clickhouse:3bdf2378-11ae-4406-aa8a-60c18bd2a386": "2026-11-13T00:19:54+00:00",
   "ashby:clickhouse:40a07d4e-3b7e-49c0-afd4-2f4dff005d1a": "2026-10-22T14:37:35+00:00",
@@ -24540,6 +24541,7 @@
   "greenhouse:andurilindustries:5270657007": "2026-10-22T06:37:33+00:00",
   "greenhouse:andurilindustries:5270660007": "2026-10-23T07:29:52+00:00",
   "greenhouse:andurilindustries:5270680007": "2026-12-05T01:37:42+00:00",
+  "greenhouse:andurilindustries:5270712007": "2026-12-05T02:37:37+00:00",
   "greenhouse:andurilindustries:5270752007": "2026-10-21T04:37:33+00:00",
   "greenhouse:andurilindustries:5270839007": "2026-11-10T21:37:40+00:00",
   "greenhouse:andurilindustries:5270855007": "2026-10-28T22:37:36+00:00",
@@ -27604,6 +27606,7 @@
   "greenhouse:binance:5010193101": "2026-10-21T14:37:36+00:00",
   "greenhouse:binance:5010207101": "2026-11-12T04:37:39+00:00",
   "greenhouse:binance:5010474101": "2026-12-04T11:37:35+00:00",
+  "greenhouse:binance:5010675101": "2026-12-05T02:37:37+00:00",
   "greenhouse:binance:5010677101": "2026-11-12T08:37:36+00:00",
   "greenhouse:binance:5010885101": "2026-11-03T09:37:40+00:00",
   "greenhouse:binance:5011227101": "2026-10-23T08:37:36+00:00",
@@ -31061,6 +31064,7 @@
   "greenhouse:cloudflare:8304122": "2026-10-21T19:37:34+00:00",
   "greenhouse:cloudflare:8304143": "2026-10-21T19:37:34+00:00",
   "greenhouse:cloudflare:8304438": "2026-10-22T19:37:39+00:00",
+  "greenhouse:cloudflare:8304855": "2026-12-05T02:37:37+00:00",
   "greenhouse:cloudflare:8305918": "2026-10-22T13:37:36+00:00",
   "greenhouse:cloudflare:8306486": "2026-11-04T23:37:35+00:00",
   "greenhouse:cloudflare:8306580": "2026-10-23T16:37:38+00:00",
@@ -37759,6 +37763,7 @@
   "greenhouse:gibsondunn:4527217009": "2026-12-01T00:37:36+00:00",
   "greenhouse:gibsondunn:4527219009": "2026-12-01T01:40:01+00:00",
   "greenhouse:gibsondunn:4529734009": "2026-12-01T22:37:39+00:00",
+  "greenhouse:gibsondunn:4530453009": "2026-12-05T02:37:37+00:00",
   "greenhouse:gibsondunn:4531164009": "2026-12-02T20:37:41+00:00",
   "greenhouse:gibsondunn:4532652009": "2026-12-04T10:37:46+00:00",
   "greenhouse:gitlab:8396674002": "2026-11-13T00:19:54+00:00",
@@ -74774,6 +74779,7 @@
   "lever:paytm:271d28ce-e61c-4216-b7d4-adddd79eefa6": "2026-11-13T00:19:54+00:00",
   "lever:paytm:29e9e3b7-9fc2-450a-a13f-1735b3711475": "2026-11-13T00:19:54+00:00",
   "lever:paytm:2a7f30b5-4a32-47a7-997c-27140eb06fb4": "2026-10-23T09:37:42+00:00",
+  "lever:paytm:2a95d899-9540-4a5c-bf95-249745ed82c3": "2026-12-05T02:37:37+00:00",
   "lever:paytm:2aee5204-aade-4cf3-9f9e-9d6b8dfc3d20": "2026-11-13T00:19:54+00:00",
   "lever:paytm:2c5ebb59-d8ec-4cd9-b88e-5ea2ce1f593e": "2026-10-29T08:37:33+00:00",
   "lever:paytm:2cf26fd0-439d-4425-8d30-e1ff5d7380bf": "2026-11-13T00:19:54+00:00",
@@ -90805,6 +90811,7 @@
   "workable:fuku:C13200B1A8": "2026-11-23T02:37:36+00:00",
   "workable:fuku:C136033D9D": "2026-11-27T08:25:53+00:00",
   "workable:fuku:C1C03E69E4": "2026-11-13T00:19:54+00:00",
+  "workable:fuku:C1D88988F1": "2026-12-05T02:37:37+00:00",
   "workable:fuku:C1F724018B": "2026-11-13T00:19:54+00:00",
   "workable:fuku:C25BE7F5C0": "2026-11-05T04:37:34+00:00",
   "workable:fuku:C2831B3456": "2026-11-16T03:37:37+00:00",
