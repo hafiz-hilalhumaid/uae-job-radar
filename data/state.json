@@ -2358,12 +2358,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 118,
+   "fails": 119,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 150,
+   "fails": 151,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -11487,6 +11487,7 @@
   "ashby:Snowflake:9befd7fb-dd0d-445c-b349-21cf2265821c": "2026-11-13T00:19:54+00:00",
   "ashby:Snowflake:9d29d7a3-e42b-4a47-adc7-896eb60ffbc7": "2026-11-29T17:37:34+00:00",
   "ashby:Snowflake:9da775b9-2bdf-4ef2-a59a-ffc49381459d": "2026-11-14T21:37:39+00:00",
+  "ashby:Snowflake:9ddf62ba-c9ba-4964-a736-6599a19913df": "2026-12-06T05:37:35+00:00",
   "ashby:Snowflake:9df37703-8086-48e7-93cc-3df4978c382d": "2026-11-13T00:19:54+00:00",
   "ashby:Snowflake:9dfe3597-a930-4aae-8b3c-acd2863df01f": "2026-11-17T11:37:35+00:00",
   "ashby:Snowflake:9e0ae021-f264-4efb-bc80-26c04bd06df6": "2026-11-13T00:19:54+00:00",
@@ -20379,6 +20380,7 @@
   "ashby:snowflake:9befd7fb-dd0d-445c-b349-21cf2265821c": "2026-11-13T00:19:54+00:00",
   "ashby:snowflake:9d29d7a3-e42b-4a47-adc7-896eb60ffbc7": "2026-11-29T17:37:34+00:00",
   "ashby:snowflake:9da775b9-2bdf-4ef2-a59a-ffc49381459d": "2026-11-14T21:37:39+00:00",
+  "ashby:snowflake:9ddf62ba-c9ba-4964-a736-6599a19913df": "2026-12-06T05:37:35+00:00",
   "ashby:snowflake:9df37703-8086-48e7-93cc-3df4978c382d": "2026-11-13T00:19:54+00:00",
   "ashby:snowflake:9dfe3597-a930-4aae-8b3c-acd2863df01f": "2026-11-17T11:37:35+00:00",
   "ashby:snowflake:9e0ae021-f264-4efb-bc80-26c04bd06df6": "2026-11-13T00:19:54+00:00",
@@ -24651,6 +24653,7 @@
   "greenhouse:andurilindustries:5272035007": "2026-10-23T15:37:38+00:00",
   "greenhouse:andurilindustries:5272037007": "2026-10-23T15:37:38+00:00",
   "greenhouse:andurilindustries:5272039007": "2026-11-06T15:37:36+00:00",
+  "greenhouse:andurilindustries:5272046007": "2026-12-06T05:37:35+00:00",
   "greenhouse:andurilindustries:5272338007": "2026-10-22T15:37:37+00:00",
   "greenhouse:andurilindustries:5272342007": "2026-10-22T15:37:37+00:00",
   "greenhouse:andurilindustries:5272349007": "2026-10-23T17:37:36+00:00",
@@ -49406,6 +49409,7 @@
   "greenhouse:zscaler:5268698007": "2026-10-23T02:37:34+00:00",
   "greenhouse:zscaler:5268700007": "2026-12-06T03:57:28+00:00",
   "greenhouse:zscaler:5269086007": "2026-11-02T04:37:34+00:00",
+  "greenhouse:zscaler:5269088007": "2026-12-06T05:37:35+00:00",
   "greenhouse:zscaler:5269090007": "2026-10-29T22:37:33+00:00",
   "greenhouse:zscaler:5269094007": "2026-10-27T08:37:35+00:00",
   "greenhouse:zscaler:5269096007": "2026-11-10T07:37:33+00:00",
@@ -50008,6 +50012,7 @@
   "lever:crypto:6fd7116b-ee7e-401c-9b22-4f0ddbc2747a": "2026-11-23T19:37:36+00:00",
   "lever:crypto:70f68cf9-7411-4287-bce5-eea4db10d8ac": "2026-11-19T18:37:35+00:00",
   "lever:crypto:71fd9b65-656b-4b82-96ae-ca71008ddec4": "2026-11-20T03:37:36+00:00",
+  "lever:crypto:75b85494-0c03-493c-88f4-246bad52980f": "2026-12-06T05:37:35+00:00",
   "lever:crypto:75c15a62-23fa-45de-b844-08eca2995d10": "2026-12-02T08:37:35+00:00",
   "lever:crypto:7983ff1a-dd4a-45c2-9f6a-dda28ccca9ce": "2026-11-02T11:37:34+00:00",
   "lever:crypto:80c45ae6-12a4-4761-a298-f8bfa14fc679": "2026-11-19T23:37:32+00:00",
@@ -78080,6 +78085,7 @@
   "recruitee:unitedalsaqergroup:2789715": "2026-12-04T05:37:35+00:00",
   "recruitee:unitedalsaqergroup:2789801": "2026-12-04T07:53:55+00:00",
   "recruitee:unitedalsaqergroup:2790103": "2026-12-04T11:37:35+00:00",
+  "recruitee:unitedalsaqergroup:2793190": "2026-12-06T05:37:35+00:00",
   "recruitee:unitedalsaqergroup:2793370": "2026-10-22T08:37:39+00:00",
   "recruitee:unitedalsaqergroup:2793498": "2026-10-22T08:37:39+00:00",
   "recruitee:unitedalsaqergroup:2803049": "2026-10-30T07:37:35+00:00",
@@ -86867,6 +86873,7 @@
   "workable:d2b-1:1529DA2FC9": "2026-11-13T00:19:54+00:00",
   "workable:d2b-1:1554FEE147": "2026-11-05T02:25:22+00:00",
   "workable:d2b-1:1620F31CEC": "2026-11-11T04:37:35+00:00",
+  "workable:d2b-1:16F1007A10": "2026-12-06T05:37:35+00:00",
   "workable:d2b-1:177AAD6425": "2026-11-13T00:19:54+00:00",
   "workable:d2b-1:17EBF83A80": "2026-11-13T00:19:54+00:00",
   "workable:d2b-1:1867EC070B": "2026-11-13T00:19:54+00:00",
