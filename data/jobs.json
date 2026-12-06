@@ -243,29 +243,6 @@
   "url": "https://jobs.ashbyhq.com/cohere/291e5dee-dcda-49e6-a1b6-dae0d48f80af",
   "workplace": "Hybrid"
  },
- "ashby:cohere:69a9ab2e-a7eb-4c4f-825a-5c25cf063900": {
-  "category": "ai",
-  "closed_at": "2026-10-07T17:37:36+00:00",
-  "company": "Cohere",
-  "company_key": "ashby:cohere",
-  "fingerprint": "cohere|forward deployed engineer infrastructure specialist|uae",
-  "first_seen": "2026-09-24T20:59:40+00:00",
-  "flags": [
-   "regional/remote"
-  ],
-  "loc_type": "regional",
-  "location": "United Kingdom, Brussels, Europe, Munich, London, Edinburgh, Paris, Berlin, France, Middle East, Frankfurt, Belgium",
-  "notified": "seed",
-  "posted_at": "2025-12-10T00:32:26.898+00:00",
-  "salary": "",
-  "score": 56,
-  "source": "ashby",
-  "status": "closed",
-  "title": "Forward Deployed Engineer, Infrastructure Specialist (Europe)",
-  "uid": "ashby:cohere:69a9ab2e-a7eb-4c4f-825a-5c25cf063900",
-  "url": "https://jobs.ashbyhq.com/cohere/69a9ab2e-a7eb-4c4f-825a-5c25cf063900",
-  "workplace": "Hybrid"
- },
  "ashby:cohere:75c0032c-7200-48bf-9d6d-355880dd93d9": {
   "category": "ai",
   "company": "Cohere",
