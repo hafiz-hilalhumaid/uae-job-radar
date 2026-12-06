@@ -5048,27 +5048,6 @@
   "url": "https://jobs.lever.co/jobgether/c08eee00-dbd7-4bff-830b-0516e7cca0da",
   "workplace": "remote"
  },
- "lever:jobgether:cf1475e4-4805-4542-8d79-413f458f59b2": {
-  "category": "software",
-  "closed_at": "2026-10-07T07:37:34+00:00",
-  "company": "Jobgether",
-  "company_key": "lever:jobgether",
-  "fingerprint": "jobgether|senior software engineer quality|uae",
-  "first_seen": "2026-10-05T21:37:36+00:00",
-  "flags": [],
-  "loc_type": "uae",
-  "location": "United Arab Emirates",
-  "notified": "instant",
-  "posted_at": "2026-09-30T08:05:58.498000+00:00",
-  "salary": "",
-  "score": 70,
-  "source": "lever",
-  "status": "closed",
-  "title": "Senior Software Engineer, Quality",
-  "uid": "lever:jobgether:cf1475e4-4805-4542-8d79-413f458f59b2",
-  "url": "https://jobs.lever.co/jobgether/cf1475e4-4805-4542-8d79-413f458f59b2",
-  "workplace": "remote"
- },
  "lever:jobgether:d1fdc68c-7296-4ade-a52d-122a933b4722": {
   "category": "frontend",
   "closed_at": "2026-10-19T11:37:33+00:00",
