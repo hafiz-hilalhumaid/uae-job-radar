@@ -4700,6 +4700,15 @@
   "uae_jobs": 39,
   "via": "sweep"
  },
+ "workable:meraki-global": {
+  "ats": "workable",
+  "found": "2026-12-07",
+  "id": "meraki-global",
+  "last_uae": "2026-12-07",
+  "name": "Meraki Global",
+  "uae_jobs": 17,
+  "via": "sweep"
+ },
  "workable:mira-construction-l-dot-l-c-1": {
   "ats": "workable",
   "found": "2026-09-28",
@@ -4715,6 +4724,15 @@
   "id": "mm-coaching-limited",
   "last_uae": "2026-12-07",
   "name": "Mm Coaching Limited",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "workable:moyasar-financial-company-1": {
+  "ats": "workable",
+  "found": "2026-12-07",
+  "id": "moyasar-financial-company-1",
+  "last_uae": "2026-12-07",
+  "name": "Moyasar Financial Company 1",
   "uae_jobs": 1,
   "via": "sweep"
  },
@@ -4742,6 +4760,15 @@
   "id": "nawy-real-estate",
   "last_uae": "2026-12-07",
   "name": "Nawy Real Estate",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "workable:noble-panacea": {
+  "ats": "workable",
+  "found": "2026-12-07",
+  "id": "noble-panacea",
+  "last_uae": "2026-12-07",
+  "name": "Noble Panacea",
   "uae_jobs": 1,
   "via": "sweep"
  },
