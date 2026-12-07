@@ -1331,15 +1331,6 @@
   "uae_jobs": 1,
   "via": "sweep"
  },
- "greenhouse:cribl": {
-  "ats": "greenhouse",
-  "found": "2026-10-28",
-  "id": "cribl",
-  "last_uae": "2026-11-30",
-  "name": "Cribl",
-  "uae_jobs": 1,
-  "via": "sweep"
- },
  "greenhouse:crunchyroll": {
   "ats": "greenhouse",
   "found": "2026-10-10",
