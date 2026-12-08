@@ -4177,7 +4177,6 @@
  },
  "greenhouse:audiomob:4988498101": {
   "category": "software",
-  "closed_at": "2026-12-01T09:37:34+00:00",
   "company": "Audiomob",
   "company_key": "greenhouse:audiomob",
   "fingerprint": "audiomob|software engineer|abudhabi",
@@ -4192,7 +4191,7 @@
   "salary": "",
   "score": 65,
   "source": "greenhouse",
-  "status": "closed",
+  "status": "open",
   "title": "Software Engineer (SDK, Unity)",
   "uid": "greenhouse:audiomob:4988498101",
   "url": "https://job-boards.eu.greenhouse.io/audiomob/jobs/4988498101",
