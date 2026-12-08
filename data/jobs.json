@@ -728,27 +728,6 @@
   "url": "https://jobs.ashbyhq.com/noda-ai/08a9faf2-76a9-496a-80da-b77384aa9041",
   "workplace": ""
  },
- "ashby:northslope-technologies:4bc4c6db-dd4c-489a-a569-a65ccfaca9f4": {
-  "category": "ai",
-  "closed_at": "2026-10-09T15:37:37+00:00",
-  "company": "Northslope Technologies",
-  "company_key": "ashby:northslope-technologies",
-  "fingerprint": "northslope|forward deployed software engineer|dubai",
-  "first_seen": "2026-09-28T23:32:12+00:00",
-  "flags": [],
-  "loc_type": "uae",
-  "location": "Dubai, Abu Dhabi, United Arab Emirates",
-  "notified": "seed",
-  "posted_at": "2026-03-04T12:45:06.485+00:00",
-  "salary": "",
-  "score": 75,
-  "source": "ashby",
-  "status": "closed",
-  "title": "Forward Deployed Software Engineer",
-  "uid": "ashby:northslope-technologies:4bc4c6db-dd4c-489a-a569-a65ccfaca9f4",
-  "url": "https://jobs.ashbyhq.com/northslope-technologies/4bc4c6db-dd4c-489a-a569-a65ccfaca9f4",
-  "workplace": "Hybrid"
- },
  "ashby:odewithanthropic:a546a133-5856-4372-a960-f3632bec207f": {
   "category": "software",
   "company": "Ode with Anthropic",
