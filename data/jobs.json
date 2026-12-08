@@ -5910,6 +5910,26 @@
   "url": "https://sullyai.teamtailor.com/jobs/8508045-forward-deployed-engineer-fde",
   "workplace": "On-site"
  },
+ "workable:alex-staff-agency-careers:9AEA0B2AE8": {
+  "category": "fullstack",
+  "company": "Alex Staff Agency Careers",
+  "company_key": "workable:alex-staff-agency-careers",
+  "fingerprint": "alexstaffagencycareers|full stack product developer robotics software|dubai",
+  "first_seen": "2026-12-08T17:37:34+00:00",
+  "flags": [],
+  "loc_type": "uae",
+  "location": "Dubai, Dubai, United Arab Emirates",
+  "notified": "queued",
+  "posted_at": "2026-12-08",
+  "salary": "",
+  "score": 60,
+  "source": "workable",
+  "status": "open",
+  "title": "Full-Stack Product Developer - Robotics Software",
+  "uid": "workable:alex-staff-agency-careers:9AEA0B2AE8",
+  "url": "https://apply.workable.com/j/9AEA0B2AE8",
+  "workplace": "Remote"
+ },
  "workable:bbgc:202D26D02B": {
   "category": "fullstack",
   "company": "Bbgc",
