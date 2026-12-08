@@ -5353,6 +5353,7 @@
  },
  "recruitee:techbizglobal:2784618": {
   "category": "fullstack",
+  "closed_at": "2026-12-08T13:37:40+00:00",
   "company": "TechBiz Global GmbH",
   "company_key": "recruitee:techbizglobal",
   "fingerprint": "techbizglobalgmbh|senior full stack and ai engineer lead trainer for a 3 day hands on programme|abudhabi",
@@ -5367,7 +5368,7 @@
   "salary": "",
   "score": 47,
   "source": "recruitee",
-  "status": "open",
+  "status": "closed",
   "title": "Senior Full-Stack and AI Engineer (Azure, Databricks) — Lead Trainer for a 3-day hands-on programme",
   "uid": "recruitee:techbizglobal:2784618",
   "url": "https://jobs.techbiz.global/o/senior-full-stack-and-ai-engineer-azure-databricks-lead-trainer-for-a-3-day-hands-on-programme",
