@@ -2366,12 +2366,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 58,
+   "fails": 59,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 225,
+   "fails": 226,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -18609,6 +18609,7 @@
   "ashby:openai:0ed35971-23c6-4723-a5c6-c24ce0ca8350": "2026-10-29T05:37:34+00:00",
   "ashby:openai:0ed5f6c7-3977-4da9-9961-202fe76de456": "2026-11-08T21:37:34+00:00",
   "ashby:openai:0f4da2b4-df8a-4560-809d-d0a6ac1ad9bc": "2026-11-08T21:37:34+00:00",
+  "ashby:openai:0f589a54-2a20-48ee-90ac-e89cd39606f4": "2026-12-09T02:38:11+00:00",
   "ashby:openai:0f58ac8e-6dd2-400d-9c34-29c62b7804b5": "2026-11-08T21:37:34+00:00",
   "ashby:openai:0f600ed1-d70a-4648-820f-a1d1da3f7617": "2026-10-28T18:37:36+00:00",
   "ashby:openai:0f887fe6-39f4-44f6-8ee5-230c3002f0d7": "2026-11-08T21:37:34+00:00",
@@ -57155,6 +57156,7 @@
   "lever:jobgether:4452d415-2d63-4e91-8ac2-983c91728a17": "2026-12-04T11:37:35+00:00",
   "lever:jobgether:445398b6-df63-4a12-8f9f-fab2dcb2ebff": "2026-11-17T08:37:34+00:00",
   "lever:jobgether:4457e2ee-b28d-420c-bad7-1535c17600da": "2026-11-18T03:37:36+00:00",
+  "lever:jobgether:445938c0-7c13-4187-ae76-dbc1d911babd": "2026-12-09T02:38:11+00:00",
   "lever:jobgether:445b80a2-7052-443d-ab1e-8840060f0f70": "2026-11-24T20:37:36+00:00",
   "lever:jobgether:44609dd1-5a1a-468b-b76f-73340d275a64": "2026-11-16T06:37:33+00:00",
   "lever:jobgether:44609f9e-4822-4b99-99e1-b57fbded1d7b": "2026-12-03T13:37:50+00:00",
@@ -64123,6 +64125,7 @@
   "lever:jobgether:8ea0763d-04c2-460d-b1c7-31c95e07b37c": "2026-11-09T12:37:38+00:00",
   "lever:jobgether:8ea14e9a-1da9-43f7-af37-79d55871c61c": "2026-11-18T10:37:36+00:00",
   "lever:jobgether:8ea2dd4d-fb5c-4ffe-a3e2-99767bc5a64e": "2026-11-27T07:37:45+00:00",
+  "lever:jobgether:8ea397b5-ad1f-4415-b01e-4b9addd06071": "2026-12-09T02:38:11+00:00",
   "lever:jobgether:8ea77782-b8f3-4e42-9043-90a356e008e4": "2026-11-12T05:37:35+00:00",
   "lever:jobgether:8ea9c796-8fb2-442d-a55b-887f698d2f20": "2026-11-16T09:37:34+00:00",
   "lever:jobgether:8eb4d778-1533-4b6e-a2ea-279f6aa7a670": "2026-11-10T12:37:38+00:00",
