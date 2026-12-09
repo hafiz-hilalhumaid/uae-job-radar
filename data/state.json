@@ -2366,12 +2366,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 73,
+   "fails": 74,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 240,
+   "fails": 241,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -11899,6 +11899,7 @@
   "ashby:TaptapSend:0344880b-14d4-4016-8c08-671925154744": "2026-11-13T00:19:54+00:00",
   "ashby:TaptapSend:0759cc3d-381a-4409-9168-9fd8b8c71ba1": "2026-11-13T00:19:54+00:00",
   "ashby:TaptapSend:0c65b8ca-14ce-44a4-bbe1-2f3ced781037": "2026-11-18T10:37:36+00:00",
+  "ashby:TaptapSend:10a942cd-18e8-4f95-8395-d74d56f2c5ab": "2026-12-09T16:39:49+00:00",
   "ashby:TaptapSend:122d33f9-34e8-443a-af6c-2603f7fbfce8": "2026-11-16T21:37:34+00:00",
   "ashby:TaptapSend:1ea6ec7b-bf3d-4ece-962b-27039eda1e6c": "2026-11-25T16:37:34+00:00",
   "ashby:TaptapSend:2c3018d1-6fcf-431a-9ffc-0ac84bbc6786": "2026-11-13T00:19:54+00:00",
@@ -21118,6 +21119,7 @@
   "ashby:taptapsend:0344880b-14d4-4016-8c08-671925154744": "2026-11-15T04:37:34+00:00",
   "ashby:taptapsend:0759cc3d-381a-4409-9168-9fd8b8c71ba1": "2026-11-15T04:37:34+00:00",
   "ashby:taptapsend:0c65b8ca-14ce-44a4-bbe1-2f3ced781037": "2026-11-18T10:37:36+00:00",
+  "ashby:taptapsend:10a942cd-18e8-4f95-8395-d74d56f2c5ab": "2026-12-09T16:39:49+00:00",
   "ashby:taptapsend:122d33f9-34e8-443a-af6c-2603f7fbfce8": "2026-11-16T21:37:34+00:00",
   "ashby:taptapsend:1ea6ec7b-bf3d-4ece-962b-27039eda1e6c": "2026-11-25T16:37:34+00:00",
   "ashby:taptapsend:2c3018d1-6fcf-431a-9ffc-0ac84bbc6786": "2026-11-15T04:37:34+00:00",
@@ -28294,6 +28296,7 @@
   "greenhouse:binance:5011782101": "2026-12-07T11:37:35+00:00",
   "greenhouse:binance:5011788101": "2026-10-26T08:37:35+00:00",
   "greenhouse:binance:5011790101": "2026-11-24T20:37:36+00:00",
+  "greenhouse:binance:5012231101": "2026-12-09T16:39:49+00:00",
   "greenhouse:binance:5012267101": "2026-12-06T07:37:35+00:00",
   "greenhouse:binance:5012269101": "2026-12-06T09:37:35+00:00",
   "greenhouse:binance:5012331101": "2026-12-09T04:37:35+00:00",
@@ -33299,6 +33302,7 @@
   "greenhouse:cssmerge:8974267002": "2026-12-07T16:37:34+00:00",
   "greenhouse:cssmerge:8974644002": "2026-12-07T19:37:52+00:00",
   "greenhouse:cssmerge:8974845002": "2026-12-07T20:37:34+00:00",
+  "greenhouse:cssmerge:8978756002": "2026-12-09T16:39:49+00:00",
   "greenhouse:databricks:4513122002": "2026-11-21T01:30:19+00:00",
   "greenhouse:databricks:4799387002": "2026-11-21T01:30:19+00:00",
   "greenhouse:databricks:5048461002": "2026-11-21T01:30:19+00:00",
@@ -35887,6 +35891,7 @@
   "greenhouse:ebury:5060350101": "2026-12-07T17:37:36+00:00",
   "greenhouse:ebury:5060355101": "2026-12-07T17:37:36+00:00",
   "greenhouse:ebury:5072639101": "2026-12-08T15:37:37+00:00",
+  "greenhouse:ebury:5073132101": "2026-12-09T16:39:49+00:00",
   "greenhouse:ebury:5073588101": "2026-12-09T14:37:33+00:00",
   "greenhouse:elastic:7348426": "2026-11-13T00:19:54+00:00",
   "greenhouse:elastic:7349982": "2026-11-13T00:19:54+00:00",
@@ -42250,6 +42255,7 @@
   "greenhouse:okx:8228205003": "2026-12-08T10:37:40+00:00",
   "greenhouse:okx:8229095003": "2026-12-09T04:37:35+00:00",
   "greenhouse:okx:8229096003": "2026-12-09T04:37:35+00:00",
+  "greenhouse:okx:8229876003": "2026-12-09T16:39:49+00:00",
   "greenhouse:oliver:7606425": "2026-11-20T15:37:37+00:00",
   "greenhouse:oliver:8018295": "2026-12-09T15:37:36+00:00",
   "greenhouse:oliver:8090705": "2026-11-17T12:37:35+00:00",
@@ -43317,7 +43323,6 @@
   "greenhouse:purestorage:8319769": "2026-10-27T21:17:27+00:00",
   "greenhouse:purestorage:8322276": "2026-11-05T21:37:34+00:00",
   "greenhouse:purestorage:8323411": "2026-11-11T04:37:35+00:00",
-  "greenhouse:purestorage:8323425": "2026-10-25T16:37:38+00:00",
   "greenhouse:purestorage:8323994": "2026-10-28T07:37:36+00:00",
   "greenhouse:purestorage:8324417": "2026-12-04T07:37:37+00:00",
   "greenhouse:purestorage:8324819": "2026-11-11T13:37:33+00:00",
