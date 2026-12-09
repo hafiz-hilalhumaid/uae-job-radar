@@ -4947,6 +4947,28 @@
   "url": "https://jobs.lever.co/jobgether/857be3a9-978b-4d12-a736-cdcb820b55cb",
   "workplace": "remote"
  },
+ "lever:jobgether:8b6b332c-2d90-4a46-a329-e20c6f3f9763": {
+  "category": "ai",
+  "company": "Jobgether",
+  "company_key": "lever:jobgether",
+  "fingerprint": "jobgether|ai native game dev or artist|uae",
+  "first_seen": "2026-12-09T11:38:19+00:00",
+  "flags": [
+   "visa/relocation"
+  ],
+  "loc_type": "uae",
+  "location": "United Arab Emirates",
+  "notified": "instant",
+  "posted_at": "2026-12-09T10:53:06.192000+00:00",
+  "salary": "",
+  "score": 74,
+  "source": "lever",
+  "status": "open",
+  "title": "AI-Native Game Dev or Artist",
+  "uid": "lever:jobgether:8b6b332c-2d90-4a46-a329-e20c6f3f9763",
+  "url": "https://jobs.lever.co/jobgether/8b6b332c-2d90-4a46-a329-e20c6f3f9763",
+  "workplace": "remote"
+ },
  "lever:jobgether:8d718cf3-b4d6-4a2b-a469-f7bf7f622dee": {
   "category": "software",
   "closed_at": "2026-10-12T03:37:35+00:00",
