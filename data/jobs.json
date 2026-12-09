@@ -879,6 +879,26 @@
   "url": "https://jobs.ashbyhq.com/qlub/975d7158-906a-4c7c-b74d-8ff2dbd55252",
   "workplace": "Remote"
  },
+ "ashby:qlub:e5211b9e-aa31-4a29-b914-4d47e859d9f8": {
+  "category": "ai",
+  "company": "Qlub",
+  "company_key": "ashby:qlub",
+  "fingerprint": "qlub|senior software engineer ai native development|dubai",
+  "first_seen": "2026-12-09T14:37:33+00:00",
+  "flags": [],
+  "loc_type": "uae",
+  "location": "Dubai, UAE, Abu Dhabi, UAE, United Arab Emirates",
+  "notified": "instant",
+  "posted_at": "2026-12-09T13:39:36.613+00:00",
+  "salary": "",
+  "score": 76,
+  "source": "ashby",
+  "status": "open",
+  "title": "Senior Software Engineer, AI-Native Development",
+  "uid": "ashby:qlub:e5211b9e-aa31-4a29-b914-4d47e859d9f8",
+  "url": "https://jobs.ashbyhq.com/qlub/e5211b9e-aa31-4a29-b914-4d47e859d9f8",
+  "workplace": ""
+ },
  "ashby:tenex:2d7af4e6-8cba-464f-af02-dcf6d2451f1a": {
   "category": "ai",
   "company": "Tenex",
