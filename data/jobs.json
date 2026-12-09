@@ -1,6 +1,7 @@
 {
  "ashby:Rogo:095f7c1c-ff93-4a4a-9425-a2a628414c58": {
   "category": "ai",
+  "closed_at": "2026-12-09T18:37:39+00:00",
   "company": "Rogo",
   "company_key": "ashby:Rogo",
   "fingerprint": "rogo|forward deployed banker middle east|dubai",
@@ -13,7 +14,7 @@
   "salary": "",
   "score": 62,
   "source": "ashby",
-  "status": "open",
+  "status": "closed",
   "title": "Forward Deployed Banker, Middle East",
   "uid": "ashby:Rogo:095f7c1c-ff93-4a4a-9425-a2a628414c58",
   "url": "https://jobs.ashbyhq.com/Rogo/095f7c1c-ff93-4a4a-9425-a2a628414c58",
