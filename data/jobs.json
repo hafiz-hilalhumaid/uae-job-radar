@@ -5445,6 +5445,28 @@
   "url": "https://ewor.com/o/agentic-ai-co-founder-cmo-100-remote-mfd-29",
   "workplace": ""
  },
+ "recruitee:sfors:2733201": {
+  "category": "ai",
+  "company": "Sfors",
+  "company_key": "recruitee:sfors",
+  "fingerprint": "sfors|ml ai engineer|dubai",
+  "first_seen": "2026-12-10T23:37:35+00:00",
+  "flags": [
+   "20+ yrs asked"
+  ],
+  "loc_type": "uae",
+  "location": "Dubai, Dubai, United Arab Emirates",
+  "notified": "seed",
+  "posted_at": "2026-09-03 12:59:10 UTC",
+  "salary": "",
+  "score": 50,
+  "source": "recruitee",
+  "status": "open",
+  "title": "ML/AI Engineer",
+  "uid": "recruitee:sfors:2733201",
+  "url": "https://sfors.recruitee.com/o/mlai-engineer",
+  "workplace": ""
+ },
  "recruitee:techbizglobal:2784618": {
   "category": "fullstack",
   "closed_at": "2026-12-08T13:37:40+00:00",
