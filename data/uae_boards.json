@@ -401,6 +401,15 @@
   "uae_jobs": 6,
   "via": "sweep"
  },
+ "ashby:echeloncareers": {
+  "ats": "ashby",
+  "found": "2026-12-10",
+  "id": "echeloncareers",
+  "last_uae": "2026-12-10",
+  "name": "Echeloncareers",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
  "ashby:elevenlabs": {
   "ats": "ashby",
   "found": "2026-09-28",
@@ -416,6 +425,15 @@
   "id": "ema",
   "last_uae": "2026-12-10",
   "name": "Ema",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "ashby:epackpro": {
+  "ats": "ashby",
+  "found": "2026-12-10",
+  "id": "epackpro",
+  "last_uae": "2026-12-10",
+  "name": "Epackpro",
   "uae_jobs": 1,
   "via": "sweep"
  },
@@ -444,6 +462,33 @@
   "last_uae": "2026-12-10",
   "name": "Harmattan Ai",
   "uae_jobs": 2,
+  "via": "sweep"
+ },
+ "ashby:harvey": {
+  "ats": "ashby",
+  "found": "2026-12-10",
+  "id": "harvey",
+  "last_uae": "2026-12-10",
+  "name": "Harvey",
+  "uae_jobs": 4,
+  "via": "sweep"
+ },
+ "ashby:hebbia-ai": {
+  "ats": "ashby",
+  "found": "2026-12-10",
+  "id": "hebbia-ai",
+  "last_uae": "2026-12-10",
+  "name": "Hebbia Ai",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "ashby:hopper": {
+  "ats": "ashby",
+  "found": "2026-12-10",
+  "id": "hopper",
+  "last_uae": "2026-12-10",
+  "name": "Hopper",
+  "uae_jobs": 1,
   "via": "sweep"
  },
  "ashby:horizon3ai": {
@@ -561,6 +606,15 @@
   "last_uae": "2026-12-10",
   "name": "Lilt Production",
   "uae_jobs": 11,
+  "via": "sweep"
+ },
+ "ashby:lumaai": {
+  "ats": "ashby",
+  "found": "2026-12-10",
+  "id": "lumaai",
+  "last_uae": "2026-12-10",
+  "name": "Lumaai",
+  "uae_jobs": 1,
   "via": "sweep"
  },
  "ashby:nebuly": {
@@ -769,6 +823,15 @@
   "uae_jobs": 1,
   "via": "sweep"
  },
+ "ashby:sitecore": {
+  "ats": "ashby",
+  "found": "2026-12-10",
+  "id": "sitecore",
+  "last_uae": "2026-12-10",
+  "name": "Sitecore",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
  "ashby:skyflow": {
   "ats": "ashby",
   "found": "2026-10-01",
@@ -902,6 +965,15 @@
   "last_uae": "2026-12-10",
   "name": "Universalagi",
   "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "ashby:uptimeai": {
+  "ats": "ashby",
+  "found": "2026-12-10",
+  "id": "uptimeai",
+  "last_uae": "2026-12-10",
+  "name": "Uptimeai",
+  "uae_jobs": 5,
   "via": "sweep"
  },
  "ashby:vClusterLabs": {
@@ -1295,6 +1367,15 @@
   "uae_jobs": 2,
   "via": "sweep"
  },
+ "greenhouse:collibra": {
+  "ats": "greenhouse",
+  "found": "2026-12-10",
+  "id": "collibra",
+  "last_uae": "2026-12-10",
+  "name": "Collibra",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
  "greenhouse:couchbaseinc": {
   "ats": "greenhouse",
   "found": "2026-09-28",
@@ -1385,6 +1466,15 @@
   "uae_jobs": 2,
   "via": "sweep"
  },
+ "greenhouse:dlrgroup": {
+  "ats": "greenhouse",
+  "found": "2026-12-10",
+  "id": "dlrgroup",
+  "last_uae": "2026-12-10",
+  "name": "DLR Group",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
  "greenhouse:dmgevents": {
   "ats": "greenhouse",
   "found": "2026-09-28",
@@ -1421,6 +1511,15 @@
   "uae_jobs": 5,
   "via": "sweep"
  },
+ "greenhouse:ebanx": {
+  "ats": "greenhouse",
+  "found": "2026-12-10",
+  "id": "ebanx",
+  "last_uae": "2026-12-10",
+  "name": "Ebanx",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
  "greenhouse:ebury": {
   "ats": "greenhouse",
   "found": "2026-09-28",
@@ -1429,6 +1528,15 @@
   "last_uae": "2026-12-10",
   "name": "Ebury",
   "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "greenhouse:echodynecorp": {
+  "ats": "greenhouse",
+  "found": "2026-12-10",
+  "id": "echodynecorp",
+  "last_uae": "2026-12-10",
+  "name": "Echodyne Corp",
+  "uae_jobs": 2,
   "via": "sweep"
  },
  "greenhouse:elastic": {
@@ -1640,6 +1748,15 @@
   "uae_jobs": 1,
   "via": "sweep"
  },
+ "greenhouse:menaconsultant": {
+  "ats": "greenhouse",
+  "found": "2026-12-10",
+  "id": "menaconsultant",
+  "last_uae": "2026-12-10",
+  "name": "MENA Consultant",
+  "uae_jobs": 9,
+  "via": "sweep"
+ },
  "greenhouse:momentumcorporateservicesllcdbamomentum": {
   "ats": "greenhouse",
   "found": "2026-09-28",
@@ -1714,6 +1831,15 @@
   "uae_jobs": 2,
   "via": "sweep"
  },
+ "greenhouse:onestream": {
+  "ats": "greenhouse",
+  "found": "2026-12-10",
+  "id": "onestream",
+  "last_uae": "2026-12-10",
+  "name": "Onestream",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
  "greenhouse:openfx": {
   "ats": "greenhouse",
   "found": "2026-10-01",
@@ -1747,6 +1873,15 @@
   "id": "pallet",
   "last_uae": "2026-12-10",
   "name": "Pallet",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "greenhouse:payoneer": {
+  "ats": "greenhouse",
+  "found": "2026-12-10",
+  "id": "payoneer",
+  "last_uae": "2026-12-10",
+  "name": "Payoneer",
   "uae_jobs": 1,
   "via": "sweep"
  },
@@ -1993,6 +2128,15 @@
   "uae_jobs": 2,
   "via": "sweep"
  },
+ "greenhouse:spacexglobal": {
+  "ats": "greenhouse",
+  "found": "2026-12-10",
+  "id": "spacexglobal",
+  "last_uae": "2026-12-10",
+  "name": "SpaceX_Global",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
  "greenhouse:sparkland": {
   "ats": "greenhouse",
   "found": "2026-10-21",
@@ -2206,6 +2350,15 @@
   "uae_jobs": 2,
   "via": "sweep"
  },
+ "greenhouse:wundermanthompson": {
+  "ats": "greenhouse",
+  "found": "2026-12-10",
+  "id": "wundermanthompson",
+  "last_uae": "2026-12-10",
+  "name": "VML",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
  "greenhouse:xantium": {
   "ats": "greenhouse",
   "found": "2026-09-28",
@@ -2252,6 +2405,33 @@
   "uae_jobs": 1,
   "via": "sweep"
  },
+ "lever:airalo": {
+  "ats": "lever",
+  "found": "2026-12-10",
+  "id": "airalo",
+  "last_uae": "2026-12-10",
+  "name": "Airalo",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "lever:animocabrands": {
+  "ats": "lever",
+  "found": "2026-12-10",
+  "id": "animocabrands",
+  "last_uae": "2026-12-10",
+  "name": "Animocabrands",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "lever:coinmarketcap": {
+  "ats": "lever",
+  "found": "2026-12-10",
+  "id": "coinmarketcap",
+  "last_uae": "2026-12-10",
+  "name": "Coinmarketcap",
+  "uae_jobs": 4,
+  "via": "sweep"
+ },
  "lever:creatio": {
   "ats": "lever",
   "found": "2026-09-28",
@@ -2270,6 +2450,24 @@
   "last_uae": "2026-12-10",
   "name": "Efficioconsulting",
   "uae_jobs": 3,
+  "via": "sweep"
+ },
+ "lever:farfetch": {
+  "ats": "lever",
+  "found": "2026-12-10",
+  "id": "farfetch",
+  "last_uae": "2026-12-10",
+  "name": "Farfetch",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "lever:getwingapp": {
+  "ats": "lever",
+  "found": "2026-12-10",
+  "id": "getwingapp",
+  "last_uae": "2026-12-10",
+  "name": "Getwingapp",
+  "uae_jobs": 1,
   "via": "sweep"
  },
  "lever:jobgether": {
@@ -2316,6 +2514,15 @@
   "uae_jobs": 2,
   "via": "sweep"
  },
+ "lever:penumbrainc": {
+  "ats": "lever",
+  "found": "2026-12-10",
+  "id": "penumbrainc",
+  "last_uae": "2026-12-10",
+  "name": "Penumbrainc",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
  "lever:quadcode": {
   "ats": "lever",
   "found": "2026-09-28",
@@ -2345,6 +2552,24 @@
   "uae_jobs": 4,
   "via": "sweep"
  },
+ "lever:wahed.com": {
+  "ats": "lever",
+  "found": "2026-12-10",
+  "id": "wahed.com",
+  "last_uae": "2026-12-10",
+  "name": "Wahed.Com",
+  "uae_jobs": 2,
+  "via": "sweep"
+ },
+ "lever:weloglobal": {
+  "ats": "lever",
+  "found": "2026-12-10",
+  "id": "weloglobal",
+  "last_uae": "2026-12-10",
+  "name": "Weloglobal",
+  "uae_jobs": 5,
+  "via": "sweep"
+ },
  "lever:westernacher": {
   "ats": "lever",
   "found": "2026-10-27",
@@ -2365,6 +2590,15 @@
   "uae_jobs": 6,
   "via": "sweep"
  },
+ "lever:xsolla": {
+  "ats": "lever",
+  "found": "2026-12-10",
+  "id": "xsolla",
+  "last_uae": "2026-12-10",
+  "name": "Xsolla",
+  "uae_jobs": 2,
+  "via": "sweep"
+ },
  "lever:xtb": {
   "ats": "lever",
   "found": "2026-09-28",
@@ -2382,6 +2616,24 @@
   "last_uae": "2026-12-10",
   "name": "Aikidosecurity",
   "uae_jobs": 2,
+  "via": "sweep"
+ },
+ "recruitee:allshoretalent": {
+  "ats": "recruitee",
+  "found": "2026-12-10",
+  "id": "allshoretalent",
+  "last_uae": "2026-12-10",
+  "name": "Allshoretalent",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "recruitee:castolin": {
+  "ats": "recruitee",
+  "found": "2026-12-10",
+  "id": "castolin",
+  "last_uae": "2026-12-10",
+  "name": "Castolin",
+  "uae_jobs": 1,
   "via": "sweep"
  },
  "recruitee:cmcom": {
@@ -2464,6 +2716,15 @@
   "uae_jobs": 5,
   "via": "sweep"
  },
+ "recruitee:legalfly": {
+  "ats": "recruitee",
+  "found": "2026-12-10",
+  "id": "legalfly",
+  "last_uae": "2026-12-10",
+  "name": "Legalfly",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
  "recruitee:lenskartcareers": {
   "ats": "recruitee",
   "found": "2026-09-28",
@@ -2500,6 +2761,24 @@
   "uae_jobs": 42,
   "via": "sweep"
  },
+ "recruitee:sfors": {
+  "ats": "recruitee",
+  "found": "2026-12-10",
+  "id": "sfors",
+  "last_uae": "2026-12-10",
+  "name": "Sfors",
+  "uae_jobs": 17,
+  "via": "sweep"
+ },
+ "recruitee:smartercorp": {
+  "ats": "recruitee",
+  "found": "2026-12-10",
+  "id": "smartercorp",
+  "last_uae": "2026-12-10",
+  "name": "Smartercorp",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
  "recruitee:syrve": {
   "ats": "recruitee",
   "found": "2026-10-16",
@@ -2526,6 +2805,15 @@
   "uae_jobs": 13,
   "via": "sweep"
  },
+ "recruitee:tgs": {
+  "ats": "recruitee",
+  "found": "2026-12-10",
+  "id": "tgs",
+  "last_uae": "2026-12-10",
+  "name": "Tgs",
+  "uae_jobs": 9,
+  "via": "sweep"
+ },
  "recruitee:tisgmbh": {
   "ats": "recruitee",
   "found": "2026-10-01",
@@ -2542,6 +2830,15 @@
   "last_uae": "2026-12-10",
   "name": "Transperfect",
   "uae_jobs": 4,
+  "via": "sweep"
+ },
+ "recruitee:transperfect4": {
+  "ats": "recruitee",
+  "found": "2026-12-10",
+  "id": "transperfect4",
+  "last_uae": "2026-12-10",
+  "name": "Transperfect4",
+  "uae_jobs": 9,
   "via": "sweep"
  },
  "recruitee:unitedalsaqergroup": {
@@ -2741,6 +3038,15 @@
   "uae_jobs": 1,
   "via": "sweep"
  },
+ "smartrecruiters:CheckPointSoftwareTechnologies2": {
+  "ats": "smartrecruiters",
+  "found": "2026-12-10",
+  "id": "CheckPointSoftwareTechnologies2",
+  "last_uae": "2026-12-10",
+  "name": "Checkpointsoftwaretechnologies2",
+  "uae_jobs": 2,
+  "via": "sweep"
+ },
  "smartrecruiters:Cielo2": {
   "ats": "smartrecruiters",
   "found": "2026-10-16",
@@ -2784,6 +3090,15 @@
   "last_uae": "2026-11-30",
   "name": "Dreessommerse",
   "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "smartrecruiters:EI-TechnologiesMena": {
+  "ats": "smartrecruiters",
+  "found": "2026-12-10",
+  "id": "EI-TechnologiesMena",
+  "last_uae": "2026-12-10",
+  "name": "Ei Technologiesmena",
+  "uae_jobs": 3,
   "via": "sweep"
  },
  "smartrecruiters:EgisGroup": {
@@ -2846,6 +3161,15 @@
   "id": "IHSTowers",
   "last_uae": "2026-12-10",
   "name": "Ihstowers",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "smartrecruiters:INDEGENELIMITED": {
+  "ats": "smartrecruiters",
+  "found": "2026-12-10",
+  "id": "INDEGENELIMITED",
+  "last_uae": "2026-12-10",
+  "name": "Indegenelimited",
   "uae_jobs": 1,
   "via": "sweep"
  },
@@ -2921,12 +3245,30 @@
   "uae_jobs": 3,
   "via": "sweep"
  },
+ "smartrecruiters:Konecranes": {
+  "ats": "smartrecruiters",
+  "found": "2026-12-10",
+  "id": "Konecranes",
+  "last_uae": "2026-12-10",
+  "name": "Konecranes",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
  "smartrecruiters:LiftedanUpworkCompany": {
   "ats": "smartrecruiters",
   "found": "2026-09-30",
   "id": "LiftedanUpworkCompany",
   "last_uae": "2026-12-10",
   "name": "Liftedanupworkcompany",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "smartrecruiters:LinkedIn3": {
+  "ats": "smartrecruiters",
+  "found": "2026-12-10",
+  "id": "LinkedIn3",
+  "last_uae": "2026-12-10",
+  "name": "Linkedin3",
   "uae_jobs": 1,
   "via": "sweep"
  },
@@ -2937,6 +3279,24 @@
   "last_uae": "2026-12-10",
   "name": "Masdar",
   "uae_jobs": 18,
+  "via": "sweep"
+ },
+ "smartrecruiters:MountfitchetGroup": {
+  "ats": "smartrecruiters",
+  "found": "2026-12-10",
+  "id": "MountfitchetGroup",
+  "last_uae": "2026-12-10",
+  "name": "Mountfitchetgroup",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "smartrecruiters:NEXTON": {
+  "ats": "smartrecruiters",
+  "found": "2026-12-10",
+  "id": "NEXTON",
+  "last_uae": "2026-12-10",
+  "name": "Nexton",
+  "uae_jobs": 2,
   "via": "sweep"
  },
  "smartrecruiters:Nagarro1": {
@@ -3029,6 +3389,15 @@
   "uae_jobs": 5,
   "via": "sweep"
  },
+ "smartrecruiters:SAPITBusinessSysteme": {
+  "ats": "smartrecruiters",
+  "found": "2026-12-10",
+  "id": "SAPITBusinessSysteme",
+  "last_uae": "2026-12-10",
+  "name": "Sapitbusinesssysteme",
+  "uae_jobs": 10,
+  "via": "sweep"
+ },
  "smartrecruiters:SGS": {
   "ats": "smartrecruiters",
   "found": "2026-09-28",
@@ -3098,6 +3467,15 @@
   "id": "SikaAG",
   "last_uae": "2026-12-10",
   "name": "Sikaag",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "smartrecruiters:Smartkarma": {
+  "ats": "smartrecruiters",
+  "found": "2026-12-10",
+  "id": "Smartkarma",
+  "last_uae": "2026-12-10",
+  "name": "Smartkarma",
   "uae_jobs": 1,
   "via": "sweep"
  },
@@ -3235,6 +3613,15 @@
   "uae_jobs": 6,
   "via": "sweep"
  },
+ "smartrecruiters:accorhotel": {
+  "ats": "smartrecruiters",
+  "found": "2026-12-10",
+  "id": "accorhotel",
+  "last_uae": "2026-12-10",
+  "name": "Accorhotel",
+  "uae_jobs": 377,
+  "via": "sweep"
+ },
  "smartrecruiters:aecom2": {
   "ats": "smartrecruiters",
   "found": "2026-09-28",
@@ -3316,6 +3703,15 @@
   "uae_jobs": 5,
   "via": "sweep"
  },
+ "smartrecruiters:deliveryhero": {
+  "ats": "smartrecruiters",
+  "found": "2026-12-10",
+  "id": "deliveryhero",
+  "last_uae": "2026-12-10",
+  "name": "Deliveryhero",
+  "uae_jobs": 44,
+  "via": "sweep"
+ },
  "smartrecruiters:egisgroup": {
   "ats": "smartrecruiters",
   "found": "2026-09-30",
@@ -3361,6 +3757,15 @@
   "uae_jobs": 26,
   "via": "sweep"
  },
+ "smartrecruiters:linkedin3": {
+  "ats": "smartrecruiters",
+  "found": "2026-12-10",
+  "id": "linkedin3",
+  "last_uae": "2026-12-10",
+  "name": "Linkedin3",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
  "smartrecruiters:nagarro1": {
   "ats": "smartrecruiters",
   "found": "2026-09-28",
@@ -3376,6 +3781,15 @@
   "id": "nielseniq",
   "last_uae": "2026-12-10",
   "name": "Nielseniq",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "smartrecruiters:ramboll3": {
+  "ats": "smartrecruiters",
+  "found": "2026-12-10",
+  "id": "ramboll3",
+  "last_uae": "2026-12-10",
+  "name": "Ramboll3",
   "uae_jobs": 1,
   "via": "sweep"
  },
@@ -3395,6 +3809,15 @@
   "last_uae": "2026-12-10",
   "name": "Sgs",
   "uae_jobs": 24,
+  "via": "sweep"
+ },
+ "smartrecruiters:sia": {
+  "ats": "smartrecruiters",
+  "found": "2026-12-10",
+  "id": "sia",
+  "last_uae": "2026-12-10",
+  "name": "Sia",
+  "uae_jobs": 1,
   "via": "sweep"
  },
  "smartrecruiters:somfygroup": {
@@ -3458,6 +3881,15 @@
   "last_uae": "2026-12-10",
   "name": "Abdulrauf1 1741255834",
   "uae_jobs": 19,
+  "via": "sweep"
+ },
+ "teamtailor:https://advantagemedicalstaffing.teamtailor.com": {
+  "ats": "teamtailor",
+  "found": "2026-12-10",
+  "id": "https://advantagemedicalstaffing.teamtailor.com",
+  "last_uae": "2026-12-10",
+  "name": "Advantagemedicalstaffing",
+  "uae_jobs": 1,
   "via": "sweep"
  },
  "teamtailor:https://altavia.teamtailor.com": {
