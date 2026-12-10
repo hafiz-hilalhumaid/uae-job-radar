@@ -5424,6 +5424,7 @@
  },
  "recruitee:eworgmbh:2852753": {
   "category": "ai",
+  "closed_at": "2026-12-10T21:37:37+00:00",
   "company": "EWOR GmbH",
   "company_key": "recruitee:eworgmbh",
   "fingerprint": "eworgmbh|agentic ai co founder cmo|abudhabi",
@@ -5438,7 +5439,7 @@
   "salary": "",
   "score": 72,
   "source": "recruitee",
-  "status": "open",
+  "status": "closed",
   "title": "Agentic AI Co-Founder / CMO (100 % remote) (m/f/d)",
   "uid": "recruitee:eworgmbh:2852753",
   "url": "https://ewor.com/o/agentic-ai-co-founder-cmo-100-remote-mfd-29",
