@@ -5741,27 +5741,6 @@
   "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000164502779-staff-software-engineer-backend-golang-",
   "workplace": ""
  },
- "smartrecruiters:GhobashGroup:744000105793435": {
-  "category": "software",
-  "closed_at": "2026-10-12T07:37:36+00:00",
-  "company": "Ghobash Group",
-  "company_key": "smartrecruiters:GhobashGroup",
-  "fingerprint": "ghobash|software developer|dubai",
-  "first_seen": "2026-09-24T20:59:40+00:00",
-  "flags": [],
-  "loc_type": "uae",
-  "location": "Dubai, Dubai, United Arab Emirates",
-  "notified": "seed",
-  "posted_at": "2026-01-27T08:26:38.895Z",
-  "salary": "",
-  "score": 50,
-  "source": "smartrecruiters",
-  "status": "closed",
-  "title": "Software Developer",
-  "uid": "smartrecruiters:GhobashGroup:744000105793435",
-  "url": "https://jobs.smartrecruiters.com/GhobashGroup/744000105793435-software-developer",
-  "workplace": ""
- },
  "smartrecruiters:SanaCommerce:744000156534270": {
   "category": "ai",
   "closed_at": "2026-10-21T11:37:37+00:00",
