@@ -5099,27 +5099,6 @@
   "url": "https://jobs.lever.co/jobgether/8b6b332c-2d90-4a46-a329-e20c6f3f9763",
   "workplace": "remote"
  },
- "lever:jobgether:8d718cf3-b4d6-4a2b-a469-f7bf7f622dee": {
-  "category": "software",
-  "closed_at": "2026-10-12T03:37:35+00:00",
-  "company": "Jobgether",
-  "company_key": "lever:jobgether",
-  "fingerprint": "jobgether|software engineer|uae",
-  "first_seen": "2026-10-05T09:01:43+00:00",
-  "flags": [],
-  "loc_type": "uae",
-  "location": "United Arab Emirates",
-  "notified": "digest",
-  "posted_at": "2026-10-05T00:00:00",
-  "salary": "",
-  "score": 55,
-  "source": "lever",
-  "status": "closed",
-  "title": "Software Engineer (Front and Back end)",
-  "uid": "lever:jobgether:8d718cf3-b4d6-4a2b-a469-f7bf7f622dee",
-  "url": "https://jobs.lever.co/jobgether/8d718cf3-b4d6-4a2b-a469-f7bf7f622dee",
-  "workplace": "Remote OK"
- },
  "lever:jobgether:93ab577a-a120-41cd-9eae-ba611b75bf75": {
   "category": "fullstack",
   "closed_at": "2026-10-20T09:37:36+00:00",
