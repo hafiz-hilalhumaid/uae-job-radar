@@ -8737,16 +8737,14 @@
   "lever:zoox": "global",
   "lever:zurichinstruments": "global"
  },
- "last_digest": "2026-12-11",
+ "last_digest": "2026-12-12",
  "last_sweep": {
   "added": 48,
   "checked": 18200,
   "date": "2026-12-10",
   "total": 27048
  },
- "queue": [
-  "greenhouse:bybit:5071983101"
- ],
+ "queue": [],
  "rejected": {
   "ashby:115ventures:c72f8983-033a-4a23-b41e-5b524621d29c": "2026-11-03T23:37:37+00:00",
   "ashby:115ventures:ffcaf72b-bd58-4b49-aa9f-6b6905879825": "2026-11-03T23:37:37+00:00",
