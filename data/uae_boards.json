@@ -1303,6 +1303,15 @@
   "uae_jobs": 1,
   "via": "sweep"
  },
+ "greenhouse:cargoxholdingllc": {
+  "ats": "greenhouse",
+  "found": "2026-12-11",
+  "host": "eu",
+  "id": "cargoxholdingllc",
+  "last_uae": "2026-12-11",
+  "name": "CargoX Holding LLC",
+  "via": "fantastic"
+ },
  "greenhouse:catonetworks": {
   "ats": "greenhouse",
   "found": "2026-11-18",
