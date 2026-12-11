@@ -8738,9 +8738,9 @@
  },
  "last_digest": "2026-12-12",
  "last_sweep": {
-  "added": 48,
-  "checked": 18200,
-  "date": "2026-12-10",
+  "added": 3,
+  "checked": 3200,
+  "date": "2026-12-11",
   "total": 27048
  },
  "queue": [],
@@ -117746,5 +117746,5 @@
   "workday:unilever/Unilever_Experienced_Professionals:/job/Zamboanga/Senior-Channel-Distributor-Manager---Zamboanga_R-1191367": "2026-11-30T08:15:25+00:00",
   "workday:unilever/Unilever_Experienced_Professionals:/job/stanbul-Turkey/Assistant-Manex-Manager_R-1190411-1": "2026-11-01T23:37:19+00:00"
  },
- "sweep_cursor": 18281
+ "sweep_cursor": 21481
 }

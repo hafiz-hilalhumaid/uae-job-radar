@@ -3972,6 +3972,15 @@
   "uae_jobs": 1,
   "via": "sweep"
  },
+ "teamtailor:https://intenthq.teamtailor.com": {
+  "ats": "teamtailor",
+  "found": "2026-12-11",
+  "id": "https://intenthq.teamtailor.com",
+  "last_uae": "2026-12-11",
+  "name": "Intenthq",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
  "teamtailor:https://itpmediagroup.teamtailor.com": {
   "ats": "teamtailor",
   "found": "2026-09-28",
@@ -4275,6 +4284,24 @@
   "last_uae": "2026-12-11",
   "name": "Astral Media Group Limited",
   "uae_jobs": 2,
+  "via": "sweep"
+ },
+ "workable:aurora-3": {
+  "ats": "workable",
+  "found": "2026-12-11",
+  "id": "aurora-3",
+  "last_uae": "2026-12-11",
+  "name": "Aurora 3",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "workable:avomind": {
+  "ats": "workable",
+  "found": "2026-12-11",
+  "id": "avomind",
+  "last_uae": "2026-12-11",
+  "name": "Avomind",
+  "uae_jobs": 4,
   "via": "sweep"
  },
  "workable:bbgc": {
