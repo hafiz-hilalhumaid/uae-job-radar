@@ -603,27 +603,6 @@
   "url": "https://jobs.ashbyhq.com/kraken.com/decc0dbd-51f7-4fee-9635-130211623f07",
   "workplace": "Remote"
  },
- "ashby:kraken.com:f9f63509-ac06-449b-a534-397f74f1180e": {
-  "category": "ai",
-  "closed_at": "2026-10-13T10:37:32+00:00",
-  "company": "Kraken.Com",
-  "company_key": "ashby:kraken.com",
-  "fingerprint": "krakencom|senior ai engineer growth|uae",
-  "first_seen": "2026-09-28T23:32:12+00:00",
-  "flags": [],
-  "loc_type": "uae",
-  "location": "United Kingdom, Brazil, United Arab Emirates, Ireland, Peru, Sweden, Colombia, Argentina, Romania, Cyprus, Switzerland, Portugal, Lithuania, South Africa, Czech Republic, Canada, Hungary, Mexico, Chile, Poland, Spain, Bulgaria",
-  "notified": "seed",
-  "posted_at": "2026-09-28T09:42:35.015+00:00",
-  "salary": "",
-  "score": 66,
-  "source": "ashby",
-  "status": "closed",
-  "title": "Senior AI Engineer - Growth",
-  "uid": "ashby:kraken.com:f9f63509-ac06-449b-a534-397f74f1180e",
-  "url": "https://jobs.ashbyhq.com/kraken.com/f9f63509-ac06-449b-a534-397f74f1180e",
-  "workplace": "Remote"
- },
  "ashby:leantech:3e9d10c4-fd9c-4cc3-9fee-bfe6c15c76f0": {
   "category": "software",
   "company": "Lean Technologies",
