@@ -6447,6 +6447,26 @@
   "url": "https://apply.workable.com/j/BD71CEB924",
   "workplace": "On-site"
  },
+ "workable:digital-zone:7ECA857649": {
+  "category": "software",
+  "company": "Digital Zone",
+  "company_key": "workable:digital-zone",
+  "fingerprint": "digitalzone|staff software engineer|uae",
+  "first_seen": "2026-12-12T23:37:36+00:00",
+  "flags": [],
+  "loc_type": "uae",
+  "location": "United Arab Emirates",
+  "notified": "seed",
+  "posted_at": "2026-08-16",
+  "salary": "",
+  "score": 36,
+  "source": "workable",
+  "status": "open",
+  "title": "Staff Software Engineer",
+  "uid": "workable:digital-zone:7ECA857649",
+  "url": "https://apply.workable.com/j/7ECA857649",
+  "workplace": "Remote"
+ },
  "workable:fuku:23257C591B": {
   "category": "software",
   "company": "Fuku",
