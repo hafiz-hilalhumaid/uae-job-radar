@@ -3345,6 +3345,7 @@
  },
  "fantastic:2477709712": {
   "category": "ai",
+  "closed_at": "2026-12-12T01:37:36+00:00",
   "company": "ALBA CARS",
   "company_key": "fantastic",
   "expires": "2026-12-12T01:30:19+00:00",
@@ -3360,7 +3361,7 @@
   "salary": "AED 6000-8000 month",
   "score": 75,
   "source": "fantastic/teamtailor",
-  "status": "open",
+  "status": "closed",
   "title": "AI Engineer (Vibe Coder)",
   "uid": "fantastic:2477709712",
   "url": "https://careers.albacars.ae/jobs/8772071-ai-engineer-vibe-coder",
