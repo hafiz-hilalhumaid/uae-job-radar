@@ -5316,29 +5316,6 @@
   "url": "https://jobs.lever.co/jobgether/e44916ec-eb19-4972-9c64-f345cddf46ab",
   "workplace": "remote"
  },
- "lever:jobgether:fb081998-9253-4f99-a005-f0c71f7b4ab0": {
-  "category": "frontend",
-  "closed_at": "2026-10-14T04:37:32+00:00",
-  "company": "Jobgether",
-  "company_key": "lever:jobgether",
-  "fingerprint": "jobgether|software craftsperson typescript ii|uae",
-  "first_seen": "2026-10-07T20:36:06+00:00",
-  "flags": [
-   "visa/relocation"
-  ],
-  "loc_type": "uae",
-  "location": "United Arab Emirates",
-  "notified": "instant",
-  "posted_at": "2026-10-07T08:14:52.296000+00:00",
-  "salary": "",
-  "score": 100,
-  "source": "lever",
-  "status": "closed",
-  "title": "Software Craftsperson/Typescript- II",
-  "uid": "lever:jobgether:fb081998-9253-4f99-a005-f0c71f7b4ab0",
-  "url": "https://jobs.lever.co/jobgether/fb081998-9253-4f99-a005-f0c71f7b4ab0",
-  "workplace": "remote"
- },
  "lever:jobgether:fedab1a4-cd4d-4490-b075-ce881c196f94": {
   "category": "fullstack",
   "closed_at": "2026-11-17T20:37:35+00:00",
