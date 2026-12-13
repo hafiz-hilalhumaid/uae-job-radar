@@ -4138,6 +4138,29 @@
   "url": "https://aveva.wd3.myworkdayjobs.com/AVEVA_careers/job/Abu-Dhabi-United-Arab-Emirates/Forward-Deployed-Solution-Architect---O-G_R015926-1",
   "workplace": "On-site"
  },
+ "fantastic:2516389623": {
+  "category": "ai",
+  "company": "True Talent Solutions Partners",
+  "company_key": "fantastic",
+  "expires": "2027-01-03T01:37:34+00:00",
+  "fingerprint": "truetalentsolutionspartners|software engineer agentic systems|dubai",
+  "first_seen": "2026-12-13T01:37:34+00:00",
+  "flags": [
+   "visa/relocation"
+  ],
+  "loc_type": "uae",
+  "location": "Dubai, Dubai, United Arab Emirates",
+  "notified": "queued",
+  "posted_at": "2026-12-12T00:00:00",
+  "salary": "EUR 100000-160000 year",
+  "score": 82,
+  "source": "fantastic/ashby",
+  "status": "open",
+  "title": "Software Engineer, Agentic Systems",
+  "uid": "fantastic:2516389623",
+  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/5aa0c81f-50dc-4f73-8ffc-2d9f20551945",
+  "workplace": "Hybrid"
+ },
  "greenhouse:ai71ai:4608506101": {
   "category": "ai",
   "closed_at": "2026-11-25T11:37:34+00:00",
