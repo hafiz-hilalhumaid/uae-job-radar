@@ -4399,6 +4399,72 @@
   "url": "https://job-boards.eu.greenhouse.io/cargoxholdingllc/jobs/5034468101",
   "workplace": "On-site"
  },
+ "greenhouse:cloudflare:8472824": {
+  "category": "ai",
+  "company": "Cloudflare",
+  "company_key": "greenhouse:cloudflare",
+  "fingerprint": "cloudflare|forward deployed engineer professional services app services dev|dubai",
+  "first_seen": "2026-12-14T19:37:34+00:00",
+  "flags": [
+   "visa/relocation"
+  ],
+  "loc_type": "uae",
+  "location": "Distributed, Amsterdam, Netherlands, Dubai, Dubai, United Arab Emirates, Lisboa, Lisboa, Portugal, London, United Kingdom, München, Bayern, Germany, Remote Spain",
+  "notified": "queued",
+  "posted_at": "2026-12-14T13:50:10-05:00",
+  "salary": "",
+  "score": 67,
+  "source": "greenhouse",
+  "status": "open",
+  "title": "Forward Deployed Engineer, Professional Services - App Services & Dev",
+  "uid": "greenhouse:cloudflare:8472824",
+  "url": "https://boards.greenhouse.io/cloudflare/jobs/8472824?gh_jid=8472824",
+  "workplace": ""
+ },
+ "greenhouse:cloudflare:8473213": {
+  "category": "ai",
+  "company": "Cloudflare",
+  "company_key": "greenhouse:cloudflare",
+  "fingerprint": "cloudflare|forward deployed engineer professional services zero trust cf1|dubai",
+  "first_seen": "2026-12-14T19:37:34+00:00",
+  "flags": [
+   "visa/relocation"
+  ],
+  "loc_type": "uae",
+  "location": "Distributed, Amsterdam, Netherlands, Dubai, Dubai, United Arab Emirates, Lisboa, Lisboa, Portugal, London, United Kingdom, Remote Spain",
+  "notified": "queued",
+  "posted_at": "2026-12-14T13:50:44-05:00",
+  "salary": "",
+  "score": 67,
+  "source": "greenhouse",
+  "status": "open",
+  "title": "Forward Deployed Engineer, Professional Services - Zero Trust/CF1",
+  "uid": "greenhouse:cloudflare:8473213",
+  "url": "https://boards.greenhouse.io/cloudflare/jobs/8473213?gh_jid=8473213",
+  "workplace": ""
+ },
+ "greenhouse:cloudflare:8473256": {
+  "category": "ai",
+  "company": "Cloudflare",
+  "company_key": "greenhouse:cloudflare",
+  "fingerprint": "cloudflare|forward deployed engineer professional services app services dev hebrew speaking|dubai",
+  "first_seen": "2026-12-14T19:37:34+00:00",
+  "flags": [
+   "visa/relocation"
+  ],
+  "loc_type": "uae",
+  "location": "Distributed, Amsterdam, Netherlands, Dubai, Dubai, United Arab Emirates, Lisboa, Lisboa, Portugal, London, United Kingdom, Remote Spain",
+  "notified": "queued",
+  "posted_at": "2026-12-14T13:50:26-05:00",
+  "salary": "",
+  "score": 67,
+  "source": "greenhouse",
+  "status": "open",
+  "title": "Forward Deployed Engineer, Professional Services - App Services & Dev - Hebrew speaking",
+  "uid": "greenhouse:cloudflare:8473256",
+  "url": "https://boards.greenhouse.io/cloudflare/jobs/8473256?gh_jid=8473256",
+  "workplace": ""
+ },
  "greenhouse:datacamp:7619318": {
   "category": "ai",
   "company": "DataCamp",
