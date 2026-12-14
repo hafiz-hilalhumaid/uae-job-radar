@@ -4978,6 +4978,15 @@
   "uae_jobs": 1,
   "via": "sweep"
  },
+ "workable:khibraty": {
+  "ats": "workable",
+  "found": "2026-12-14",
+  "id": "khibraty",
+  "last_uae": "2026-12-14",
+  "name": "Khibraty",
+  "uae_jobs": 2,
+  "via": "sweep"
+ },
  "workable:libertexgroup": {
   "ats": "workable",
   "found": "2026-10-30",
