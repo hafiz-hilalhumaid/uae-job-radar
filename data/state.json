@@ -303,7 +303,7 @@
    "seeded": true
   },
   "ashby:mexdigital": {
-   "fails": 42,
+   "fails": 43,
    "last_error": "NotFound: https://api.ashbyhq.com/posting-api/job-board/mexdigital",
    "seeded": true
   },
@@ -2595,12 +2595,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 70,
+   "fails": 71,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 76,
+   "fails": 77,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -18661,6 +18661,7 @@
   "ashby:illumio:43440c61-a246-4e52-881a-feb2745055ea": "2026-11-13T00:19:54+00:00",
   "ashby:illumio:44a4d748-0bfe-4f79-82ab-3f74703b4461": "2026-11-13T00:19:54+00:00",
   "ashby:illumio:4581572c-8f2b-4a5b-9625-c85d59f95845": "2026-11-13T00:19:54+00:00",
+  "ashby:illumio:45da2a68-39a2-4845-80e5-3c1639efc25f": "2026-12-14T22:37:34+00:00",
   "ashby:illumio:47cb8a57-c44e-426c-828a-ccdf4f60424e": "2026-12-10T19:37:35+00:00",
   "ashby:illumio:47f40084-33e5-49f9-afe2-f1365e363522": "2026-11-13T00:19:54+00:00",
   "ashby:illumio:4adc6861-0899-42b8-adf1-be75d766cae1": "2026-12-03T23:37:36+00:00",
