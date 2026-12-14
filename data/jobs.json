@@ -5385,27 +5385,6 @@
   "url": "https://jobs.lever.co/loftorbital/bc16e2e5-65a3-412d-a186-1b9ea2a4e61c",
   "workplace": "On-site"
  },
- "lever:palantir:8148182c-6127-4689-b615-7815a94173bb": {
-  "category": "ai",
-  "closed_at": "2026-10-15T19:37:35+00:00",
-  "company": "Palantir",
-  "company_key": "lever:palantir",
-  "fingerprint": "palantir|forward deployed software engineer|dubai",
-  "first_seen": "2026-09-24T20:59:40+00:00",
-  "flags": [],
-  "loc_type": "uae",
-  "location": "Dubai, United Arab Emirates",
-  "notified": "seed",
-  "posted_at": "2024-05-01T17:20:33.368000+00:00",
-  "salary": "",
-  "score": 70,
-  "source": "lever",
-  "status": "closed",
-  "title": "Forward Deployed Software Engineer",
-  "uid": "lever:palantir:8148182c-6127-4689-b615-7815a94173bb",
-  "url": "https://jobs.lever.co/palantir/8148182c-6127-4689-b615-7815a94173bb",
-  "workplace": "hybrid"
- },
  "lever:palantir:90aa8748-3fef-4e2b-9ea9-c4dc5f37f0d2": {
   "category": "ai",
   "closed_at": "2026-10-21T20:37:35+00:00",
