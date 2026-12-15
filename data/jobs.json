@@ -3437,6 +3437,7 @@
  },
  "fantastic:2482044495": {
   "category": "frontend",
+  "closed_at": "2026-12-15T02:37:43+00:00",
   "company": "Bain & Company",
   "company_key": "fantastic",
   "expires": "2026-12-15T01:37:44+00:00",
@@ -3450,7 +3451,7 @@
   "salary": "",
   "score": 90,
   "source": "fantastic/avature",
-  "status": "open",
+  "status": "closed",
   "title": "Full Stack Software Engineer (TypeScript/Python)",
   "uid": "fantastic:2482044495",
   "url": "https://careers.bain.com/jobs/FolderDetail/Engineer-PEG-Full-Stack-Engineering/112786",
@@ -3458,6 +3459,7 @@
  },
  "fantastic:2482045249": {
   "category": "fullstack",
+  "closed_at": "2026-12-15T02:37:43+00:00",
   "company": "Bain & Company",
   "company_key": "fantastic",
   "expires": "2026-12-15T01:37:44+00:00",
@@ -3471,7 +3473,7 @@
   "salary": "",
   "score": 85,
   "source": "fantastic/avature",
-  "status": "open",
+  "status": "closed",
   "title": "Senior Full Stack AI Product Engineer",
   "uid": "fantastic:2482045249",
   "url": "https://careers.bain.com/jobs/FolderDetail/Staff-Engineer-I-PEG-AI-Full-Stack-Engineering/112787",
