@@ -4935,6 +4935,26 @@
   "url": "https://jobs.lever.co/jobgether/18cea25a-85e6-470b-a1f4-f5b87871a2ac",
   "workplace": "remote"
  },
+ "lever:jobgether:25afc658-bfe6-4ae1-947f-3ebe8d645218": {
+  "category": "frontend",
+  "company": "Jobgether",
+  "company_key": "lever:jobgether",
+  "fingerprint": "jobgether|software engineer full stack|uae",
+  "first_seen": "2026-12-15T20:37:37+00:00",
+  "flags": [],
+  "loc_type": "uae",
+  "location": "United Arab Emirates",
+  "notified": "instant",
+  "posted_at": "2026-12-15T12:54:43.094000+00:00",
+  "salary": "",
+  "score": 79,
+  "source": "lever",
+  "status": "open",
+  "title": "Software Engineer, Full-stack (React / TypeScript + Java)",
+  "uid": "lever:jobgether:25afc658-bfe6-4ae1-947f-3ebe8d645218",
+  "url": "https://jobs.lever.co/jobgether/25afc658-bfe6-4ae1-947f-3ebe8d645218",
+  "workplace": "remote"
+ },
  "lever:jobgether:2d07ed06-49f7-4d94-921f-3b5b86f27575": {
   "category": "ai",
   "closed_at": "2026-11-02T20:37:33+00:00",
