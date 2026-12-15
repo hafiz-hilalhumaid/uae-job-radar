@@ -5203,6 +5203,15 @@
   "uae_jobs": 6,
   "via": "sweep"
  },
+ "workable:rainmaking-innovation": {
+  "ats": "workable",
+  "found": "2026-12-15",
+  "id": "rainmaking-innovation",
+  "last_uae": "2026-12-15",
+  "name": "Rainmaking Innovation",
+  "uae_jobs": 5,
+  "via": "sweep"
+ },
  "workable:re7-capital": {
   "ats": "workable",
   "found": "2026-09-29",
