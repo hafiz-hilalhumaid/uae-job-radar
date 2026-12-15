@@ -5001,6 +5001,26 @@
   "url": "https://jobs.lever.co/jobgether/2eb0c13e-df66-4b71-9d65-733c156b74fb",
   "workplace": "remote"
  },
+ "lever:jobgether:30e0d84c-9c3a-49c4-92bf-61bf4921895d": {
+  "category": "ai",
+  "company": "Jobgether",
+  "company_key": "lever:jobgether",
+  "fingerprint": "jobgether|machine learning engineer|uae",
+  "first_seen": "2026-12-15T04:37:34+00:00",
+  "flags": [],
+  "loc_type": "uae",
+  "location": "United Arab Emirates",
+  "notified": "instant",
+  "posted_at": "2026-12-15T04:33:13.036000+00:00",
+  "salary": "",
+  "score": 87,
+  "source": "lever",
+  "status": "open",
+  "title": "Machine Learning Engineer",
+  "uid": "lever:jobgether:30e0d84c-9c3a-49c4-92bf-61bf4921895d",
+  "url": "https://jobs.lever.co/jobgether/30e0d84c-9c3a-49c4-92bf-61bf4921895d",
+  "workplace": "remote"
+ },
  "lever:jobgether:317003c6-aca6-4ef5-81e6-ec57e4115b3c": {
   "category": "ai",
   "closed_at": "2026-11-02T06:37:32+00:00",
