@@ -4721,27 +4721,6 @@
   "url": "https://job-boards.eu.greenhouse.io/flowdesk/jobs/5017578101",
   "workplace": "On-site"
  },
- "greenhouse:intersystems:7593532003": {
-  "category": "ai",
-  "closed_at": "2026-10-17T06:37:35+00:00",
-  "company": "InterSystems",
-  "company_key": "greenhouse:intersystems",
-  "fingerprint": "intersystems|ai engineer entry level|dubai",
-  "first_seen": "2026-09-28T23:32:12+00:00",
-  "flags": [],
-  "loc_type": "uae",
-  "location": "Dubai, Dubai",
-  "notified": "seed",
-  "posted_at": "2026-09-14T05:20:28-04:00",
-  "salary": "",
-  "score": 66,
-  "source": "greenhouse",
-  "status": "closed",
-  "title": "AI Engineer- Entry Level",
-  "uid": "greenhouse:intersystems:7593532003",
-  "url": "https://job-boards.greenhouse.io/intersystems/jobs/7593532003",
-  "workplace": ""
- },
  "greenhouse:momentumcorporateservicesllcdbamomentum:4978912101": {
   "category": "software",
   "closed_at": "2026-10-26T19:17:29+00:00",
