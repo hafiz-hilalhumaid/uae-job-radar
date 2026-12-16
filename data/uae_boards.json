@@ -5212,6 +5212,15 @@
   "uae_jobs": 1,
   "via": "sweep"
  },
+ "workable:remotebase": {
+  "ats": "workable",
+  "found": "2026-12-16",
+  "id": "remotebase",
+  "last_uae": "2026-12-16",
+  "name": "Remotebase",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
  "workable:remotepass": {
   "ats": "workable",
   "found": "2026-10-01",
@@ -5248,6 +5257,33 @@
   "uae_jobs": 16,
   "via": "sweep"
  },
+ "workable:rotana-hotels": {
+  "ats": "workable",
+  "found": "2026-12-16",
+  "id": "rotana-hotels",
+  "last_uae": "2026-12-16",
+  "name": "Rotana Hotels",
+  "uae_jobs": 285,
+  "via": "sweep"
+ },
+ "workable:royal-ocean-marine": {
+  "ats": "workable",
+  "found": "2026-12-16",
+  "id": "royal-ocean-marine",
+  "last_uae": "2026-12-16",
+  "name": "Royal Ocean Marine",
+  "uae_jobs": 5,
+  "via": "sweep"
+ },
+ "workable:secure-iq-services": {
+  "ats": "workable",
+  "found": "2026-12-16",
+  "id": "secure-iq-services",
+  "last_uae": "2026-12-16",
+  "name": "Secure Iq Services",
+  "uae_jobs": 2,
+  "via": "sweep"
+ },
  "workable:seosherpa": {
   "ats": "workable",
   "found": "2026-12-08",
@@ -5255,6 +5291,24 @@
   "last_uae": "2026-12-16",
   "name": "Seosherpa",
   "uae_jobs": 2,
+  "via": "sweep"
+ },
+ "workable:shipa": {
+  "ats": "workable",
+  "found": "2026-12-16",
+  "id": "shipa",
+  "last_uae": "2026-12-16",
+  "name": "Shipa",
+  "uae_jobs": 5,
+  "via": "sweep"
+ },
+ "workable:sideinc": {
+  "ats": "workable",
+  "found": "2026-12-16",
+  "id": "sideinc",
+  "last_uae": "2026-12-16",
+  "name": "Sideinc",
+  "uae_jobs": 11,
   "via": "sweep"
  },
  "workable:squadio23": {
@@ -5273,6 +5327,15 @@
   "last_uae": "2026-12-16",
   "name": "Ssc Hr",
   "uae_jobs": 4,
+  "via": "sweep"
+ },
+ "workable:stakefish": {
+  "ats": "workable",
+  "found": "2026-12-16",
+  "id": "stakefish",
+  "last_uae": "2026-12-16",
+  "name": "Stakefish",
+  "uae_jobs": 1,
   "via": "sweep"
  },
  "workable:sunreef-yachts-1": {
