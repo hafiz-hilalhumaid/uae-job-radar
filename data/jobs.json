@@ -900,6 +900,7 @@
  },
  "ashby:uipath:f685d225-0b73-4012-abce-62edfbc740d0": {
   "category": "ai",
+  "closed_at": "2026-12-16T12:37:36+00:00",
   "company": "Uipath",
   "company_key": "ashby:uipath",
   "fingerprint": "uipath|principal forward deployed engineer|dubai",
@@ -914,7 +915,7 @@
   "salary": "",
   "score": 55,
   "source": "ashby",
-  "status": "open",
+  "status": "closed",
   "title": "Principal Forward Deployed Engineer",
   "uid": "ashby:uipath:f685d225-0b73-4012-abce-62edfbc740d0",
   "url": "https://jobs.ashbyhq.com/uipath/f685d225-0b73-4012-abce-62edfbc740d0",
