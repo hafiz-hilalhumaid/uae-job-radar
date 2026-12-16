@@ -5026,7 +5026,6 @@
  },
  "lever:jobgether:25afc658-bfe6-4ae1-947f-3ebe8d645218": {
   "category": "frontend",
-  "closed_at": "2026-12-16T04:37:33+00:00",
   "company": "Jobgether",
   "company_key": "lever:jobgether",
   "fingerprint": "jobgether|software engineer full stack|uae",
@@ -5039,7 +5038,7 @@
   "salary": "",
   "score": 79,
   "source": "lever",
-  "status": "closed",
+  "status": "open",
   "title": "Software Engineer, Full-stack (React / TypeScript + Java)",
   "uid": "lever:jobgether:25afc658-bfe6-4ae1-947f-3ebe8d645218",
   "url": "https://jobs.lever.co/jobgether/25afc658-bfe6-4ae1-947f-3ebe8d645218",
@@ -5281,6 +5280,7 @@
  },
  "lever:jobgether:8b6b332c-2d90-4a46-a329-e20c6f3f9763": {
   "category": "ai",
+  "closed_at": "2026-12-16T20:37:45+00:00",
   "company": "Jobgether",
   "company_key": "lever:jobgether",
   "fingerprint": "jobgether|ai native game dev or artist|uae",
@@ -5295,7 +5295,7 @@
   "salary": "",
   "score": 74,
   "source": "lever",
-  "status": "open",
+  "status": "closed",
   "title": "AI-Native Game Dev or Artist",
   "uid": "lever:jobgether:8b6b332c-2d90-4a46-a329-e20c6f3f9763",
   "url": "https://jobs.lever.co/jobgether/8b6b332c-2d90-4a46-a329-e20c6f3f9763",
