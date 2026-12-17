@@ -5437,6 +5437,33 @@
   "uae_jobs": 1,
   "via": "sweep"
  },
+ "workable:unisongroup": {
+  "ats": "workable",
+  "found": "2026-12-17",
+  "id": "unisongroup",
+  "last_uae": "2026-12-17",
+  "name": "Unisongroup",
+  "uae_jobs": 3,
+  "via": "sweep"
+ },
+ "workable:utopia-life-worth-living": {
+  "ats": "workable",
+  "found": "2026-12-17",
+  "id": "utopia-life-worth-living",
+  "last_uae": "2026-12-17",
+  "name": "Utopia Life Worth Living",
+  "uae_jobs": 4,
+  "via": "sweep"
+ },
+ "workable:valsoft-corp": {
+  "ats": "workable",
+  "found": "2026-12-17",
+  "id": "valsoft-corp",
+  "last_uae": "2026-12-17",
+  "name": "Valsoft Corp",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
  "workable:visioneers": {
   "ats": "workable",
   "found": "2026-12-09",
@@ -5471,6 +5498,15 @@
   "last_uae": "2026-12-17",
   "name": "Weekday 1",
   "uae_jobs": 11,
+  "via": "sweep"
+ },
+ "workable:worldfish": {
+  "ats": "workable",
+  "found": "2026-12-17",
+  "id": "worldfish",
+  "last_uae": "2026-12-17",
+  "name": "Worldfish",
+  "uae_jobs": 2,
   "via": "sweep"
  },
  "workable:zaintech": {
