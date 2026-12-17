@@ -121,6 +121,26 @@
   "url": "https://jobs.ashbyhq.com/analog/14ed4069-4577-45bd-be8f-a95bde3dc03d",
   "workplace": "On-site"
  },
+ "ashby:analog:2dc985ec-6d79-426a-8f8f-5919c40335cd": {
+  "category": "ai",
+  "company": "Analog",
+  "company_key": "ashby:analog",
+  "fingerprint": "analog|ai native social media lead|abudhabi",
+  "first_seen": "2026-12-17T15:37:37+00:00",
+  "flags": [],
+  "loc_type": "uae",
+  "location": "Abu Dhabi, United Arab Emirates",
+  "notified": "queued",
+  "posted_at": "2026-12-08T07:39:46.101+00:00",
+  "salary": "",
+  "score": 61,
+  "source": "ashby",
+  "status": "open",
+  "title": "AI-Native Social Media Lead",
+  "uid": "ashby:analog:2dc985ec-6d79-426a-8f8f-5919c40335cd",
+  "url": "https://jobs.ashbyhq.com/analog/2dc985ec-6d79-426a-8f8f-5919c40335cd",
+  "workplace": "OnSite"
+ },
  "ashby:asula:c3b43b8f-fd0f-44cc-b0ea-40b80e8e4a55": {
   "category": "software",
   "company": "Asula",
