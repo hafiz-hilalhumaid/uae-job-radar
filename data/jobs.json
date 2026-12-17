@@ -687,6 +687,28 @@
   "url": "https://jobs.ashbyhq.com/mistral.ai/0d281150-b40e-4a6b-a533-a424b04d44e3",
   "workplace": ""
  },
+ "ashby:mistral.ai:d428e0a4-6d59-480c-b217-3d7f65b041e1": {
+  "category": "ai",
+  "company": "Mistral AI",
+  "company_key": "ashby:mistral.ai",
+  "fingerprint": "mistralai|applied ai engineer|abudhabi",
+  "first_seen": "2026-12-17T00:55:54+00:00",
+  "flags": [
+   "visa/relocation"
+  ],
+  "loc_type": "uae",
+  "location": "Abu Dhabi, United Arab Emirates",
+  "notified": "instant",
+  "posted_at": "2026-12-16T23:44:40.179+00:00",
+  "salary": "",
+  "score": 84,
+  "source": "ashby",
+  "status": "open",
+  "title": "Applied AI Engineer",
+  "uid": "ashby:mistral.ai:d428e0a4-6d59-480c-b217-3d7f65b041e1",
+  "url": "https://jobs.ashbyhq.com/mistral.ai/d428e0a4-6d59-480c-b217-3d7f65b041e1",
+  "workplace": ""
+ },
  "ashby:noda-ai:08a9faf2-76a9-496a-80da-b77384aa9041": {
   "category": "ai",
   "closed_at": "2026-11-17T17:37:36+00:00",
@@ -878,6 +900,7 @@
  },
  "ashby:true-talent-solutions-partners:5aa0c81f-50dc-4f73-8ffc-2d9f20551945": {
   "category": "ai",
+  "closed_at": "2026-12-17T00:55:54+00:00",
   "company": "True Talent Solutions Partners",
   "company_key": "ashby:true-talent-solutions-partners",
   "fingerprint": "truetalentsolutionspartners|software engineer agentic systems|dubai",
@@ -892,7 +915,7 @@
   "salary": "EUR 100000-160000 year",
   "score": 82,
   "source": "ashby",
-  "status": "open",
+  "status": "closed",
   "title": "Software Engineer, Agentic Systems",
   "uid": "ashby:true-talent-solutions-partners:5aa0c81f-50dc-4f73-8ffc-2d9f20551945",
   "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/5aa0c81f-50dc-4f73-8ffc-2d9f20551945",
