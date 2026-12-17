@@ -605,6 +605,7 @@
  },
  "ashby:leantech:3e9d10c4-fd9c-4cc3-9fee-bfe6c15c76f0": {
   "category": "software",
+  "closed_at": "2026-12-17T12:37:42+00:00",
   "company": "Lean Technologies",
   "company_key": "ashby:leantech",
   "fingerprint": "lean|senior software engineer|dubai",
@@ -617,7 +618,7 @@
   "salary": "",
   "score": 45,
   "source": "ashby",
-  "status": "open",
+  "status": "closed",
   "title": "Senior Software Engineer",
   "uid": "ashby:leantech:3e9d10c4-fd9c-4cc3-9fee-bfe6c15c76f0",
   "url": "https://jobs.ashbyhq.com/leantech/3e9d10c4-fd9c-4cc3-9fee-bfe6c15c76f0",
