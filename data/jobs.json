@@ -794,6 +794,26 @@
   "url": "https://jobs.ashbyhq.com/openai-deployment-company/6477213f-0d42-4da2-895f-4706f1ecc8c4",
   "workplace": "Hybrid"
  },
+ "ashby:openai-deployment-company:ea2304dc-8cc3-4a3f-a63d-3b63071ff47f": {
+  "category": "ai",
+  "company": "OpenAI Deployment Company",
+  "company_key": "ashby:openai-deployment-company",
+  "fingerprint": "openaideploymentcompany|forward deployed engineer cybersecurity uae|dubai",
+  "first_seen": "2026-12-17T16:37:46+00:00",
+  "flags": [],
+  "loc_type": "uae",
+  "location": "Dubai, UAE, Abu Dhabi, UAE, United Arab Emirates",
+  "notified": "queued",
+  "posted_at": "2026-12-17T15:54:05.732+00:00",
+  "salary": "AED 580K - AED 1.1M",
+  "score": 64,
+  "source": "ashby",
+  "status": "open",
+  "title": "Forward Deployed Engineer - Cybersecurity - UAE",
+  "uid": "ashby:openai-deployment-company:ea2304dc-8cc3-4a3f-a63d-3b63071ff47f",
+  "url": "https://jobs.ashbyhq.com/openai-deployment-company/ea2304dc-8cc3-4a3f-a63d-3b63071ff47f",
+  "workplace": ""
+ },
  "ashby:openai:e9d435e1-1b9e-4715-84ce-75f372e5559c": {
   "category": "ai",
   "company": "OpenAI",
