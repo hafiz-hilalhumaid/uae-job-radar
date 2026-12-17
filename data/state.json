@@ -303,7 +303,7 @@
    "seeded": true
   },
   "ashby:mexdigital": {
-   "fails": 101,
+   "fails": 102,
    "last_error": "NotFound: https://api.ashbyhq.com/posting-api/job-board/mexdigital",
    "seeded": true
   },
@@ -2619,12 +2619,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 11,
+   "fails": 12,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 135,
+   "fails": 136,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -27859,6 +27859,7 @@
   "greenhouse:andurilindustries:5243249007": "2026-11-19T18:37:35+00:00",
   "greenhouse:andurilindustries:5243308007": "2026-11-07T00:37:36+00:00",
   "greenhouse:andurilindustries:5243310007": "2026-11-07T00:37:36+00:00",
+  "greenhouse:andurilindustries:5243376007": "2026-12-17T07:37:33+00:00",
   "greenhouse:andurilindustries:5243380007": "2026-11-13T00:19:54+00:00",
   "greenhouse:andurilindustries:5243562007": "2026-11-20T15:37:37+00:00",
   "greenhouse:andurilindustries:5243629007": "2026-11-23T14:37:35+00:00",
@@ -62157,6 +62158,7 @@
   "lever:jobgether:3566c76e-5f99-4be8-9177-3696fb58babb": "2026-11-24T20:37:36+00:00",
   "lever:jobgether:3566cee3-4d71-4c63-9220-cb1b1a6ba624": "2026-11-06T11:37:34+00:00",
   "lever:jobgether:3567088a-c0df-4195-a001-406a91c18dfc": "2026-11-16T03:37:37+00:00",
+  "lever:jobgether:356841e8-3297-4ed1-92d0-f02216ac02a9": "2026-12-17T07:37:33+00:00",
   "lever:jobgether:3569b033-b5ff-4357-8775-2340a7411091": "2026-11-11T09:37:34+00:00",
   "lever:jobgether:356eb366-6393-4750-990c-c796afbb7137": "2026-12-08T12:37:36+00:00",
   "lever:jobgether:356ff6a5-0f4f-40a5-acc1-a96b6aec9caf": "2026-12-16T04:37:33+00:00",
@@ -68474,6 +68476,7 @@
   "lever:jobgether:774b26ff-115f-4752-b279-a192cf42f898": "2026-12-16T04:37:33+00:00",
   "lever:jobgether:774d1891-d76e-4c3c-9a70-feb88df4d4b4": "2026-11-16T14:37:35+00:00",
   "lever:jobgether:775c95d3-de9d-4e37-8085-ea6fe22a9fd0": "2026-12-10T11:37:33+00:00",
+  "lever:jobgether:77609939-fe8f-4c29-bb99-d61271a28c40": "2026-12-17T07:37:33+00:00",
   "lever:jobgether:7764ff1c-e825-469e-ae6e-938de09977a3": "2026-11-16T09:37:34+00:00",
   "lever:jobgether:7765a98f-e93a-4a8e-b8cc-3c4011c00a98": "2026-12-09T20:37:35+00:00",
   "lever:jobgether:7768577c-209b-467b-b728-cf6e9242d891": "2026-12-11T07:37:35+00:00",
@@ -71915,6 +71918,7 @@
   "lever:jobgether:9bb004b9-98d8-4eb7-b3ba-60fab1e8f2f8": "2026-12-09T01:37:34+00:00",
   "lever:jobgether:9bb3ebc6-665d-4c8f-b636-832c582a2063": "2026-12-08T10:37:40+00:00",
   "lever:jobgether:9bb4d0e8-2ddb-4304-b27d-fe66e0e37e96": "2026-12-11T13:37:35+00:00",
+  "lever:jobgether:9bb76e21-8b22-4be2-b8fb-29f21cf5b006": "2026-12-17T07:37:33+00:00",
   "lever:jobgether:9bc77e1f-b212-4448-9d9b-7f840d6549d9": "2026-11-17T03:37:41+00:00",
   "lever:jobgether:9bcab2b6-cf20-4c17-8cd5-d3c6d1fa5912": "2026-12-08T10:37:40+00:00",
   "lever:jobgether:9bcccd26-9555-4878-a600-a4136cb6a335": "2026-11-20T10:37:35+00:00",
@@ -81173,6 +81177,7 @@
   "lever:jobgether:fcb94ccc-0f21-4520-b15b-82a8561a2faf": "2026-12-03T16:37:35+00:00",
   "lever:jobgether:fcb99f52-dcac-4c9e-a68a-90ce5cfa91b3": "2026-11-04T11:37:34+00:00",
   "lever:jobgether:fcbce844-5715-415c-90ed-9790c52ce31b": "2026-12-01T05:37:36+00:00",
+  "lever:jobgether:fcc8fad9-8f3e-41ed-81c9-2065e8d5ae4d": "2026-12-17T07:37:33+00:00",
   "lever:jobgether:fccc7ba1-19c5-4239-8a72-54c35e4f0794": "2026-12-16T10:37:39+00:00",
   "lever:jobgether:fccd4ab4-c1ec-4923-9d78-10eed6ea6d09": "2026-11-24T08:37:40+00:00",
   "lever:jobgether:fcd0e6ac-a8c4-4c9c-98e9-98b2e59a03b5": "2026-12-01T14:37:36+00:00",
@@ -86683,6 +86688,7 @@
   "recruitee:hudsonmanpower:2872493": "2026-12-15T11:37:41+00:00",
   "recruitee:hudsonmanpower:2872499": "2026-12-15T11:37:41+00:00",
   "recruitee:hudsonmanpower:2874502": "2026-12-16T14:37:43+00:00",
+  "recruitee:hudsonmanpower:2875110": "2026-12-17T07:37:33+00:00",
   "recruitee:legalfly:1747676": "2026-12-10T23:37:35+00:00",
   "recruitee:legalfly:1780712": "2026-12-10T23:37:35+00:00",
   "recruitee:legalfly:2139104": "2026-12-10T23:37:35+00:00",
@@ -91826,6 +91832,7 @@
   "smartrecruiters:AccorHotel:744000167596129": "2026-12-17T06:37:33+00:00",
   "smartrecruiters:AccorHotel:744000167598222": "2026-12-17T07:16:26+00:00",
   "smartrecruiters:AccorHotel:744000167600259": "2026-12-17T07:16:26+00:00",
+  "smartrecruiters:AccorHotel:744000167602709": "2026-12-17T07:37:33+00:00",
   "smartrecruiters:AdgecoGroup:743999767149042": "2026-11-16T01:37:36+00:00",
   "smartrecruiters:ArchirodonGroup:744000070432365": "2026-11-13T00:19:54+00:00",
   "smartrecruiters:ArchirodonGroup:744000072238429": "2026-11-13T00:19:54+00:00",
@@ -92452,6 +92459,7 @@
   "smartrecruiters:EtihadAirways5:744000167372119": "2026-12-16T08:02:57+00:00",
   "smartrecruiters:EtihadAirways5:744000167414694": "2026-12-16T12:37:36+00:00",
   "smartrecruiters:EtihadAirways5:744000167419180": "2026-12-16T12:37:36+00:00",
+  "smartrecruiters:EtihadAirways5:744000167602489": "2026-12-17T07:37:33+00:00",
   "smartrecruiters:GermanInternationalSchoolDubai:744000083602855": "2026-11-13T00:19:54+00:00",
   "smartrecruiters:GermanInternationalSchoolDubai:744000129704613": "2026-11-13T00:19:54+00:00",
   "smartrecruiters:GermanInternationalSchoolDubai:744000152145079": "2026-11-13T00:19:54+00:00",
@@ -93587,6 +93595,7 @@
   "smartrecruiters:accorhotel:744000167596129": "2026-12-17T06:37:33+00:00",
   "smartrecruiters:accorhotel:744000167598222": "2026-12-17T07:16:26+00:00",
   "smartrecruiters:accorhotel:744000167600259": "2026-12-17T07:16:26+00:00",
+  "smartrecruiters:accorhotel:744000167602709": "2026-12-17T07:37:33+00:00",
   "smartrecruiters:aecom2:743999976819613": "2026-11-13T00:19:54+00:00",
   "smartrecruiters:aecom2:743999999069715": "2026-11-13T00:19:54+00:00",
   "smartrecruiters:aecom2:744000000660365": "2026-11-13T00:19:54+00:00",
@@ -96709,6 +96718,7 @@
   "workable:agility:A1A14E882D": "2026-11-13T00:19:54+00:00",
   "workable:agility:A4FBE4FD14": "2026-11-30T06:37:34+00:00",
   "workable:agility:FDA6334F70": "2026-11-13T00:19:54+00:00",
+  "workable:ahsproperties:04B230B067": "2026-12-17T07:37:33+00:00",
   "workable:ahsproperties:06F96B40B2": "2026-12-10T10:37:33+00:00",
   "workable:ahsproperties:080E59E226": "2026-11-23T06:37:34+00:00",
   "workable:ahsproperties:0FC86D8121": "2026-11-13T00:19:54+00:00",
