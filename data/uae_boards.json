@@ -5248,15 +5248,6 @@
   "uae_jobs": 1,
   "via": "sweep"
  },
- "workable:robusta": {
-  "ats": "workable",
-  "found": "2026-09-29",
-  "id": "robusta",
-  "last_uae": "2026-12-17",
-  "name": "Robusta",
-  "uae_jobs": 16,
-  "via": "sweep"
- },
  "workable:rotana-hotels": {
   "ats": "workable",
   "found": "2026-12-16",
