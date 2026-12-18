@@ -42,6 +42,7 @@
  },
  "ashby:aleroy:c7227256-0ea5-414d-9f5c-e4d200070972": {
   "category": "ai",
+  "closed_at": "2026-12-18T06:37:59+00:00",
   "company": "Aleroy",
   "company_key": "ashby:aleroy",
   "fingerprint": "aleroy|backend engineer|abudhabi",
@@ -54,7 +55,7 @@
   "salary": "",
   "score": 76,
   "source": "ashby",
-  "status": "open",
+  "status": "closed",
   "title": "Backend Engineer (LLM inference)",
   "uid": "ashby:aleroy:c7227256-0ea5-414d-9f5c-e4d200070972",
   "url": "https://jobs.ashbyhq.com/aleroy/c7227256-0ea5-414d-9f5c-e4d200070972",
