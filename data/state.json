@@ -8750,24 +8750,14 @@
   "lever:zoox": "global",
   "lever:zurichinstruments": "global"
  },
- "last_digest": "2026-12-16",
+ "last_digest": "2026-12-18",
  "last_sweep": {
   "added": 4,
   "checked": 1600,
   "date": "2026-12-17",
   "total": 27048
  },
- "queue": [
-  "fantastic:2521710514",
-  "ashby:analog:2dc985ec-6d79-426a-8f8f-5919c40335cd",
-  "ashby:openai-deployment-company:ea2304dc-8cc3-4a3f-a63d-3b63071ff47f",
-  "fantastic:2523420214",
-  "fantastic:2523692524",
-  "fantastic:2523259751",
-  "fantastic:2524663711",
-  "fantastic:2523961094",
-  "fantastic:2523735954"
- ],
+ "queue": [],
  "rejected": {
   "ashby:115ventures:c72f8983-033a-4a23-b41e-5b524621d29c": "2026-11-03T23:37:37+00:00",
   "ashby:115ventures:ffcaf72b-bd58-4b49-aa9f-6b6905879825": "2026-11-03T23:37:37+00:00",
