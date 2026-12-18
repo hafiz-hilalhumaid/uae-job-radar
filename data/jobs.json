@@ -5525,29 +5525,6 @@
   "url": "https://jobs.lever.co/jobgether/6511fff8-6827-40f0-9887-3f9e64d52825",
   "workplace": "Remote Solely"
  },
- "lever:jobgether:79fa1390-665b-4522-8d26-b88948fdd54d": {
-  "category": "frontend",
-  "closed_at": "2026-10-19T20:37:35+00:00",
-  "company": "Jobgether",
-  "company_key": "lever:jobgether",
-  "fingerprint": "jobgether|java tech lead solution architect|uae",
-  "first_seen": "2026-10-12T07:37:36+00:00",
-  "flags": [
-   "8+ yrs asked"
-  ],
-  "loc_type": "uae",
-  "location": "United Arab Emirates",
-  "notified": "none",
-  "posted_at": "2026-10-12T07:39:06.100000+00:00",
-  "salary": "",
-  "score": 37,
-  "source": "lever",
-  "status": "closed",
-  "title": "Java Tech Lead / Solution Architect (React , Telecom)",
-  "uid": "lever:jobgether:79fa1390-665b-4522-8d26-b88948fdd54d",
-  "url": "https://jobs.lever.co/jobgether/79fa1390-665b-4522-8d26-b88948fdd54d",
-  "workplace": "remote"
- },
  "lever:jobgether:857be3a9-978b-4d12-a736-cdcb820b55cb": {
   "category": "frontend",
   "closed_at": "2026-11-18T10:37:36+00:00",
