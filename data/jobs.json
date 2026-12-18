@@ -5697,29 +5697,6 @@
   "url": "https://jobs.lever.co/jobgether/c08eee00-dbd7-4bff-830b-0516e7cca0da",
   "workplace": "remote"
  },
- "lever:jobgether:d1fdc68c-7296-4ade-a52d-122a933b4722": {
-  "category": "frontend",
-  "closed_at": "2026-10-19T11:37:33+00:00",
-  "company": "Jobgether",
-  "company_key": "lever:jobgether",
-  "fingerprint": "jobgether|senior full stack developer|uae",
-  "first_seen": "2026-10-12T07:37:36+00:00",
-  "flags": [
-   "7+ yrs asked"
-  ],
-  "loc_type": "uae",
-  "location": "United Arab Emirates",
-  "notified": "digest",
-  "posted_at": "2026-10-12T07:45:18.227000+00:00",
-  "salary": "",
-  "score": 66,
-  "source": "lever",
-  "status": "closed",
-  "title": "Senior Full Stack Developer (React + Node.js)",
-  "uid": "lever:jobgether:d1fdc68c-7296-4ade-a52d-122a933b4722",
-  "url": "https://jobs.lever.co/jobgether/d1fdc68c-7296-4ade-a52d-122a933b4722",
-  "workplace": "remote"
- },
  "lever:jobgether:d8cad81e-dd26-4eed-a0d8-8af9daf2507e": {
   "category": "software",
   "closed_at": "2026-11-27T00:37:40+00:00",
@@ -6272,6 +6249,26 @@
   "title": "Research and Design Team Lead (Agentic AI)",
   "uid": "smartrecruiters:SanaCommerce:744000160598710",
   "url": "https://jobs.smartrecruiters.com/SanaCommerce/744000160598710-research-and-design-team-lead-agentic-ai-",
+  "workplace": ""
+ },
+ "smartrecruiters:SanaCommerce:744000167856819": {
+  "category": "ai",
+  "company": "Sanacommerce",
+  "company_key": "smartrecruiters:SanaCommerce",
+  "fingerprint": "sanacommerce|research and design team lead|dubai",
+  "first_seen": "2026-12-18T11:37:42+00:00",
+  "flags": [],
+  "loc_type": "uae",
+  "location": "Dubai, Dubai, United Arab Emirates",
+  "notified": "queued",
+  "posted_at": "2026-12-18T10:59:31.195Z",
+  "salary": "",
+  "score": 57,
+  "source": "smartrecruiters",
+  "status": "open",
+  "title": "Research and Design Team Lead (Agentic AI)",
+  "uid": "smartrecruiters:SanaCommerce:744000167856819",
+  "url": "https://jobs.smartrecruiters.com/SanaCommerce/744000167856819-research-and-design-team-lead-agentic-ai-",
   "workplace": ""
  },
  "smartrecruiters:SellAnyCarcom:744000153727459": {
