@@ -6169,6 +6169,26 @@
   "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000164502779-staff-software-engineer-backend-golang-",
   "workplace": ""
  },
+ "smartrecruiters:EtihadAirways5:744000167822929": {
+  "category": "ai",
+  "company": "Etihadairways5",
+  "company_key": "smartrecruiters:EtihadAirways5",
+  "fingerprint": "etihadairways5|forward deployed ai engineer|abudhabi",
+  "first_seen": "2026-12-18T08:38:02+00:00",
+  "flags": [],
+  "loc_type": "uae",
+  "location": "Abu Dhabi, , United Arab Emirates",
+  "notified": "instant",
+  "posted_at": "2026-12-18T08:22:08.859Z",
+  "salary": "",
+  "score": 87,
+  "source": "smartrecruiters",
+  "status": "open",
+  "title": "Forward Deployed AI Engineer",
+  "uid": "smartrecruiters:EtihadAirways5:744000167822929",
+  "url": "https://jobs.smartrecruiters.com/EtihadAirways5/744000167822929-forward-deployed-ai-engineer",
+  "workplace": ""
+ },
  "smartrecruiters:SanaCommerce:744000156534270": {
   "category": "ai",
   "closed_at": "2026-10-21T11:37:37+00:00",
