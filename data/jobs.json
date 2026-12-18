@@ -6171,6 +6171,7 @@
  },
  "smartrecruiters:EtihadAirways5:744000167822929": {
   "category": "ai",
+  "closed_at": "2026-12-18T09:37:42+00:00",
   "company": "Etihadairways5",
   "company_key": "smartrecruiters:EtihadAirways5",
   "fingerprint": "etihadairways5|forward deployed ai engineer|abudhabi",
@@ -6183,7 +6184,7 @@
   "salary": "",
   "score": 87,
   "source": "smartrecruiters",
-  "status": "open",
+  "status": "closed",
   "title": "Forward Deployed AI Engineer",
   "uid": "smartrecruiters:EtihadAirways5:744000167822929",
   "url": "https://jobs.smartrecruiters.com/EtihadAirways5/744000167822929-forward-deployed-ai-engineer",
