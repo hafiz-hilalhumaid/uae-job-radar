@@ -715,6 +715,15 @@
   "uae_jobs": 2,
   "via": "sweep"
  },
+ "ashby:pebl": {
+  "ats": "ashby",
+  "found": "2026-12-18",
+  "id": "pebl",
+  "last_uae": "2026-12-18",
+  "name": "Pebl",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
  "ashby:plotlineso": {
   "ats": "ashby",
   "found": "2026-11-03",
@@ -832,6 +841,15 @@
   "uae_jobs": 1,
   "via": "sweep"
  },
+ "ashby:solidgate": {
+  "ats": "ashby",
+  "found": "2026-12-18",
+  "id": "solidgate",
+  "last_uae": "2026-12-18",
+  "name": "Solidgate",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
  "ashby:soterinsure": {
   "ats": "ashby",
   "found": "2026-09-28",
@@ -910,6 +928,15 @@
   "id": "thndr",
   "last_uae": "2026-11-04",
   "name": "Thndr",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "ashby:trading212": {
+  "ats": "ashby",
+  "found": "2026-12-18",
+  "id": "trading212",
+  "last_uae": "2026-12-18",
+  "name": "Trading212",
   "uae_jobs": 1,
   "via": "sweep"
  },
@@ -1248,6 +1275,16 @@
   "uae_jobs": 1,
   "via": "sweep"
  },
+ "greenhouse:brainrocketltd": {
+  "ats": "greenhouse",
+  "found": "2026-12-18",
+  "host": "eu",
+  "id": "brainrocketltd",
+  "last_uae": "2026-12-18",
+  "name": "Brainrocketltd",
+  "uae_jobs": 2,
+  "via": "sweep"
+ },
  "greenhouse:braze": {
   "ats": "greenhouse",
   "found": "2026-09-28",
@@ -1283,6 +1320,16 @@
   "last_uae": "2026-12-18",
   "name": "CargoX Holding LLC",
   "via": "fantastic"
+ },
+ "greenhouse:castrol": {
+  "ats": "greenhouse",
+  "found": "2026-12-18",
+  "host": "eu",
+  "id": "castrol",
+  "last_uae": "2026-12-18",
+  "name": "Castrol",
+  "uae_jobs": 1,
+  "via": "sweep"
  },
  "greenhouse:catonetworks": {
   "ats": "greenhouse",
@@ -1372,6 +1419,15 @@
   "id": "coursera",
   "last_uae": "2026-12-16",
   "name": "Coursera",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "greenhouse:crunchyroll": {
+  "ats": "greenhouse",
+  "found": "2026-12-18",
+  "id": "crunchyroll",
+  "last_uae": "2026-12-18",
+  "name": "Crunchyroll, LLC",
   "uae_jobs": 1,
   "via": "sweep"
  },
@@ -1929,6 +1985,15 @@
   "uae_jobs": 1,
   "via": "sweep"
  },
+ "greenhouse:realchemistry": {
+  "ats": "greenhouse",
+  "found": "2026-12-18",
+  "id": "realchemistry",
+  "last_uae": "2026-12-18",
+  "name": "Real Chemistry",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
  "greenhouse:recordedfuture": {
   "ats": "greenhouse",
   "found": "2026-09-28",
@@ -1962,6 +2027,16 @@
   "id": "rondoenergy",
   "last_uae": "2026-12-18",
   "name": "Rondo Energy",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "greenhouse:rtbhouse": {
+  "ats": "greenhouse",
+  "found": "2026-12-18",
+  "host": "eu",
+  "id": "rtbhouse",
+  "last_uae": "2026-12-18",
+  "name": "Rtbhouse",
   "uae_jobs": 1,
   "via": "sweep"
  },
@@ -2515,6 +2590,15 @@
   "uae_jobs": 4,
   "via": "sweep"
  },
+ "lever:sonarsource": {
+  "ats": "lever",
+  "found": "2026-12-18",
+  "id": "sonarsource",
+  "last_uae": "2026-12-18",
+  "name": "Sonarsource",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
  "lever:wahed.com": {
   "ats": "lever",
   "found": "2026-12-10",
@@ -2820,6 +2904,15 @@
   "last_uae": "2026-11-25",
   "name": "Wizdaa",
   "via": "fantastic"
+ },
+ "recruitee:zira": {
+  "ats": "recruitee",
+  "found": "2026-12-18",
+  "id": "zira",
+  "last_uae": "2026-12-18",
+  "name": "Zira",
+  "uae_jobs": 1,
+  "via": "sweep"
  },
  "smartrecruiters:AECOM2": {
   "ats": "smartrecruiters",
@@ -3487,6 +3580,15 @@
   "uae_jobs": 1,
   "via": "sweep"
  },
+ "smartrecruiters:Thungela": {
+  "ats": "smartrecruiters",
+  "found": "2026-12-18",
+  "id": "Thungela",
+  "last_uae": "2026-12-18",
+  "name": "Thungela",
+  "uae_jobs": 2,
+  "via": "sweep"
+ },
  "smartrecruiters:TurnerTownsend": {
   "ats": "smartrecruiters",
   "found": "2026-09-28",
@@ -3494,6 +3596,15 @@
   "last_uae": "2026-12-18",
   "name": "Turnertownsend",
   "uae_jobs": 2,
+  "via": "sweep"
+ },
+ "smartrecruiters:TurnitinLLC": {
+  "ats": "smartrecruiters",
+  "found": "2026-12-18",
+  "id": "TurnitinLLC",
+  "last_uae": "2026-12-18",
+  "name": "Turnitinllc",
+  "uae_jobs": 1,
   "via": "sweep"
  },
  "smartrecruiters:UmdaschGroup": {
