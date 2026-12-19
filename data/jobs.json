@@ -63,6 +63,7 @@
  },
  "ashby:aleroy:f17b521d-ea71-47d3-96ba-8eb81c485fc9": {
   "category": "software",
+  "closed_at": "2026-12-19T10:37:40+00:00",
   "company": "Aleroy",
   "company_key": "ashby:aleroy",
   "fingerprint": "aleroy|senior software engineer inference platform agent sandboxes|abudhabi",
@@ -75,7 +76,7 @@
   "salary": "",
   "score": 63,
   "source": "ashby",
-  "status": "open",
+  "status": "closed",
   "title": "Senior / Software Engineer, Inference Platform & Agent Sandboxes",
   "uid": "ashby:aleroy:f17b521d-ea71-47d3-96ba-8eb81c485fc9",
   "url": "https://jobs.ashbyhq.com/aleroy/f17b521d-ea71-47d3-96ba-8eb81c485fc9",
