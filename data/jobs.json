@@ -5592,27 +5592,6 @@
   "url": "https://jobs.lever.co/jobgether/8b6b332c-2d90-4a46-a329-e20c6f3f9763",
   "workplace": "remote"
  },
- "lever:jobgether:93ab577a-a120-41cd-9eae-ba611b75bf75": {
-  "category": "fullstack",
-  "closed_at": "2026-10-20T09:37:36+00:00",
-  "company": "Jobgether",
-  "company_key": "lever:jobgether",
-  "fingerprint": "jobgether|senior full stack product engineer node js ai native|uae",
-  "first_seen": "2026-10-13T10:37:32+00:00",
-  "flags": [],
-  "loc_type": "uae",
-  "location": "United Arab Emirates",
-  "notified": "instant",
-  "posted_at": "2026-10-13T10:02:47.660000+00:00",
-  "salary": "",
-  "score": 90,
-  "source": "lever",
-  "status": "closed",
-  "title": "Senior Full-Stack Product Engineer | Node.js, AI-Native (Boosters R&D)",
-  "uid": "lever:jobgether:93ab577a-a120-41cd-9eae-ba611b75bf75",
-  "url": "https://jobs.lever.co/jobgether/93ab577a-a120-41cd-9eae-ba611b75bf75",
-  "workplace": "remote"
- },
  "lever:jobgether:a7ed8c1e-ea18-4a62-824a-37c58f241339": {
   "category": "fullstack",
   "closed_at": "2026-11-19T20:37:35+00:00",
