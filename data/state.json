@@ -8805,9 +8805,9 @@
  },
  "last_digest": "2026-12-18",
  "last_sweep": {
-  "added": 12,
-  "checked": 18000,
-  "date": "2026-12-18",
+  "added": 0,
+  "checked": 2400,
+  "date": "2026-12-19",
   "total": 27048
  },
  "queue": [
@@ -121605,5 +121605,5 @@
   "workday:unilever/Unilever_Experienced_Professionals:/job/Warsaw-Poland/Procurement-Business-Partner_R-1191930": "2026-11-30T08:15:25+00:00",
   "workday:unilever/Unilever_Experienced_Professionals:/job/Zamboanga/Senior-Channel-Distributor-Manager---Zamboanga_R-1191367": "2026-11-30T08:15:25+00:00"
  },
- "sweep_cursor": 18633
+ "sweep_cursor": 21033
 }
