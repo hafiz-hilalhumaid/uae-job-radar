@@ -3660,6 +3660,7 @@
  },
  "fantastic:2489404128": {
   "category": "ai",
+  "closed_at": "2026-12-19T02:37:45+00:00",
   "company": "BlackStone eIT",
   "company_key": "fantastic",
   "expires": "2026-12-19T01:37:44+00:00",
@@ -3673,7 +3674,7 @@
   "salary": "",
   "score": 69,
   "source": "fantastic/workable",
-  "status": "open",
+  "status": "closed",
   "title": "Senior AI Engineer (LLM, RAG & AI Evaluation)",
   "uid": "fantastic:2489404128",
   "url": "https://jobs.workable.com/view/rhoDtuacU6in4zhcTFjKaS/senior-ai-engineer-(llm%2C-rag-%26-ai-evaluation)-in-dubai-at-blackstone-eit",
@@ -3681,6 +3682,7 @@
  },
  "fantastic:2490129254": {
   "category": "fullstack",
+  "closed_at": "2026-12-19T02:37:45+00:00",
   "company": "INCEPTION ARTIFICIAL INTELLIGENCE L.L.C - O.P.C",
   "company_key": "fantastic",
   "expires": "2026-12-19T01:37:44+00:00",
@@ -3694,7 +3696,7 @@
   "salary": "",
   "score": 79,
   "source": "fantastic/phenompeople",
-  "status": "open",
+  "status": "closed",
   "title": "Engineer - Full Stack",
   "uid": "fantastic:2490129254",
   "url": "https://careers.g42.ai/global/en/job/OGWOGJGLOBAL3521EXTERNALENGLOBAL/Engineer-Full-Stack",
