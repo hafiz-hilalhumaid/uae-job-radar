@@ -1,6 +1,6 @@
 {
  "bootstrapped": true,
- "fantastic_daily": "2026-12-19",
+ "fantastic_daily": "2026-12-20",
  "health": {
   "ashby:115ventures": {
    "fails": 0,
@@ -299,7 +299,7 @@
    "seeded": true
   },
   "ashby:mexdigital": {
-   "fails": 180,
+   "fails": 181,
    "last_error": "NotFound: https://api.ashbyhq.com/posting-api/job-board/mexdigital",
    "seeded": true
   },
@@ -735,10 +735,6 @@
    "seeded": true
   },
   "greenhouse:deliveroo": {
-   "fails": 0,
-   "seeded": true
-  },
-  "greenhouse:diligentcorporation": {
    "fails": 0,
    "seeded": true
   },
@@ -1502,10 +1498,6 @@
    "fails": 0,
    "seeded": true
   },
-  "smartrecruiters:Canva": {
-   "fails": 0,
-   "seeded": true
-  },
   "smartrecruiters:CheckPointSoftwareTechnologies2": {
    "fails": 0,
    "seeded": true
@@ -1807,10 +1799,6 @@
    "seeded": true
   },
   "smartrecruiters:beumergroup1": {
-   "fails": 0,
-   "seeded": true
-  },
-  "smartrecruiters:canva": {
    "fails": 0,
    "seeded": true
   },
@@ -2671,12 +2659,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 90,
+   "fails": 91,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 214,
+   "fails": 215,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -8811,7 +8799,8 @@
   "total": 27048
  },
  "queue": [
-  "smartrecruiters:SanaCommerce:744000167856819"
+  "smartrecruiters:SanaCommerce:744000167856819",
+  "fantastic:2527858675"
  ],
  "rejected": {
   "ashby:115ventures:c72f8983-033a-4a23-b41e-5b524621d29c": "2026-12-19T00:37:41+00:00",
@@ -9694,6 +9683,7 @@
   "ashby:Clera:243c9a3c-62b1-45e7-8b5a-d89ea9c5b510": "2026-12-07T20:37:34+00:00",
   "ashby:Clera:2483ec5a-be9f-4d44-a5ed-4251d1791208": "2026-12-05T23:29:27+00:00",
   "ashby:Clera:24f69cbd-faf0-44e0-b5d6-27f18d69d330": "2026-11-23T23:37:33+00:00",
+  "ashby:Clera:256a24dc-9f82-4de1-bc36-d42ea937e017": "2026-12-20T01:37:37+00:00",
   "ashby:Clera:256e250e-da46-4f47-b0ff-73a2a3422b48": "2026-12-05T22:37:33+00:00",
   "ashby:Clera:258ffedf-8fa6-466f-861c-1d0216582f6c": "2026-12-06T17:37:33+00:00",
   "ashby:Clera:25a605b4-a231-423e-9052-081848b50ef5": "2026-11-25T17:37:36+00:00",
@@ -10082,7 +10072,9 @@
   "ashby:Clera:73cf5960-0ef9-4338-8ccb-1b62bb32ffb6": "2026-12-08T17:37:34+00:00",
   "ashby:Clera:74190b8f-c99e-4518-90c9-29ffa331631a": "2026-11-30T17:37:34+00:00",
   "ashby:Clera:748dda47-d22e-4e2e-957e-b26a5741f962": "2026-12-16T17:37:34+00:00",
+  "ashby:Clera:74aa4a7e-8b7f-48ac-a14b-b22aaeec1b1b": "2026-12-20T01:37:37+00:00",
   "ashby:Clera:7505004d-49a9-472e-b70c-83889f1270e2": "2026-12-10T18:37:36+00:00",
+  "ashby:Clera:7541d10d-0d1a-481d-83ac-2cbd95811ce8": "2026-12-20T01:37:37+00:00",
   "ashby:Clera:758e392e-e582-45fc-8e62-7b1fa4b7b5cf": "2026-11-23T23:37:33+00:00",
   "ashby:Clera:75aac028-a5c2-4947-bf89-65da8818b96f": "2026-12-19T17:37:04+00:00",
   "ashby:Clera:75eae61e-9572-4985-a821-15090d2d3344": "2026-11-23T23:37:33+00:00",
@@ -10698,6 +10690,7 @@
   "ashby:Clera:ee2617b7-77ce-40e3-b95d-b45c29182f74": "2026-12-05T23:29:27+00:00",
   "ashby:Clera:eeadd0fd-fc4a-41f8-8e83-885ef5c98d15": "2026-12-15T21:37:36+00:00",
   "ashby:Clera:eec86cc4-bfef-4ac8-803f-1a60b963b2e3": "2026-12-14T21:37:35+00:00",
+  "ashby:Clera:eecad542-54b9-4ef0-ab48-773a968791d1": "2026-12-20T01:37:37+00:00",
   "ashby:Clera:ef51a514-82ef-46cd-b08c-5c049a901b66": "2026-12-17T17:37:36+00:00",
   "ashby:Clera:ef637845-228b-47c7-8f4e-5eb054dd09b6": "2026-11-23T23:37:33+00:00",
   "ashby:Clera:efd55af7-3ae9-4a8c-848d-eac86c5922f3": "2026-12-07T17:37:36+00:00",
@@ -10709,6 +10702,7 @@
   "ashby:Clera:f0cba379-1ebf-46cc-a588-71e545cd1b2f": "2026-11-27T17:37:34+00:00",
   "ashby:Clera:f118ef51-9939-40af-92f3-b9307b2583f0": "2026-12-15T17:37:35+00:00",
   "ashby:Clera:f134a375-a814-45d6-8666-54c6cf2b256f": "2026-11-23T23:37:33+00:00",
+  "ashby:Clera:f156656a-f9af-4ce8-98d8-1011db2121db": "2026-12-20T01:37:37+00:00",
   "ashby:Clera:f160ab66-0fcd-4c12-8bef-914643b1deae": "2026-12-06T17:37:33+00:00",
   "ashby:Clera:f19cbc7b-5105-485e-a95c-ef31790e8f80": "2026-12-19T17:37:04+00:00",
   "ashby:Clera:f28e38b3-68c3-453d-b76d-5b3d257e5bbd": "2026-12-05T22:37:33+00:00",
@@ -15439,6 +15433,7 @@
   "ashby:clera:243c9a3c-62b1-45e7-8b5a-d89ea9c5b510": "2026-12-07T20:37:34+00:00",
   "ashby:clera:2483ec5a-be9f-4d44-a5ed-4251d1791208": "2026-12-05T23:29:27+00:00",
   "ashby:clera:24f69cbd-faf0-44e0-b5d6-27f18d69d330": "2026-11-23T23:37:33+00:00",
+  "ashby:clera:256a24dc-9f82-4de1-bc36-d42ea937e017": "2026-12-20T01:37:37+00:00",
   "ashby:clera:256e250e-da46-4f47-b0ff-73a2a3422b48": "2026-12-05T22:37:33+00:00",
   "ashby:clera:258ffedf-8fa6-466f-861c-1d0216582f6c": "2026-12-06T17:37:33+00:00",
   "ashby:clera:25a605b4-a231-423e-9052-081848b50ef5": "2026-11-25T17:37:36+00:00",
@@ -15827,7 +15822,9 @@
   "ashby:clera:73cf5960-0ef9-4338-8ccb-1b62bb32ffb6": "2026-12-08T17:37:34+00:00",
   "ashby:clera:74190b8f-c99e-4518-90c9-29ffa331631a": "2026-11-30T17:37:34+00:00",
   "ashby:clera:748dda47-d22e-4e2e-957e-b26a5741f962": "2026-12-16T17:37:34+00:00",
+  "ashby:clera:74aa4a7e-8b7f-48ac-a14b-b22aaeec1b1b": "2026-12-20T01:37:37+00:00",
   "ashby:clera:7505004d-49a9-472e-b70c-83889f1270e2": "2026-12-10T18:37:36+00:00",
+  "ashby:clera:7541d10d-0d1a-481d-83ac-2cbd95811ce8": "2026-12-20T01:37:37+00:00",
   "ashby:clera:758e392e-e582-45fc-8e62-7b1fa4b7b5cf": "2026-11-23T23:37:33+00:00",
   "ashby:clera:75aac028-a5c2-4947-bf89-65da8818b96f": "2026-12-19T17:37:04+00:00",
   "ashby:clera:75eae61e-9572-4985-a821-15090d2d3344": "2026-11-23T23:37:33+00:00",
@@ -16443,6 +16440,7 @@
   "ashby:clera:ee2617b7-77ce-40e3-b95d-b45c29182f74": "2026-12-05T23:29:27+00:00",
   "ashby:clera:eeadd0fd-fc4a-41f8-8e83-885ef5c98d15": "2026-12-15T21:37:36+00:00",
   "ashby:clera:eec86cc4-bfef-4ac8-803f-1a60b963b2e3": "2026-12-14T21:37:35+00:00",
+  "ashby:clera:eecad542-54b9-4ef0-ab48-773a968791d1": "2026-12-20T01:37:37+00:00",
   "ashby:clera:ef51a514-82ef-46cd-b08c-5c049a901b66": "2026-12-17T17:37:36+00:00",
   "ashby:clera:ef637845-228b-47c7-8f4e-5eb054dd09b6": "2026-11-23T23:37:33+00:00",
   "ashby:clera:efd55af7-3ae9-4a8c-848d-eac86c5922f3": "2026-12-07T17:37:36+00:00",
@@ -16454,6 +16452,7 @@
   "ashby:clera:f0cba379-1ebf-46cc-a588-71e545cd1b2f": "2026-11-27T17:37:34+00:00",
   "ashby:clera:f118ef51-9939-40af-92f3-b9307b2583f0": "2026-12-15T17:37:35+00:00",
   "ashby:clera:f134a375-a814-45d6-8666-54c6cf2b256f": "2026-11-23T23:37:33+00:00",
+  "ashby:clera:f156656a-f9af-4ce8-98d8-1011db2121db": "2026-12-20T01:37:37+00:00",
   "ashby:clera:f160ab66-0fcd-4c12-8bef-914643b1deae": "2026-12-06T17:37:33+00:00",
   "ashby:clera:f19cbc7b-5105-485e-a95c-ef31790e8f80": "2026-12-19T17:37:04+00:00",
   "ashby:clera:f28e38b3-68c3-453d-b76d-5b3d257e5bbd": "2026-12-05T22:37:33+00:00",
@@ -24831,6 +24830,7 @@
   "ashby:true-talent-solutions-partners:2d547e03-adaa-4d8c-b8be-4ce0c37d5fca": "2026-12-14T18:37:38+00:00",
   "ashby:true-talent-solutions-partners:2d6967c2-4c0c-4382-9e32-c5f469bee8c6": "2026-12-13T02:37:46+00:00",
   "ashby:true-talent-solutions-partners:2dfe8387-ed38-42be-96c6-283fcb17ab1d": "2026-12-19T17:37:04+00:00",
+  "ashby:true-talent-solutions-partners:2ff076e2-98f8-42b4-8ac5-52ebe967edc9": "2026-12-20T01:37:37+00:00",
   "ashby:true-talent-solutions-partners:305f05d0-421f-4877-8fac-46782839c502": "2026-12-13T18:37:34+00:00",
   "ashby:true-talent-solutions-partners:308e775e-34bf-4849-8b04-0ecfe1c9161d": "2026-12-14T19:37:34+00:00",
   "ashby:true-talent-solutions-partners:30a53680-ae93-4663-8cc1-1edba42f559e": "2026-12-18T18:05:33+00:00",
@@ -24879,6 +24879,7 @@
   "ashby:true-talent-solutions-partners:441a7ff2-6971-4771-981e-410b0c7f16a5": "2026-12-13T18:37:34+00:00",
   "ashby:true-talent-solutions-partners:44af39b2-e883-44de-8128-7976f0ec7636": "2026-12-19T18:37:41+00:00",
   "ashby:true-talent-solutions-partners:4511741f-6058-4cd6-8e94-ed840e4d6e1a": "2026-12-14T19:37:34+00:00",
+  "ashby:true-talent-solutions-partners:4516cf54-013f-473d-ad95-9cee4f294761": "2026-12-20T01:37:37+00:00",
   "ashby:true-talent-solutions-partners:46fb089b-782e-406e-a190-988398418a6f": "2026-12-18T18:05:33+00:00",
   "ashby:true-talent-solutions-partners:48c95c72-3917-4dd0-963f-98f7121f6659": "2026-12-13T06:37:33+00:00",
   "ashby:true-talent-solutions-partners:491c6d7c-f9ce-45b4-86ec-d056b05c51e1": "2026-12-14T18:37:38+00:00",
@@ -24962,6 +24963,7 @@
   "ashby:true-talent-solutions-partners:694d112d-0767-4052-ad68-7eb9f3aeda56": "2026-12-13T02:37:46+00:00",
   "ashby:true-talent-solutions-partners:6a3cbafb-d8b2-44b9-ac6d-10a5000b47ac": "2026-12-13T02:37:46+00:00",
   "ashby:true-talent-solutions-partners:6a5afab9-ecb6-4a37-b721-fd9b97ae91b1": "2026-12-13T02:37:46+00:00",
+  "ashby:true-talent-solutions-partners:6ac4ceb5-c06c-4fdd-a409-be99200d0d77": "2026-12-20T01:37:37+00:00",
   "ashby:true-talent-solutions-partners:6c1e74ea-bd23-4aff-9576-e6769881b0d4": "2026-12-13T02:37:46+00:00",
   "ashby:true-talent-solutions-partners:6da98240-8c57-42a6-85e2-14e1a833f88a": "2026-12-13T04:37:33+00:00",
   "ashby:true-talent-solutions-partners:6e04ea5b-2f43-4fdb-86f6-b9e14cc055ed": "2026-12-13T06:37:33+00:00",
@@ -25034,6 +25036,7 @@
   "ashby:true-talent-solutions-partners:88a36c26-881b-43bd-a0dd-2dc652ab0ef1": "2026-12-17T18:37:37+00:00",
   "ashby:true-talent-solutions-partners:88a69a00-421b-4798-a690-04e317263d0e": "2026-12-13T18:37:34+00:00",
   "ashby:true-talent-solutions-partners:88b3709c-4fc9-4d35-a1cf-8f6d4ef04033": "2026-12-16T18:37:37+00:00",
+  "ashby:true-talent-solutions-partners:891f2f00-cd5a-41dd-9a3f-cd0f404a3cc6": "2026-12-20T01:37:37+00:00",
   "ashby:true-talent-solutions-partners:892e203f-3237-4708-92ed-93abf4c45301": "2026-12-13T02:37:46+00:00",
   "ashby:true-talent-solutions-partners:8ad676cd-38dd-46fa-ae33-bad2ca92e7ed": "2026-12-13T02:37:46+00:00",
   "ashby:true-talent-solutions-partners:8b6c42e0-79c5-434d-81e4-77f1d0df8f99": "2026-12-13T02:37:46+00:00",
@@ -25113,6 +25116,7 @@
   "ashby:true-talent-solutions-partners:a951c7dc-3d2d-487f-b22b-70ce83ee2fa8": "2026-12-15T18:37:35+00:00",
   "ashby:true-talent-solutions-partners:a96b5672-7e0f-4e0d-bc78-2c9907f91d9e": "2026-12-14T18:37:38+00:00",
   "ashby:true-talent-solutions-partners:aa2e766b-3d9c-486f-87a9-83efa495411b": "2026-12-16T18:37:37+00:00",
+  "ashby:true-talent-solutions-partners:aa6174a5-76bc-48a2-b817-63f5bc7c3d6a": "2026-12-20T01:37:37+00:00",
   "ashby:true-talent-solutions-partners:ab658483-1b83-4235-a57f-3ee8dd0765ec": "2026-12-15T18:37:35+00:00",
   "ashby:true-talent-solutions-partners:ab879034-6572-4bc2-979f-d1644522faeb": "2026-12-18T18:05:33+00:00",
   "ashby:true-talent-solutions-partners:aba577b4-542a-45bf-9d87-c504570e0391": "2026-12-13T20:37:34+00:00",
@@ -25137,6 +25141,7 @@
   "ashby:true-talent-solutions-partners:b3647c03-2335-4c5f-8e13-632f1eaade7c": "2026-12-14T18:37:38+00:00",
   "ashby:true-talent-solutions-partners:b3d91df3-ef44-49ed-aeeb-beb2974a8898": "2026-12-13T02:37:46+00:00",
   "ashby:true-talent-solutions-partners:b4d175f7-f5eb-4c6b-97fd-f6346df5ebdf": "2026-12-18T18:05:33+00:00",
+  "ashby:true-talent-solutions-partners:b4d28a74-9cbc-40be-bad7-6d8de997e101": "2026-12-20T01:37:37+00:00",
   "ashby:true-talent-solutions-partners:b507a60f-1531-4c44-a300-39d54a34a76c": "2026-12-14T18:37:38+00:00",
   "ashby:true-talent-solutions-partners:b53a7432-d9e4-477a-9a20-28acd8bef540": "2026-12-13T05:37:45+00:00",
   "ashby:true-talent-solutions-partners:b54f82bf-71de-490a-9233-a0f39a59cae4": "2026-12-15T17:37:35+00:00",
@@ -25188,6 +25193,7 @@
   "ashby:true-talent-solutions-partners:c82b46a0-0553-434c-a3b6-414d36f2a040": "2026-12-14T19:37:34+00:00",
   "ashby:true-talent-solutions-partners:c83e42de-dedd-4b22-8632-a375a9c4f23c": "2026-12-14T18:37:38+00:00",
   "ashby:true-talent-solutions-partners:c83ea32f-6a60-4b59-8ff6-58f5cd14cdbc": "2026-12-13T02:37:46+00:00",
+  "ashby:true-talent-solutions-partners:c9f62e17-b5e9-4394-a07b-b8d85d4b82c9": "2026-12-20T01:37:37+00:00",
   "ashby:true-talent-solutions-partners:c9fee2f2-319f-4eb5-be3f-35c09c405638": "2026-12-14T08:37:33+00:00",
   "ashby:true-talent-solutions-partners:ca07e195-47dc-49c0-8bb3-5afe7b41debc": "2026-12-13T02:37:46+00:00",
   "ashby:true-talent-solutions-partners:ca76d5d4-bf0f-4b7d-ac43-f99db94b09f9": "2026-12-13T02:37:46+00:00",
@@ -25222,6 +25228,7 @@
   "ashby:true-talent-solutions-partners:d3729f31-8696-4cc3-93a3-0fe776a6c1df": "2026-12-13T02:37:46+00:00",
   "ashby:true-talent-solutions-partners:d39220f5-8ec6-4e33-ac02-7c4802a3fdfa": "2026-12-15T18:37:35+00:00",
   "ashby:true-talent-solutions-partners:d39dae13-5d2e-4d36-8c9f-378dc24eeb9e": "2026-12-14T19:37:34+00:00",
+  "ashby:true-talent-solutions-partners:d4f5dc56-82af-4658-a723-c0f48f04dc10": "2026-12-20T01:37:37+00:00",
   "ashby:true-talent-solutions-partners:d5bbc687-b316-48b8-bdff-3ca70f518ab8": "2026-12-13T18:37:34+00:00",
   "ashby:true-talent-solutions-partners:d5eb9e34-155c-49b7-9bfc-c1319c2ad654": "2026-12-13T02:37:46+00:00",
   "ashby:true-talent-solutions-partners:d6841cce-cf2b-4378-8769-6dd1411f3fef": "2026-12-18T18:37:40+00:00",
@@ -26971,6 +26978,7 @@
   "greenhouse:andurilindustries:4972429007": "2026-11-13T00:19:54+00:00",
   "greenhouse:andurilindustries:4972456007": "2026-12-18T17:37:42+00:00",
   "greenhouse:andurilindustries:4974522007": "2026-11-25T23:37:35+00:00",
+  "greenhouse:andurilindustries:4974588007": "2026-12-20T01:37:37+00:00",
   "greenhouse:andurilindustries:4975951007": "2026-12-10T20:37:37+00:00",
   "greenhouse:andurilindustries:4976038007": "2026-11-13T00:19:54+00:00",
   "greenhouse:andurilindustries:4977488007": "2026-12-12T23:37:36+00:00",
@@ -31031,6 +31039,7 @@
   "greenhouse:aspenviewtech:4461141009": "2026-12-05T04:37:37+00:00",
   "greenhouse:aspenviewtech:4461142009": "2026-12-05T04:37:37+00:00",
   "greenhouse:aspenviewtech:4479089009": "2026-12-19T15:37:37+00:00",
+  "greenhouse:aspenviewtech:4480741009": "2026-12-20T01:37:37+00:00",
   "greenhouse:aspenviewtech:4480769009": "2026-11-05T01:37:43+00:00",
   "greenhouse:aspenviewtech:4525314009": "2026-11-27T20:37:36+00:00",
   "greenhouse:aspenviewtech:4525323009": "2026-11-27T20:37:36+00:00",

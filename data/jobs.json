@@ -4610,6 +4610,27 @@
   "url": "https://jobs.smartrecruiters.com/EtihadAirways5/744000167837878-forward-deployed-ai-engineer",
   "workplace": "On-site"
  },
+ "fantastic:2527858675": {
+  "category": "frontend",
+  "company": "Splash Software",
+  "company_key": "fantastic",
+  "expires": "2027-01-10T01:37:37+00:00",
+  "fingerprint": "splashsoftware|senior front end engineer|dubai",
+  "first_seen": "2026-12-20T01:37:37+00:00",
+  "flags": [],
+  "loc_type": "uae",
+  "location": "Dubai, Dubai, United Arab Emirates",
+  "notified": "queued",
+  "posted_at": "2026-12-19T20:13:37.746",
+  "salary": "",
+  "score": 82,
+  "source": "fantastic/manatal",
+  "status": "open",
+  "title": "Senior Front-End Engineer (Next.js 16+)",
+  "uid": "fantastic:2527858675",
+  "url": "https://careers-page.com/splash-software/job/Y65VV68V",
+  "workplace": "On-site"
+ },
  "greenhouse:ai71ai:4608506101": {
   "category": "ai",
   "closed_at": "2026-11-25T11:37:34+00:00",
