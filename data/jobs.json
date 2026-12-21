@@ -22,6 +22,7 @@
  },
  "ashby:aleroy:6259f181-bfa1-4246-b6a0-8d5cbc3c45bd": {
   "category": "frontend",
+  "closed_at": "2026-12-21T08:37:41+00:00",
   "company": "Aleroy",
   "company_key": "ashby:aleroy",
   "fingerprint": "aleroy|lead frontend engineer|abudhabi",
@@ -34,7 +35,7 @@
   "salary": "",
   "score": 70,
   "source": "ashby",
-  "status": "open",
+  "status": "closed",
   "title": "Lead Frontend Engineer",
   "uid": "ashby:aleroy:6259f181-bfa1-4246-b6a0-8d5cbc3c45bd",
   "url": "https://jobs.ashbyhq.com/aleroy/6259f181-bfa1-4246-b6a0-8d5cbc3c45bd",
