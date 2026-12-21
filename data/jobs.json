@@ -799,6 +799,7 @@
  },
  "ashby:openai-deployment-company:ea2304dc-8cc3-4a3f-a63d-3b63071ff47f": {
   "category": "ai",
+  "closed_at": "2026-12-21T09:37:40+00:00",
   "company": "OpenAI Deployment Company",
   "company_key": "ashby:openai-deployment-company",
   "fingerprint": "openaideploymentcompany|forward deployed engineer cybersecurity uae|dubai",
@@ -811,7 +812,7 @@
   "salary": "AED 580K - AED 1.1M",
   "score": 64,
   "source": "ashby",
-  "status": "open",
+  "status": "closed",
   "title": "Forward Deployed Engineer - Cybersecurity - UAE",
   "uid": "ashby:openai-deployment-company:ea2304dc-8cc3-4a3f-a63d-3b63071ff47f",
   "url": "https://jobs.ashbyhq.com/openai-deployment-company/ea2304dc-8cc3-4a3f-a63d-3b63071ff47f",
@@ -5343,6 +5344,7 @@
  },
  "lever:jobgether:25afc658-bfe6-4ae1-947f-3ebe8d645218": {
   "category": "frontend",
+  "closed_at": "2026-12-21T09:37:40+00:00",
   "company": "Jobgether",
   "company_key": "lever:jobgether",
   "fingerprint": "jobgether|software engineer full stack|uae",
@@ -5355,7 +5357,7 @@
   "salary": "",
   "score": 79,
   "source": "lever",
-  "status": "open",
+  "status": "closed",
   "title": "Software Engineer, Full-stack (React / TypeScript + Java)",
   "uid": "lever:jobgether:25afc658-bfe6-4ae1-947f-3ebe8d645218",
   "url": "https://jobs.lever.co/jobgether/25afc658-bfe6-4ae1-947f-3ebe8d645218",
