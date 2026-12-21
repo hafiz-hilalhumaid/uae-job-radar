@@ -6171,6 +6171,7 @@
  },
  "smartrecruiters:SanaCommerce:744000167856819": {
   "category": "ai",
+  "closed_at": "2026-12-21T14:37:44+00:00",
   "company": "Sanacommerce",
   "company_key": "smartrecruiters:SanaCommerce",
   "fingerprint": "sanacommerce|research and design team lead|dubai",
@@ -6183,7 +6184,7 @@
   "salary": "",
   "score": 57,
   "source": "smartrecruiters",
-  "status": "open",
+  "status": "closed",
   "title": "Research and Design Team Lead (Agentic AI)",
   "uid": "smartrecruiters:SanaCommerce:744000167856819",
   "url": "https://jobs.smartrecruiters.com/SanaCommerce/744000167856819-research-and-design-team-lead-agentic-ai-",
