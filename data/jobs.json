@@ -5320,7 +5320,6 @@
  },
  "lever:jobgether:25afc658-bfe6-4ae1-947f-3ebe8d645218": {
   "category": "frontend",
-  "closed_at": "2026-12-21T09:37:40+00:00",
   "company": "Jobgether",
   "company_key": "lever:jobgether",
   "fingerprint": "jobgether|software engineer full stack|uae",
@@ -5333,7 +5332,7 @@
   "salary": "",
   "score": 79,
   "source": "lever",
-  "status": "closed",
+  "status": "open",
   "title": "Software Engineer, Full-stack (React / TypeScript + Java)",
   "uid": "lever:jobgether:25afc658-bfe6-4ae1-947f-3ebe8d645218",
   "url": "https://jobs.lever.co/jobgether/25afc658-bfe6-4ae1-947f-3ebe8d645218",
