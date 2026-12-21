@@ -4477,6 +4477,15 @@
   "uae_jobs": 3,
   "via": "sweep"
  },
+ "workable:deeplight": {
+  "ats": "workable",
+  "found": "2026-12-21",
+  "id": "deeplight",
+  "last_uae": "2026-12-21",
+  "name": "Deeplight",
+  "uae_jobs": 20,
+  "via": "sweep"
+ },
  "workable:destinusgroup": {
   "ats": "workable",
   "found": "2026-09-28",
