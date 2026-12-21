@@ -6749,6 +6749,74 @@
   "url": "https://apply.workable.com/j/BD71CEB924",
   "workplace": "On-site"
  },
+ "workable:deeplight:2B5131566F": {
+  "category": "ai",
+  "company": "Deeplight",
+  "company_key": "workable:deeplight",
+  "fingerprint": "deeplight|lead ai engineer|abudhabi",
+  "first_seen": "2026-12-21T23:37:36+00:00",
+  "flags": [
+   "8+ yrs asked",
+   "visa/relocation"
+  ],
+  "loc_type": "uae",
+  "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates",
+  "notified": "seed",
+  "posted_at": "2026-10-29",
+  "salary": "",
+  "score": 63,
+  "source": "workable",
+  "status": "open",
+  "title": "Lead AI Engineer",
+  "uid": "workable:deeplight:2B5131566F",
+  "url": "https://apply.workable.com/j/2B5131566F",
+  "workplace": ""
+ },
+ "workable:deeplight:D6F34F77A4": {
+  "category": "ai",
+  "company": "Deeplight",
+  "company_key": "workable:deeplight",
+  "fingerprint": "deeplight|principal ai ml engineer|abudhabi",
+  "first_seen": "2026-12-21T23:37:36+00:00",
+  "flags": [
+   "8+ yrs asked",
+   "visa/relocation"
+  ],
+  "loc_type": "uae",
+  "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates",
+  "notified": "seed",
+  "posted_at": "2026-09-22",
+  "salary": "",
+  "score": 45,
+  "source": "workable",
+  "status": "open",
+  "title": "Principal AI/ML Engineer",
+  "uid": "workable:deeplight:D6F34F77A4",
+  "url": "https://apply.workable.com/j/D6F34F77A4",
+  "workplace": ""
+ },
+ "workable:deeplight:E814157952": {
+  "category": "fullstack",
+  "company": "Deeplight",
+  "company_key": "workable:deeplight",
+  "fingerprint": "deeplight|senior full stack engineer|abudhabi",
+  "first_seen": "2026-12-21T23:37:36+00:00",
+  "flags": [
+   "visa/relocation"
+  ],
+  "loc_type": "uae",
+  "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates",
+  "notified": "seed",
+  "posted_at": "2026-07-02",
+  "salary": "",
+  "score": 80,
+  "source": "workable",
+  "status": "open",
+  "title": "Senior Full Stack Engineer",
+  "uid": "workable:deeplight:E814157952",
+  "url": "https://apply.workable.com/j/E814157952",
+  "workplace": ""
+ },
  "workable:digital-zone:7ECA857649": {
   "category": "software",
   "company": "Digital Zone",
