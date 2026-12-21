@@ -5745,6 +5745,26 @@
   "url": "https://jobs.lever.co/jobgether/fedab1a4-cd4d-4490-b075-ce881c196f94",
   "workplace": "remote"
  },
+ "lever:loftorbital:200bdc0a-274a-49ef-89a5-0cd6bdc6fcdb": {
+  "category": "software",
+  "company": "Loft Orbital Solutions",
+  "company_key": "lever:loftorbital",
+  "fingerprint": "loftorbitalsolutions|manufacturing software engineer|abudhabi",
+  "first_seen": "2026-12-21T19:37:39+00:00",
+  "flags": [],
+  "loc_type": "uae",
+  "location": "Abu Dhabi",
+  "notified": "queued",
+  "posted_at": "2026-02-20T15:59:35.242000+00:00",
+  "salary": "",
+  "score": 52,
+  "source": "lever",
+  "status": "open",
+  "title": "Manufacturing Software Engineer",
+  "uid": "lever:loftorbital:200bdc0a-274a-49ef-89a5-0cd6bdc6fcdb",
+  "url": "https://jobs.lever.co/loftorbital/200bdc0a-274a-49ef-89a5-0cd6bdc6fcdb",
+  "workplace": "onsite"
+ },
  "lever:loftorbital:55ebf1de-e31f-4ac3-b168-741e08ea774c": {
   "category": "frontend",
   "closed_at": "2026-10-29T09:37:34+00:00",
