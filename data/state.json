@@ -8787,17 +8787,14 @@
   "lever:zoox": "global",
   "lever:zurichinstruments": "global"
  },
- "last_digest": "2026-12-18",
+ "last_digest": "2026-12-21",
  "last_sweep": {
   "added": 0,
   "checked": 800,
   "date": "2026-12-20",
   "total": 27048
  },
- "queue": [
-  "smartrecruiters:SanaCommerce:744000167856819",
-  "fantastic:2527858675"
- ],
+ "queue": [],
  "rejected": {
   "ashby:115ventures:c72f8983-033a-4a23-b41e-5b524621d29c": "2026-12-19T00:37:41+00:00",
   "ashby:115ventures:ffcaf72b-bd58-4b49-aa9f-6b6905879825": "2026-12-19T00:37:41+00:00",
