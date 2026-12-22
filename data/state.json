@@ -299,7 +299,7 @@
    "seeded": true
   },
   "ashby:mexdigital": {
-   "fails": 248,
+   "fails": 249,
    "last_error": "NotFound: https://api.ashbyhq.com/posting-api/job-board/mexdigital",
    "seeded": true
   },
@@ -413,11 +413,6 @@
   },
   "ashby:solidgate": {
    "fails": 0,
-   "seeded": true
-  },
-  "ashby:soterinsure": {
-   "fails": 5,
-   "last_error": "NotFound: https://api.ashbyhq.com/posting-api/job-board/soterinsure",
    "seeded": true
   },
   "ashby:sparta-commodities": {
@@ -2648,12 +2643,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 158,
+   "fails": 159,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 282,
+   "fails": 283,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -35316,6 +35311,7 @@
   "greenhouse:castrol:5041996101": "2026-12-18T23:37:42+00:00",
   "greenhouse:castrol:5042024101": "2026-12-18T23:37:42+00:00",
   "greenhouse:castrol:5042157101": "2026-12-18T23:37:42+00:00",
+  "greenhouse:castrol:5042258101": "2026-12-22T11:37:59+00:00",
   "greenhouse:castrol:5042273101": "2026-12-18T23:37:42+00:00",
   "greenhouse:castrol:5043138101": "2026-12-18T23:37:42+00:00",
   "greenhouse:castrol:5043537101": "2026-12-18T23:37:42+00:00",
@@ -56184,6 +56180,7 @@
   "greenhouse:wppmedia:5514368008": "2026-12-21T16:37:57+00:00",
   "greenhouse:wppmedia:5514662008": "2026-12-18T08:38:02+00:00",
   "greenhouse:wppmedia:5514663008": "2026-12-21T15:11:35+00:00",
+  "greenhouse:wppmedia:5514666008": "2026-12-22T11:37:59+00:00",
   "greenhouse:wppmedia:5514704008": "2026-12-18T10:37:43+00:00",
   "greenhouse:wppmedia:5514777008": "2026-12-22T10:37:41+00:00",
   "greenhouse:wppmedia:5514885008": "2026-12-21T07:37:40+00:00",
@@ -63389,6 +63386,7 @@
   "lever:jobgether:3643e84e-c443-4360-945e-777aa528b707": "2026-11-17T03:37:41+00:00",
   "lever:jobgether:3647c09e-0bae-48fa-b061-a59a1e2cfd58": "2026-12-03T20:37:37+00:00",
   "lever:jobgether:364e46c0-61b1-4f7d-b203-b16291ee7c0f": "2026-11-12T10:37:36+00:00",
+  "lever:jobgether:364f881d-f233-4366-a983-555c3607fc11": "2026-12-22T11:37:59+00:00",
   "lever:jobgether:3653bce6-f817-4a55-ab29-8e8d389c3e0b": "2026-12-04T10:37:46+00:00",
   "lever:jobgether:365a53f3-efff-472f-96bd-fc4a27a47681": "2026-12-01T05:37:36+00:00",
   "lever:jobgether:36689e22-1764-43d9-b96b-812b2f0b3712": "2026-12-21T20:37:38+00:00",
@@ -76421,6 +76419,7 @@
   "lever:jobgether:c454e02c-7581-43c9-a98b-42b93565cd9f": "2026-11-20T04:37:39+00:00",
   "lever:jobgether:c455a93b-2595-4ec4-a7c6-c3592835559f": "2026-11-12T04:37:39+00:00",
   "lever:jobgether:c456debe-b9b4-4609-a52a-572101bd49ba": "2026-12-10T11:37:33+00:00",
+  "lever:jobgether:c458528c-5420-4c44-8bcc-10e175cd5b25": "2026-12-22T11:37:59+00:00",
   "lever:jobgether:c458c5ea-e3d4-43cb-b091-f6533e1b1a6e": "2026-11-11T09:37:34+00:00",
   "lever:jobgether:c459aa53-b230-4a34-995f-488d26467d2f": "2026-11-16T05:37:37+00:00",
   "lever:jobgether:c45b071c-1b26-426e-be09-9643bd17530b": "2026-11-24T20:37:36+00:00",
@@ -92888,6 +92887,7 @@
   "smartrecruiters:Boskalis:744000165943304": "2026-12-08T10:37:40+00:00",
   "smartrecruiters:Boskalis:744000167885489": "2026-12-18T13:38:03+00:00",
   "smartrecruiters:Boskalis:744000168487649": "2026-12-22T10:37:41+00:00",
+  "smartrecruiters:Boskalis:744000168503187": "2026-12-22T11:37:59+00:00",
   "smartrecruiters:CheckPointSoftwareTechnologies2:744000162062889": "2026-12-10T23:37:35+00:00",
   "smartrecruiters:CheckPointSoftwareTechnologies2:744000163158129": "2026-12-10T23:37:35+00:00",
   "smartrecruiters:CheckPointSoftwareTechnologies2:744000167801669": "2026-12-18T03:37:37+00:00",
@@ -93540,6 +93540,7 @@
   "smartrecruiters:GhobashGroup:744000168162280": "2026-12-21T05:35:19+00:00",
   "smartrecruiters:GhobashGroup:744000168461259": "2026-12-22T07:37:42+00:00",
   "smartrecruiters:GhobashGroup:744000168502995": "2026-12-22T11:32:54+00:00",
+  "smartrecruiters:GhobashGroup:744000168503789": "2026-12-22T11:37:59+00:00",
   "smartrecruiters:HelloKindred:3743990015600816": "2026-11-13T00:19:54+00:00",
   "smartrecruiters:IFS1:744000157726809": "2026-12-10T07:37:33+00:00",
   "smartrecruiters:IFS1:744000166875629": "2026-12-14T06:37:36+00:00",
@@ -113877,7 +113878,6 @@
   "workable:toloka-ai:050853FDBC": "2026-11-18T10:37:36+00:00",
   "workable:toloka-ai:0513F463AC": "2026-11-12T17:37:36+00:00",
   "workable:toloka-ai:051E13A96E": "2026-12-15T14:37:44+00:00",
-  "workable:toloka-ai:0540872277": "2026-11-07T11:37:36+00:00",
   "workable:toloka-ai:05458A8F51": "2026-12-10T00:37:36+00:00",
   "workable:toloka-ai:05869E4DAE": "2026-12-21T18:37:40+00:00",
   "workable:toloka-ai:0588A4B986": "2026-12-10T00:37:36+00:00",
@@ -114635,7 +114635,6 @@
   "workable:toloka-ai:36D8297640": "2026-11-17T18:37:50+00:00",
   "workable:toloka-ai:36ED2367F3": "2026-12-16T12:37:36+00:00",
   "workable:toloka-ai:36F150F0BB": "2026-11-20T14:37:36+00:00",
-  "workable:toloka-ai:36FB2AEF56": "2026-11-07T11:37:36+00:00",
   "workable:toloka-ai:36FEA2D058": "2026-11-13T12:37:36+00:00",
   "workable:toloka-ai:3701A6D025": "2026-12-10T00:37:36+00:00",
   "workable:toloka-ai:3706550A9F": "2026-12-10T00:37:36+00:00",
@@ -115185,7 +115184,6 @@
   "workable:toloka-ai:5883A2D198": "2026-12-17T08:37:34+00:00",
   "workable:toloka-ai:5889466280": "2026-11-19T10:37:38+00:00",
   "workable:toloka-ai:58AA320974": "2026-12-19T15:37:37+00:00",
-  "workable:toloka-ai:58ABBD6F94": "2026-11-07T11:37:36+00:00",
   "workable:toloka-ai:58AF537DF1": "2026-11-19T13:37:35+00:00",
   "workable:toloka-ai:58B341A655": "2026-12-10T16:37:38+00:00",
   "workable:toloka-ai:58BB84B7D3": "2026-11-27T15:37:35+00:00",
@@ -115325,7 +115323,6 @@
   "workable:toloka-ai:62D08EA301": "2026-11-26T10:37:39+00:00",
   "workable:toloka-ai:62E7F342D9": "2026-12-18T18:37:40+00:00",
   "workable:toloka-ai:63197C26CD": "2026-11-11T08:37:34+00:00",
-  "workable:toloka-ai:631E9BAB12": "2026-11-07T11:37:36+00:00",
   "workable:toloka-ai:632EBC127F": "2026-12-10T00:37:36+00:00",
   "workable:toloka-ai:6341915009": "2026-12-16T18:37:37+00:00",
   "workable:toloka-ai:636A916762": "2026-12-10T00:37:36+00:00",
@@ -115399,7 +115396,6 @@
   "workable:toloka-ai:67565FE113": "2026-12-10T00:37:36+00:00",
   "workable:toloka-ai:675CBD7974": "2026-12-10T00:37:36+00:00",
   "workable:toloka-ai:6765BD1314": "2026-11-27T18:37:35+00:00",
-  "workable:toloka-ai:678D0BCE5B": "2026-11-07T11:37:36+00:00",
   "workable:toloka-ai:679C705486": "2026-12-20T09:37:57+00:00",
   "workable:toloka-ai:67AED487EC": "2026-12-10T16:37:38+00:00",
   "workable:toloka-ai:67B250579B": "2026-11-13T10:37:32+00:00",
@@ -115865,6 +115861,7 @@
   "workable:toloka-ai:864942B321": "2026-12-18T13:38:03+00:00",
   "workable:toloka-ai:8649A839DC": "2026-12-21T23:37:36+00:00",
   "workable:toloka-ai:8655B1AFD4": "2026-11-12T13:38:23+00:00",
+  "workable:toloka-ai:8665EDBC78": "2026-12-22T11:37:59+00:00",
   "workable:toloka-ai:866B6DF480": "2026-12-18T10:37:43+00:00",
   "workable:toloka-ai:867C6354AC": "2026-11-13T12:37:36+00:00",
   "workable:toloka-ai:8692AADFF5": "2026-11-18T17:37:43+00:00",
@@ -116517,7 +116514,6 @@
   "workable:toloka-ai:B23873BD67": "2026-11-21T06:37:37+00:00",
   "workable:toloka-ai:B2416A9C71": "2026-11-25T17:37:36+00:00",
   "workable:toloka-ai:B25A01656E": "2026-12-10T00:37:36+00:00",
-  "workable:toloka-ai:B267B6DD2D": "2026-11-07T11:37:36+00:00",
   "workable:toloka-ai:B271869C66": "2026-11-12T04:37:39+00:00",
   "workable:toloka-ai:B27B527419": "2026-11-19T15:37:35+00:00",
   "workable:toloka-ai:B2CE96C0E7": "2026-11-12T11:37:34+00:00",
@@ -116877,7 +116873,6 @@
   "workable:toloka-ai:C8D8A46D96": "2026-12-10T00:37:36+00:00",
   "workable:toloka-ai:C8E63E21BD": "2026-12-19T15:37:37+00:00",
   "workable:toloka-ai:C90CE74D1F": "2026-11-27T15:37:35+00:00",
-  "workable:toloka-ai:C9297791C3": "2026-11-07T11:37:36+00:00",
   "workable:toloka-ai:C93CC86963": "2026-12-10T00:37:36+00:00",
   "workable:toloka-ai:C957FF75F3": "2026-11-19T11:37:39+00:00",
   "workable:toloka-ai:C9622E23D6": "2026-11-25T16:37:34+00:00",
@@ -117628,7 +117623,6 @@
   "workable:toloka-ai:FD17AB6A08": "2026-12-11T21:37:36+00:00",
   "workable:toloka-ai:FD1ADF8B70": "2026-12-10T00:37:36+00:00",
   "workable:toloka-ai:FD26D94718": "2026-11-13T09:37:34+00:00",
-  "workable:toloka-ai:FD2B375011": "2026-11-07T11:37:36+00:00",
   "workable:toloka-ai:FD3A770722": "2026-11-19T14:37:35+00:00",
   "workable:toloka-ai:FD3ED4E5B6": "2026-11-09T23:37:33+00:00",
   "workable:toloka-ai:FD3F981ED3": "2026-11-19T10:37:38+00:00",
