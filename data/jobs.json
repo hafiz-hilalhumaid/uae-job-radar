@@ -5319,6 +5319,7 @@
  },
  "lever:jobgether:30e0d84c-9c3a-49c4-92bf-61bf4921895d": {
   "category": "ai",
+  "closed_at": "2026-12-22T20:37:41+00:00",
   "company": "Jobgether",
   "company_key": "lever:jobgether",
   "fingerprint": "jobgether|machine learning engineer|uae",
@@ -5331,7 +5332,7 @@
   "salary": "",
   "score": 87,
   "source": "lever",
-  "status": "open",
+  "status": "closed",
   "title": "Machine Learning Engineer",
   "uid": "lever:jobgether:30e0d84c-9c3a-49c4-92bf-61bf4921895d",
   "url": "https://jobs.lever.co/jobgether/30e0d84c-9c3a-49c4-92bf-61bf4921895d",
