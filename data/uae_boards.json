@@ -832,15 +832,6 @@
   "uae_jobs": 1,
   "via": "sweep"
  },
- "ashby:soterinsure": {
-  "ats": "ashby",
-  "found": "2026-09-28",
-  "id": "soterinsure",
-  "last_uae": "2026-12-22",
-  "name": "Soterinsure",
-  "uae_jobs": 1,
-  "via": "sweep"
- },
  "ashby:sparta-commodities": {
   "ats": "ashby",
   "found": "2026-09-28",
