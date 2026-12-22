@@ -6852,30 +6852,6 @@
   "url": "https://apply.workable.com/j/39A9A3B170",
   "workplace": ""
  },
- "workable:gsstech-group:445826625E": {
-  "category": "software",
-  "closed_at": "2026-10-23T07:29:52+00:00",
-  "company": "Gsstech Group",
-  "company_key": "workable:gsstech-group",
-  "fingerprint": "gsstech|senior product engineer finiq wealth management suite|dubai",
-  "first_seen": "2026-10-01T02:37:38+00:00",
-  "flags": [
-   "7+ yrs asked",
-   "immediate joiner"
-  ],
-  "loc_type": "uae",
-  "location": "Dubai, Dubai, United Arab Emirates",
-  "notified": "seed",
-  "posted_at": "2026-09-11",
-  "salary": "",
-  "score": 22,
-  "source": "workable",
-  "status": "closed",
-  "title": "Senior Product Engineer - FinIQ Wealth Management Suite",
-  "uid": "workable:gsstech-group:445826625E",
-  "url": "https://apply.workable.com/j/445826625E",
-  "workplace": ""
- },
  "workable:gsstech-group:597CB30F08": {
   "category": "ai",
   "company": "Gsstech Group",
@@ -6894,27 +6870,6 @@
   "title": "AI/ML Engineer",
   "uid": "workable:gsstech-group:597CB30F08",
   "url": "https://apply.workable.com/j/597CB30F08",
-  "workplace": ""
- },
- "workable:gsstech-group:6FD8EF5C86": {
-  "category": "ai",
-  "closed_at": "2026-10-23T07:29:52+00:00",
-  "company": "Gsstech Group",
-  "company_key": "workable:gsstech-group",
-  "fingerprint": "gsstech|senior software engineer genai node js|dubai",
-  "first_seen": "2026-10-01T02:37:38+00:00",
-  "flags": [],
-  "loc_type": "uae",
-  "location": "Dubai, Dubai, United Arab Emirates",
-  "notified": "seed",
-  "posted_at": "2026-06-16",
-  "salary": "",
-  "score": 69,
-  "source": "workable",
-  "status": "closed",
-  "title": "Senior Software Engineer - GenAI & Node.js",
-  "uid": "workable:gsstech-group:6FD8EF5C86",
-  "url": "https://apply.workable.com/j/6FD8EF5C86",
   "workplace": ""
  },
  "workable:gsstech-group:8430CC7473": {
