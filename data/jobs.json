@@ -5616,6 +5616,26 @@
   "url": "https://jobs.lever.co/jobgether/e44916ec-eb19-4972-9c64-f345cddf46ab",
   "workplace": "remote"
  },
+ "lever:jobgether:f21f2f2d-bf12-4b37-bbad-02523b5efb9a": {
+  "category": "fullstack",
+  "company": "Jobgether",
+  "company_key": "lever:jobgether",
+  "fingerprint": "jobgether|senior product engineer|uae",
+  "first_seen": "2026-12-23T06:37:41+00:00",
+  "flags": [],
+  "loc_type": "uae",
+  "location": "United Arab Emirates",
+  "notified": "instant",
+  "posted_at": "2026-12-23T05:56:54.286000+00:00",
+  "salary": "",
+  "score": 72,
+  "source": "lever",
+  "status": "open",
+  "title": "Senior Product Engineer (Full Stack)",
+  "uid": "lever:jobgether:f21f2f2d-bf12-4b37-bbad-02523b5efb9a",
+  "url": "https://jobs.lever.co/jobgether/f21f2f2d-bf12-4b37-bbad-02523b5efb9a",
+  "workplace": "remote"
+ },
  "lever:jobgether:fedab1a4-cd4d-4490-b075-ce881c196f94": {
   "category": "fullstack",
   "closed_at": "2026-11-17T20:37:35+00:00",
