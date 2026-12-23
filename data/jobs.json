@@ -5854,6 +5854,7 @@
  },
  "recruitee:tether:2785216": {
   "category": "fullstack",
+  "closed_at": "2026-12-23T18:37:40+00:00",
   "company": "Tether",
   "company_key": "recruitee:tether",
   "fingerprint": "tether|fullstack engineer agenticops|uae",
@@ -5866,7 +5867,7 @@
   "salary": "",
   "score": 72,
   "source": "recruitee",
-  "status": "open",
+  "status": "closed",
   "title": "Fullstack Engineer - AgenticOps (100% Remote)",
   "uid": "recruitee:tether:2785216",
   "url": "https://careers.tether.io/o/fullstack-engineer-agenticops-100-remote-15",
