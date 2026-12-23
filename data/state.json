@@ -299,7 +299,7 @@
    "seeded": true
   },
   "ashby:mexdigital": {
-   "fails": 286,
+   "fails": 287,
    "last_error": "NotFound: https://api.ashbyhq.com/posting-api/job-board/mexdigital",
    "seeded": true
   },
@@ -695,7 +695,7 @@
    "seeded": true
   },
   "greenhouse:coursera": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "NotFound: us: https://boards-api.greenhouse.io/v1/boards/coursera/jobs; eu_page: https://job-boards.eu.greenhouse.io/coursera",
    "seeded": true
   },
@@ -2644,12 +2644,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 196,
+   "fails": 197,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 320,
+   "fails": 321,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -11545,6 +11545,7 @@
   "ashby:Legora:ac2cc6bc-6370-4907-9178-71e6fd386f68": "2026-11-23T14:37:35+00:00",
   "ashby:Legora:acce1179-88d3-4f1f-bcce-597ed3a37d47": "2026-11-18T00:37:34+00:00",
   "ashby:Legora:ad78f738-7705-40bc-a40e-602a18c9755f": "2026-12-04T20:37:37+00:00",
+  "ashby:Legora:ad9da6eb-f10c-4f00-9f97-45ce07e5f381": "2026-12-23T20:40:42+00:00",
   "ashby:Legora:ade7af3c-d343-4b76-a24c-6caae817eb57": "2026-11-20T08:37:37+00:00",
   "ashby:Legora:ae121f4d-1b67-4e80-90a6-85c129524c24": "2026-11-25T15:37:35+00:00",
   "ashby:Legora:ae2bdfe4-b25f-4389-a7b4-cbef58337832": "2026-11-18T00:37:34+00:00",
@@ -20641,6 +20642,7 @@
   "ashby:legora:ac2cc6bc-6370-4907-9178-71e6fd386f68": "2026-11-23T14:37:35+00:00",
   "ashby:legora:acce1179-88d3-4f1f-bcce-597ed3a37d47": "2026-11-13T00:19:54+00:00",
   "ashby:legora:ad78f738-7705-40bc-a40e-602a18c9755f": "2026-12-04T20:37:37+00:00",
+  "ashby:legora:ad9da6eb-f10c-4f00-9f97-45ce07e5f381": "2026-12-23T20:40:42+00:00",
   "ashby:legora:ade7af3c-d343-4b76-a24c-6caae817eb57": "2026-11-20T08:37:37+00:00",
   "ashby:legora:ae121f4d-1b67-4e80-90a6-85c129524c24": "2026-11-25T15:37:35+00:00",
   "ashby:legora:ae2bdfe4-b25f-4389-a7b4-cbef58337832": "2026-11-13T00:19:54+00:00",
@@ -38698,6 +38700,7 @@
   "greenhouse:cssmerge:8998938002": "2026-12-23T17:37:42+00:00",
   "greenhouse:cssmerge:8998954002": "2026-12-23T17:37:42+00:00",
   "greenhouse:cssmerge:8998966002": "2026-12-23T17:37:42+00:00",
+  "greenhouse:cssmerge:8999330002": "2026-12-23T20:40:42+00:00",
   "greenhouse:databricks:4513122002": "2026-11-21T01:30:19+00:00",
   "greenhouse:databricks:4799387002": "2026-11-21T01:30:19+00:00",
   "greenhouse:databricks:5048461002": "2026-11-21T01:30:19+00:00",
@@ -41986,6 +41989,7 @@
   "greenhouse:elastic:8352578": "2026-12-19T15:37:37+00:00",
   "greenhouse:elastic:8352581": "2026-12-19T15:37:37+00:00",
   "greenhouse:elastic:8352585": "2026-12-19T15:37:37+00:00",
+  "greenhouse:elastic:8352728": "2026-12-23T20:40:42+00:00",
   "greenhouse:elastic:8355143": "2026-12-20T12:37:37+00:00",
   "greenhouse:elastic:8355152": "2026-12-20T12:37:37+00:00",
   "greenhouse:elastic:8355157": "2026-12-20T12:37:37+00:00",
