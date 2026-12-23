@@ -299,7 +299,7 @@
    "seeded": true
   },
   "ashby:mexdigital": {
-   "fails": 263,
+   "fails": 264,
    "last_error": "NotFound: https://api.ashbyhq.com/posting-api/job-board/mexdigital",
    "seeded": true
   },
@@ -2643,12 +2643,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 173,
+   "fails": 174,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 297,
+   "fails": 298,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -47510,6 +47510,7 @@
   "greenhouse:nebius:5079279101": "2026-12-15T13:37:34+00:00",
   "greenhouse:nebius:5079282101": "2026-12-15T13:37:34+00:00",
   "greenhouse:nebius:5079457101": "2026-12-15T15:37:37+00:00",
+  "greenhouse:nebius:5079914101": "2026-12-23T00:37:37+00:00",
   "greenhouse:nebius:5080508101": "2026-12-17T11:37:36+00:00",
   "greenhouse:nebius:5081479101": "2026-12-18T16:37:41+00:00",
   "greenhouse:nebius:5081932101": "2026-12-18T17:37:42+00:00",
