@@ -164,6 +164,26 @@
   "url": "https://jobs.ashbyhq.com/asula/c3b43b8f-fd0f-44cc-b0ea-40b80e8e4a55",
   "workplace": "OnSite"
  },
+ "ashby:brainco:5a600fc4-fe72-4d22-8cd9-e3b2e9325611": {
+  "category": "ai",
+  "company": "Brain Co.",
+  "company_key": "ashby:brainco",
+  "fingerprint": "brainco|ai platform engineer infrastructure|abudhabi",
+  "first_seen": "2026-12-23T22:37:50+00:00",
+  "flags": [],
+  "loc_type": "uae",
+  "location": "Abu Dhabi, Doha, Dubai, United Arab Emirates",
+  "notified": "queued",
+  "posted_at": "2026-07-02T11:10:07.174+00:00",
+  "salary": "",
+  "score": 57,
+  "source": "ashby",
+  "status": "open",
+  "title": "AI Platform Engineer, Infrastructure",
+  "uid": "ashby:brainco:5a600fc4-fe72-4d22-8cd9-e3b2e9325611",
+  "url": "https://jobs.ashbyhq.com/brainco/5a600fc4-fe72-4d22-8cd9-e3b2e9325611",
+  "workplace": "Hybrid"
+ },
  "ashby:brainco:c5de5f45-ee53-48f0-86cf-2dfefa694ebb": {
   "category": "ai",
   "company": "Brain Co.",
