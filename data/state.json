@@ -1,6 +1,6 @@
 {
  "bootstrapped": true,
- "fantastic_daily": "2026-12-23",
+ "fantastic_daily": "2026-12-24",
  "health": {
   "ashby:115ventures": {
    "fails": 0,
@@ -299,7 +299,7 @@
    "seeded": true
   },
   "ashby:mexdigital": {
-   "fails": 292,
+   "fails": 293,
    "last_error": "NotFound: https://api.ashbyhq.com/posting-api/job-board/mexdigital",
    "seeded": true
   },
@@ -2643,12 +2643,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 202,
+   "fails": 203,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 326,
+   "fails": 327,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -12142,7 +12142,6 @@
   "ashby:OpenAI:5ceff3dd-3503-4ea0-9ade-eeb36b29f14e": "2026-12-19T03:37:40+00:00",
   "ashby:OpenAI:5d1a6c05-e18b-43a2-8808-6498929ac253": "2026-11-13T00:19:54+00:00",
   "ashby:OpenAI:5d258f2f-6031-477d-b49c-aabd9e4ca443": "2026-12-04T02:37:34+00:00",
-  "ashby:OpenAI:5d5b2256-ee0f-4ba6-a983-d62d0d70515d": "2026-11-09T01:37:34+00:00",
   "ashby:OpenAI:5db54c88-2ff4-4a2e-98e2-68439d59e3df": "2026-11-27T17:37:34+00:00",
   "ashby:OpenAI:5dce6671-9aa8-4c49-b263-b175a2a927f8": "2026-12-10T19:37:35+00:00",
   "ashby:OpenAI:5df9e349-f8e1-4cfd-ba20-ec9e4115d564": "2026-11-13T00:19:54+00:00",
@@ -21952,6 +21951,7 @@
   "ashby:openai:23014bc8-37d4-4fd9-9a77-d95fdd33437f": "2026-12-23T22:37:50+00:00",
   "ashby:openai:230d7d77-133e-4b87-a7a4-3e8d4e9fdab3": "2026-11-13T22:36:17+00:00",
   "ashby:openai:2320fe69-df26-4d1d-ada6-d1a46c0e68a1": "2026-11-15T21:37:46+00:00",
+  "ashby:openai:2348230a-295f-434d-9b16-653e01ddbd0b": "2026-12-24T01:37:38+00:00",
   "ashby:openai:23b158fe-709e-4bf5-856c-d10953d32f60": "2026-12-23T22:37:50+00:00",
   "ashby:openai:240d459b-696d-43eb-8497-fab3e56ecd9b": "2026-12-23T22:37:50+00:00",
   "ashby:openai:241154df-ab1a-4dfa-8b18-66e087d1e636": "2026-12-23T22:37:50+00:00",
@@ -22196,7 +22196,6 @@
   "ashby:openai:5ceff3dd-3503-4ea0-9ade-eeb36b29f14e": "2026-12-19T03:37:40+00:00",
   "ashby:openai:5d1a6c05-e18b-43a2-8808-6498929ac253": "2026-12-23T22:37:50+00:00",
   "ashby:openai:5d258f2f-6031-477d-b49c-aabd9e4ca443": "2026-12-04T02:37:34+00:00",
-  "ashby:openai:5d5b2256-ee0f-4ba6-a983-d62d0d70515d": "2026-11-09T01:37:34+00:00",
   "ashby:openai:5db54c88-2ff4-4a2e-98e2-68439d59e3df": "2026-11-27T17:37:34+00:00",
   "ashby:openai:5dce6671-9aa8-4c49-b263-b175a2a927f8": "2026-12-10T19:37:35+00:00",
   "ashby:openai:5df9e349-f8e1-4cfd-ba20-ec9e4115d564": "2026-12-23T22:37:50+00:00",
@@ -26134,6 +26133,8 @@
   "fantastic:2521306671": "2026-12-17T01:37:42+00:00",
   "fantastic:2522740123": "2026-12-18T01:37:35+00:00",
   "fantastic:2524018817": "2026-12-18T01:37:35+00:00",
+  "fantastic:2532352853": "2026-12-24T01:37:38+00:00",
+  "fantastic:2532599934": "2026-12-24T01:37:38+00:00",
   "greenhouse:OKX:5831629003": "2026-11-15T04:37:34+00:00",
   "greenhouse:OKX:5949501003": "2026-11-15T04:37:34+00:00",
   "greenhouse:OKX:6016126003": "2026-11-15T04:37:34+00:00",
@@ -58325,6 +58326,7 @@
   "lever:crypto:3bc38911-532b-4873-bc16-72039058f956": "2026-11-24T00:37:36+00:00",
   "lever:crypto:3bf58167-6d8c-445d-a514-92d6b40daa67": "2026-12-17T03:37:34+00:00",
   "lever:crypto:40b6505f-a7f5-4223-a647-37c523cccc99": "2026-12-10T16:37:38+00:00",
+  "lever:crypto:4557d4e7-7588-404d-860c-edf68a1ab200": "2026-12-24T01:37:38+00:00",
   "lever:crypto:4586a156-99a0-42cc-8bd4-a63a1ddb048c": "2026-12-19T15:37:37+00:00",
   "lever:crypto:45f2e51a-19d5-4112-a036-fb199d74fa9c": "2026-11-11T06:12:35+00:00",
   "lever:crypto:46e45ceb-2a67-40de-bc0a-32e427a2e91f": "2026-12-16T12:37:36+00:00",
@@ -58366,6 +58368,7 @@
   "lever:crypto:a155c0e5-f80e-4b38-b9ad-f9f8bc683d37": "2026-11-19T18:37:35+00:00",
   "lever:crypto:a1e06a71-49c8-4d89-b4d7-1dfd2f3d1afc": "2026-12-10T10:37:33+00:00",
   "lever:crypto:a5cdeb79-fa47-455c-b3c7-949f811b7f56": "2026-11-13T01:37:34+00:00",
+  "lever:crypto:a898683e-d211-4e8c-8576-21f676993d90": "2026-12-24T01:37:38+00:00",
   "lever:crypto:a9695010-f3ae-4264-a0b6-458e43f8a696": "2026-11-23T10:37:39+00:00",
   "lever:crypto:aa2dbb2a-1d58-4b46-9556-423500c0672f": "2026-11-19T03:24:19+00:00",
   "lever:crypto:af08c610-f050-479a-8ec6-b4d5102bf460": "2026-11-22T03:37:33+00:00",
@@ -86646,7 +86649,6 @@
   "recruitee:aikidosecurity:2784037": "2026-11-28T17:37:33+00:00",
   "recruitee:aikidosecurity:2785656": "2026-11-29T17:37:34+00:00",
   "recruitee:aikidosecurity:2793094": "2026-12-05T19:37:38+00:00",
-  "recruitee:aikidosecurity:2815958": "2026-11-09T01:37:34+00:00",
   "recruitee:aikidosecurity:2820420": "2026-11-09T11:37:34+00:00",
   "recruitee:aikidosecurity:2820747": "2026-11-09T14:37:32+00:00",
   "recruitee:aikidosecurity:2820770": "2026-11-09T14:37:32+00:00",
