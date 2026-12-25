@@ -4946,29 +4946,6 @@
   "url": "https://job-boards.eu.greenhouse.io/flowdesk/jobs/5017578101",
   "workplace": "On-site"
  },
- "greenhouse:momentumcorporateservicesllcdbamomentum:4978912101": {
-  "category": "software",
-  "closed_at": "2026-10-26T19:17:29+00:00",
-  "company": "Momentumcorporateservicesllcdbamomentum",
-  "company_key": "greenhouse:momentumcorporateservicesllcdbamomentum",
-  "fingerprint": "momentumcorporateservicesllcdbamomentum|senior principal software engineer|abudhabi",
-  "first_seen": "2026-09-28T23:32:12+00:00",
-  "flags": [
-   "visa/relocation"
-  ],
-  "loc_type": "uae",
-  "location": "Abu Dhabi",
-  "notified": "seed",
-  "posted_at": "",
-  "salary": "",
-  "score": 55,
-  "source": "greenhouse",
-  "status": "closed",
-  "title": "Senior Principal Software Engineer",
-  "uid": "greenhouse:momentumcorporateservicesllcdbamomentum:4978912101",
-  "url": "https://job-boards.eu.greenhouse.io/momentumcorporateservicesllcdbamomentum/jobs/4978912101",
-  "workplace": ""
- },
  "greenhouse:ruyaai:4944185101": {
   "category": "ai",
   "company": "Ruya AI",
