@@ -5856,6 +5856,28 @@
   "url": "https://ewor.com/o/agentic-ai-co-founder-cmo-100-remote-mfd-29",
   "workplace": ""
  },
+ "recruitee:eworgmbh:2890118": {
+  "category": "ai",
+  "company": "EWOR GmbH",
+  "company_key": "recruitee:eworgmbh",
+  "fingerprint": "eworgmbh|applied ai co founder coo|dubai",
+  "first_seen": "2026-12-25T09:38:01+00:00",
+  "flags": [
+   "visa/relocation"
+  ],
+  "loc_type": "uae",
+  "location": "Dubai, Dubai, United Arab Emirates",
+  "notified": "queued",
+  "posted_at": "2026-12-25 09:19:42 UTC",
+  "salary": "",
+  "score": 67,
+  "source": "recruitee",
+  "status": "open",
+  "title": "Applied AI Co-Founder / COO (100 % remote) (m/f/d)",
+  "uid": "recruitee:eworgmbh:2890118",
+  "url": "https://ewor.com/o/applied-ai-co-founder-coo-100-remote-mfd-34",
+  "workplace": ""
+ },
  "recruitee:sfors:2733201": {
   "category": "ai",
   "company": "Sfors",
@@ -7082,5 +7104,47 @@
   "uid": "workable:stakefish:5218ED958E",
   "url": "https://apply.workable.com/j/5218ED958E",
   "workplace": "Remote"
+ },
+ "workable:unisongroup:0F5118E9A9": {
+  "category": "fullstack",
+  "company": "Unisongroup",
+  "company_key": "workable:unisongroup",
+  "fingerprint": "unisongroup|senior full stack engineer|abudhabi",
+  "first_seen": "2026-12-25T09:38:01+00:00",
+  "flags": [
+   "8+ yrs asked"
+  ],
+  "loc_type": "uae",
+  "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates",
+  "notified": "queued",
+  "posted_at": "2026-12-25",
+  "salary": "",
+  "score": 54,
+  "source": "workable",
+  "status": "open",
+  "title": "Senior Full Stack Engineer",
+  "uid": "workable:unisongroup:0F5118E9A9",
+  "url": "https://apply.workable.com/j/0F5118E9A9",
+  "workplace": ""
+ },
+ "workable:unisongroup:45B911E9EB": {
+  "category": "software",
+  "company": "Unisongroup",
+  "company_key": "workable:unisongroup",
+  "fingerprint": "unisongroup|ai software engineer|abudhabi",
+  "first_seen": "2026-12-25T09:38:01+00:00",
+  "flags": [],
+  "loc_type": "uae",
+  "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates",
+  "notified": "queued",
+  "posted_at": "2026-12-25",
+  "salary": "",
+  "score": 55,
+  "source": "workable",
+  "status": "open",
+  "title": "AI Software Engineer",
+  "uid": "workable:unisongroup:45B911E9EB",
+  "url": "https://apply.workable.com/j/45B911E9EB",
+  "workplace": ""
  }
 }
