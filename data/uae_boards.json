@@ -5493,6 +5493,15 @@
   "uae_jobs": 11,
   "via": "sweep"
  },
+ "workable:whiteshield": {
+  "ats": "workable",
+  "found": "2026-12-26",
+  "id": "whiteshield",
+  "last_uae": "2026-12-26",
+  "name": "Whiteshield",
+  "uae_jobs": 3,
+  "via": "sweep"
+ },
  "workable:worldfish": {
   "ats": "workable",
   "found": "2026-12-17",
