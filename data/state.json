@@ -295,7 +295,7 @@
    "seeded": true
   },
   "ashby:mexdigital": {
-   "fails": 370,
+   "fails": 371,
    "last_error": "NotFound: https://api.ashbyhq.com/posting-api/job-board/mexdigital",
    "seeded": true
   },
@@ -2627,12 +2627,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 280,
+   "fails": 281,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 404,
+   "fails": 405,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -114731,6 +114731,7 @@
   "workable:toloka-ai:34B3663952": "2026-12-22T08:37:39+00:00",
   "workable:toloka-ai:34C85B4997": "2026-11-12T13:38:23+00:00",
   "workable:toloka-ai:34CC2D9DAC": "2026-11-17T22:20:16+00:00",
+  "workable:toloka-ai:350A977A3D": "2026-12-26T20:51:24+00:00",
   "workable:toloka-ai:351F1B6CE0": "2026-11-12T14:37:36+00:00",
   "workable:toloka-ai:354CB20F64": "2026-12-24T23:37:39+00:00",
   "workable:toloka-ai:35532BBB1E": "2026-11-18T22:37:33+00:00",
@@ -117898,6 +117899,7 @@
   "workable:toloka-ai:EFF7DC764A": "2026-12-10T00:37:36+00:00",
   "workable:toloka-ai:F004D51930": "2026-12-24T14:37:41+00:00",
   "workable:toloka-ai:F02F85FA3A": "2026-11-27T18:56:35+00:00",
+  "workable:toloka-ai:F02FC702C4": "2026-12-26T20:51:24+00:00",
   "workable:toloka-ai:F041E1C141": "2026-12-10T00:37:36+00:00",
   "workable:toloka-ai:F04F5C2BC5": "2026-12-18T12:37:34+00:00",
   "workable:toloka-ai:F05A2B1495": "2026-12-10T00:37:36+00:00",
