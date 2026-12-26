@@ -295,7 +295,7 @@
    "seeded": true
   },
   "ashby:mexdigital": {
-   "fails": 349,
+   "fails": 350,
    "last_error": "NotFound: https://api.ashbyhq.com/posting-api/job-board/mexdigital",
    "seeded": true
   },
@@ -2627,12 +2627,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 259,
+   "fails": 260,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 383,
+   "fails": 384,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -29571,6 +29571,7 @@
   "greenhouse:andurilindustries:5280134007": "2026-12-14T21:37:35+00:00",
   "greenhouse:andurilindustries:5280306007": "2026-12-14T18:37:38+00:00",
   "greenhouse:andurilindustries:5280400007": "2026-12-26T02:37:40+00:00",
+  "greenhouse:andurilindustries:5280403007": "2026-12-26T02:57:53+00:00",
   "greenhouse:andurilindustries:5280611007": "2026-12-14T21:37:35+00:00",
   "greenhouse:andurilindustries:5280628007": "2026-12-14T21:37:35+00:00",
   "greenhouse:andurilindustries:5280929007": "2026-12-03T00:38:14+00:00",
@@ -37400,6 +37401,7 @@
   "greenhouse:coinbase:8374607": "2026-12-25T23:36:19+00:00",
   "greenhouse:coinbase:8375692": "2026-12-26T02:37:40+00:00",
   "greenhouse:coinbase:8375696": "2026-12-26T02:37:40+00:00",
+  "greenhouse:coinbase:8376084": "2026-12-26T02:57:53+00:00",
   "greenhouse:coinbase:8382331": "2026-11-13T07:37:46+00:00",
   "greenhouse:coinbase:8382332": "2026-11-13T07:37:46+00:00",
   "greenhouse:coinbase:8382718": "2026-11-12T12:37:36+00:00",
@@ -38055,6 +38057,7 @@
   "greenhouse:cssmerge:8936489002": "2026-12-25T18:37:40+00:00",
   "greenhouse:cssmerge:8936564002": "2026-12-25T18:37:40+00:00",
   "greenhouse:cssmerge:8936998002": "2026-12-25T23:39:15+00:00",
+  "greenhouse:cssmerge:8937241002": "2026-12-26T02:57:53+00:00",
   "greenhouse:cssmerge:8938446002": "2026-11-11T21:37:34+00:00",
   "greenhouse:cssmerge:8938496002": "2026-11-11T22:37:36+00:00",
   "greenhouse:cssmerge:8938595002": "2026-11-11T22:37:36+00:00",
@@ -54398,6 +54401,7 @@
   "greenhouse:veeamsoftware:5028291101": "2026-12-20T10:48:26+00:00",
   "greenhouse:veeamsoftware:5028942101": "2026-11-25T14:37:40+00:00",
   "greenhouse:veeamsoftware:5030957101": "2026-11-13T00:37:34+00:00",
+  "greenhouse:veeamsoftware:5031219101": "2026-12-26T02:57:53+00:00",
   "greenhouse:veeamsoftware:5031231101": "2026-12-25T11:37:37+00:00",
   "greenhouse:veeamsoftware:5031442101": "2026-11-12T16:37:38+00:00",
   "greenhouse:veeamsoftware:5032471101": "2026-12-03T17:37:36+00:00",
@@ -94673,6 +94677,12 @@
   "smartrecruiters:VeoliaEnvironnementSA:744000166234429": "2026-12-09T14:37:33+00:00",
   "smartrecruiters:VeoliaEnvironnementSA:744000166285299": "2026-12-09T18:37:39+00:00",
   "smartrecruiters:Veremark:744000163636979": "2026-11-25T23:37:35+00:00",
+  "smartrecruiters:VirtuaAdvancedSolution:744000153447319": "2026-12-26T02:57:53+00:00",
+  "smartrecruiters:VirtuaAdvancedSolution:744000158687308": "2026-12-26T02:57:53+00:00",
+  "smartrecruiters:VirtuaAdvancedSolution:744000159860345": "2026-12-26T02:57:53+00:00",
+  "smartrecruiters:VirtuaAdvancedSolution:744000160816289": "2026-12-26T02:57:53+00:00",
+  "smartrecruiters:VirtuaAdvancedSolution:744000160817309": "2026-12-26T02:57:53+00:00",
+  "smartrecruiters:VirtuaAdvancedSolution:744000160844989": "2026-12-26T02:57:53+00:00",
   "smartrecruiters:VirtuaAdvancedSolution:744000163192109": "2026-11-23T11:37:41+00:00",
   "smartrecruiters:VirtuaAdvancedSolution:744000166422049": "2026-12-10T11:37:33+00:00",
   "smartrecruiters:VirtuaAdvancedSolution:744000168458999": "2026-12-22T07:37:42+00:00",
@@ -103246,6 +103256,7 @@
   "workable:euromonitor:21198C8D81": "2026-12-08T11:37:40+00:00",
   "workable:euromonitor:28ECDA7834": "2026-12-08T01:37:33+00:00",
   "workable:euromonitor:33579EF9FB": "2026-12-08T01:37:33+00:00",
+  "workable:euromonitor:3609413CE6": "2026-12-26T02:57:53+00:00",
   "workable:euromonitor:37D7FB3E69": "2026-11-27T14:37:35+00:00",
   "workable:euromonitor:3891A03774": "2026-12-08T01:37:33+00:00",
   "workable:euromonitor:395DE2BA04": "2026-11-27T13:37:37+00:00",
