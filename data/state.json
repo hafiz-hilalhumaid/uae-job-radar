@@ -291,7 +291,7 @@
    "seeded": true
   },
   "ashby:mexdigital": {
-   "fails": 397,
+   "fails": 398,
    "last_error": "NotFound: https://api.ashbyhq.com/posting-api/job-board/mexdigital",
    "seeded": true
   },
@@ -2615,12 +2615,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 307,
+   "fails": 308,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 431,
+   "fails": 432,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -15386,6 +15386,7 @@
   "ashby:checkout.com:df5b019c-bb34-4af3-b5eb-c7b8e4668425": "2026-11-13T00:19:54+00:00",
   "ashby:checkout.com:df783eec-8442-4454-9db8-fd668defc901": "2026-12-17T03:37:34+00:00",
   "ashby:checkout.com:e004fcd6-42fe-4be7-8d7f-023959dc46ff": "2026-12-15T08:37:43+00:00",
+  "ashby:checkout.com:e02d4d96-eb6a-4d8b-b8a8-141bf109df66": "2026-12-27T19:44:01+00:00",
   "ashby:checkout.com:e0a35dc2-2d66-4080-a7ff-3928bf2bca03": "2026-11-13T00:19:54+00:00",
   "ashby:checkout.com:e208089b-948b-4d86-a7c0-e6fff7e4eddb": "2026-11-13T00:19:54+00:00",
   "ashby:checkout.com:e23dc607-38d6-4738-8f76-f1b5a37ae36f": "2026-11-13T00:19:54+00:00",
@@ -18495,6 +18496,7 @@
   "ashby:harmattan-ai:15d363b2-4020-42b8-a9b6-a88a5b82d2a3": "2026-11-13T00:19:54+00:00",
   "ashby:harmattan-ai:15fbe2a3-c937-49c0-8413-90ec650bf153": "2026-12-24T17:37:55+00:00",
   "ashby:harmattan-ai:167a90cf-c3bf-4ad2-8ef3-f698855cac44": "2026-11-13T00:19:54+00:00",
+  "ashby:harmattan-ai:18889cb3-89f0-483a-afd6-4c62e3cd9fa3": "2026-12-27T19:44:01+00:00",
   "ashby:harmattan-ai:19c1e5f5-d3d6-4bfe-aa7e-fbe48eb1e7d7": "2026-11-28T13:37:35+00:00",
   "ashby:harmattan-ai:19c7202b-4ff7-4e30-8eaa-4ee451692e73": "2026-12-02T16:37:34+00:00",
   "ashby:harmattan-ai:19f037a0-a880-47be-8bc2-1e5fb2d637b4": "2026-11-27T14:37:35+00:00",
@@ -18550,6 +18552,7 @@
   "ashby:harmattan-ai:441ec812-5c8e-486a-ba97-632458eb362f": "2026-11-13T00:19:54+00:00",
   "ashby:harmattan-ai:4756b4fd-a392-4338-b59b-57284d957a04": "2026-11-13T00:19:54+00:00",
   "ashby:harmattan-ai:4846ac49-5be0-4765-a1ff-7c55ed148dd9": "2026-12-04T08:37:36+00:00",
+  "ashby:harmattan-ai:48b93f07-6b3f-4401-9172-08719bfe45db": "2026-12-27T19:44:01+00:00",
   "ashby:harmattan-ai:495c7bb1-5d0f-4af1-a9e3-1db77a680bb5": "2026-12-11T16:37:40+00:00",
   "ashby:harmattan-ai:4a2c7da7-f195-4e0e-b83e-b5c2d0811c16": "2026-11-13T00:19:54+00:00",
   "ashby:harmattan-ai:4a960bc2-5c08-4072-b023-6340f76006fd": "2026-11-13T00:19:54+00:00",
@@ -19353,6 +19356,7 @@
   "ashby:horizon3ai:699049f9-b0de-40d1-bee6-2281fffd3d7d": "2026-12-19T22:37:57+00:00",
   "ashby:horizon3ai:6a8dfaf1-43dd-4e44-b18a-f79d8eb83e3c": "2026-11-13T22:36:17+00:00",
   "ashby:horizon3ai:6b2471b8-0b92-4fbc-8c27-06f3714d9d21": "2026-11-13T00:19:54+00:00",
+  "ashby:horizon3ai:6d1f16ff-76f7-495a-81c2-d7897322b81a": "2026-12-27T19:44:01+00:00",
   "ashby:horizon3ai:6e817127-7746-4b95-b003-0e58cc233bd1": "2026-11-13T00:19:54+00:00",
   "ashby:horizon3ai:6f363b37-2783-4360-b795-c8097dd05fdc": "2026-12-01T00:37:36+00:00",
   "ashby:horizon3ai:70032bbe-d703-4ccd-bf8f-be28bd964633": "2026-11-25T09:37:35+00:00",
@@ -21768,6 +21772,7 @@
   "ashby:openai-deployment-company:28e88e47-27bf-4e05-b8f2-ccd96aef0303": "2026-11-21T01:30:19+00:00",
   "ashby:openai-deployment-company:2a94f241-e76e-4702-859a-97178f0c6a5b": "2026-12-05T13:37:39+00:00",
   "ashby:openai-deployment-company:3406d3d7-3e23-4193-a75b-d998cc08e0bb": "2026-12-04T20:37:37+00:00",
+  "ashby:openai-deployment-company:36ad7256-6288-4271-aa45-7177d17dcd90": "2026-12-27T19:44:01+00:00",
   "ashby:openai-deployment-company:45861ab6-df8e-4a8b-96b8-d221ae4d2517": "2026-12-04T20:37:37+00:00",
   "ashby:openai-deployment-company:4dee14d2-a346-470a-b0c8-5dd29466ba6e": "2026-12-04T20:37:37+00:00",
   "ashby:openai-deployment-company:54557065-6040-4bd6-9b6d-10fe8652a9f2": "2026-12-04T20:37:37+00:00",
@@ -22495,6 +22500,7 @@
   "ashby:openai:a58b83f6-2955-4d89-8c13-14372c89263a": "2026-11-13T20:37:35+00:00",
   "ashby:openai:a5d30d9b-0127-4682-be03-d787467e606f": "2026-11-17T16:37:45+00:00",
   "ashby:openai:a5d7531f-2440-49c4-90dd-6dd4039910de": "2026-12-16T12:37:36+00:00",
+  "ashby:openai:a5dd77a2-9ab1-4165-98aa-c7bb0260985b": "2026-12-27T19:44:01+00:00",
   "ashby:openai:a611aef9-b53e-4da1-bd1f-da78e0da22a0": "2026-12-23T22:37:50+00:00",
   "ashby:openai:a6989cb5-3b8e-45f3-b169-d5c237a895ef": "2026-11-17T02:37:51+00:00",
   "ashby:openai:a6a421a5-0d3d-4f2f-9767-7c25b6e7d2fc": "2026-12-23T22:37:50+00:00",
@@ -27346,6 +27352,7 @@
   "greenhouse:anaplan:8932918002": "2026-12-01T09:37:34+00:00",
   "greenhouse:anaplan:8935974002": "2026-12-08T18:37:34+00:00",
   "greenhouse:anaplan:8935983002": "2026-11-24T12:37:36+00:00",
+  "greenhouse:anaplan:8939969002": "2026-12-27T19:44:01+00:00",
   "greenhouse:anaplan:8940815002": "2026-12-16T10:37:39+00:00",
   "greenhouse:anaplan:8943974002": "2026-11-20T06:37:41+00:00",
   "greenhouse:anaplan:8943977002": "2026-11-24T16:37:34+00:00",
@@ -29911,6 +29918,7 @@
   "greenhouse:andurilindustries:5293526007": "2026-12-27T17:37:37+00:00",
   "greenhouse:andurilindustries:5293550007": "2026-12-03T17:37:36+00:00",
   "greenhouse:andurilindustries:5293552007": "2026-12-03T17:37:36+00:00",
+  "greenhouse:andurilindustries:5293807007": "2026-12-27T19:44:01+00:00",
   "greenhouse:andurilindustries:5293840007": "2026-11-12T20:37:37+00:00",
   "greenhouse:andurilindustries:5293862007": "2026-11-12T20:37:37+00:00",
   "greenhouse:andurilindustries:5293881007": "2026-11-20T22:37:33+00:00",
@@ -32550,6 +32558,8 @@
   "greenhouse:axon:8201707003": "2026-12-26T22:37:38+00:00",
   "greenhouse:axon:8201710003": "2026-12-26T22:37:38+00:00",
   "greenhouse:axon:8202489003": "2026-11-12T22:37:34+00:00",
+  "greenhouse:axon:8202757003": "2026-12-27T19:44:01+00:00",
+  "greenhouse:axon:8202761003": "2026-12-27T19:44:01+00:00",
   "greenhouse:axon:8202838003": "2026-11-12T21:37:37+00:00",
   "greenhouse:axon:8202946003": "2026-11-12T23:37:34+00:00",
   "greenhouse:axon:8202948003": "2026-11-12T23:37:34+00:00",
@@ -42323,6 +42333,8 @@
   "greenhouse:esri:5286280007": "2026-11-13T15:37:34+00:00",
   "greenhouse:esri:5286349007": "2026-11-18T17:37:43+00:00",
   "greenhouse:esri:5286457007": "2026-12-26T17:37:39+00:00",
+  "greenhouse:esri:5287890007": "2026-12-27T19:44:01+00:00",
+  "greenhouse:esri:5287986007": "2026-12-27T19:44:01+00:00",
   "greenhouse:esri:5290259007": "2026-11-13T23:37:33+00:00",
   "greenhouse:esri:5291317007": "2026-11-19T19:37:33+00:00",
   "greenhouse:esri:5291696007": "2026-12-27T18:37:39+00:00",
@@ -104897,6 +104909,7 @@
   "workable:huzzle:AD05E41293": "2026-12-14T16:37:38+00:00",
   "workable:huzzle:AD7B8BA136": "2026-12-10T09:37:36+00:00",
   "workable:huzzle:AE1FB73D3D": "2026-12-14T10:37:34+00:00",
+  "workable:huzzle:AE6C9E9D33": "2026-12-27T19:44:01+00:00",
   "workable:huzzle:AED90848DE": "2026-11-13T00:19:54+00:00",
   "workable:huzzle:AEE299A7D8": "2026-11-25T13:37:36+00:00",
   "workable:huzzle:AFED7DC4A3": "2026-11-13T00:19:54+00:00",
