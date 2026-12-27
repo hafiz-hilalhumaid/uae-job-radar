@@ -2670,6 +2670,7 @@
   "greenhouse:5minlab": "us",
   "greenhouse:5wpr": "us",
   "greenhouse:66degrees": "us",
+  "greenhouse:67streetdental": "us",
   "greenhouse:6sense": "us",
   "greenhouse:7shifts": "us",
   "greenhouse:8451": "us",
@@ -2850,10 +2851,12 @@
   "greenhouse:adapter": "us",
   "greenhouse:adaptivebiotechnologies": "us",
   "greenhouse:adaugeohealthcare": "us",
+  "greenhouse:addatainitiative": "us",
   "greenhouse:addepar1": "us",
   "greenhouse:adicettherapeuticsinc": "us",
   "greenhouse:aditumbio": "us",
   "greenhouse:adjustjobs": "us",
+  "greenhouse:administrative": "us",
   "greenhouse:admios": "us",
   "greenhouse:adswerveinc": "us",
   "greenhouse:adultservices": "us",
@@ -4020,6 +4023,7 @@
   "greenhouse:coupanginternal": "us",
   "greenhouse:courierhealth": "us",
   "greenhouse:couriernewsroom": "us",
+  "greenhouse:coursemojo": "us",
   "greenhouse:coursera": "us",
   "greenhouse:courtyardinc": "us",
   "greenhouse:covant": "us",
@@ -5249,6 +5253,7 @@
   "greenhouse:indigo": "us",
   "greenhouse:industrial": "us",
   "greenhouse:industrialelectricmanufacturing": "us",
+  "greenhouse:industriouslabs": "us",
   "greenhouse:infieldstrategies": "us",
   "greenhouse:infinitesima": "eu_page",
   "greenhouse:infinitumelectric": "us",
@@ -7571,6 +7576,7 @@
   "greenhouse:striveworks": "us",
   "greenhouse:stronghouse": "us",
   "greenhouse:strongpointpartners": "us",
+  "greenhouse:sts360": "us",
   "greenhouse:stubhubinc": "eu_page",
   "greenhouse:studiokraftonboard": "us",
   "greenhouse:studioscience": "us",
@@ -8409,6 +8415,7 @@
   "greenhouse:zeals": "us",
   "greenhouse:zenbusiness": "us",
   "greenhouse:zencoder": "us",
+  "greenhouse:zengrc": "us",
   "greenhouse:zennify": "us",
   "greenhouse:zennioptical": "us",
   "greenhouse:zenoti": "us",
@@ -8749,9 +8756,9 @@
  },
  "last_digest": "2026-12-25",
  "last_sweep": {
-  "added": 1,
-  "checked": 1000,
-  "date": "2026-12-26",
+  "added": 4,
+  "checked": 17800,
+  "date": "2026-12-27",
   "total": 27048
  },
  "queue": [
@@ -120691,5 +120698,5 @@
   "workday:unilever/Unilever_Experienced_Professionals:/job/Warsaw-Poland/Procurement-Business-Partner_R-1191930": "2026-11-30T08:15:25+00:00",
   "workday:unilever/Unilever_Experienced_Professionals:/job/Zamboanga/Senior-Channel-Distributor-Manager---Zamboanga_R-1191367": "2026-11-30T08:15:25+00:00"
  },
- "sweep_cursor": 27033
+ "sweep_cursor": 17785
 }
