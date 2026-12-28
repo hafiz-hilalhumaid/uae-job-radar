@@ -6238,6 +6238,26 @@
   "url": "https://apply.workable.com/j/9AEA0B2AE8",
   "workplace": "Remote"
  },
+ "workable:alpheya:331F0F2495": {
+  "category": "ai",
+  "company": "Alpheya",
+  "company_key": "workable:alpheya",
+  "fingerprint": "alpheya|forward deployed engineer|abudhabi",
+  "first_seen": "2026-12-28T07:37:41+00:00",
+  "flags": [],
+  "loc_type": "uae",
+  "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates",
+  "notified": "queued",
+  "posted_at": "2026-12-28",
+  "salary": "",
+  "score": 63,
+  "source": "workable",
+  "status": "open",
+  "title": "Forward Deployed Engineer (FDE)",
+  "uid": "workable:alpheya:331F0F2495",
+  "url": "https://apply.workable.com/j/331F0F2495",
+  "workplace": ""
+ },
  "workable:bbgc:202D26D02B": {
   "category": "fullstack",
   "company": "Bbgc",
