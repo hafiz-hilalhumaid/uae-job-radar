@@ -5981,27 +5981,6 @@
   "url": "https://careers.qashio.com/jobs/8136820-ai-engineer",
   "workplace": ""
  },
- "teamtailor:https://careers.qashio.com:9cd25290-149a-4777-8d69-843856e6585c": {
-  "category": "fullstack",
-  "closed_at": "2026-10-29T13:37:36+00:00",
-  "company": "Qashio",
-  "company_key": "teamtailor:https://careers.qashio.com",
-  "fingerprint": "qashio|full stack engineer|dubai",
-  "first_seen": "2026-09-24T20:59:40+00:00",
-  "flags": [],
-  "loc_type": "uae",
-  "location": "Dubai, Gold & Diamond Park, United Arab Emirates",
-  "notified": "seed",
-  "posted_at": "Thu, 10 Sep 2026 13:07:39 +0400",
-  "salary": "",
-  "score": 85,
-  "source": "teamtailor",
-  "status": "closed",
-  "title": "Full-stack Engineer (AI-native)",
-  "uid": "teamtailor:https://careers.qashio.com:9cd25290-149a-4777-8d69-843856e6585c",
-  "url": "https://careers.qashio.com/jobs/8357928-full-stack-engineer-ai-native",
-  "workplace": ""
- },
  "teamtailor:https://naffco.teamtailor.com:c2ff0d6f-c5e8-446b-8774-6f869a4c87df": {
   "category": "ai",
   "closed_at": "2026-11-17T08:37:34+00:00",
