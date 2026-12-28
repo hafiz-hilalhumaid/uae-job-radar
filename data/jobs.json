@@ -5858,27 +5858,6 @@
   "url": "https://jobs.smartrecruiters.com/SellAnyCarcom/744000153727459-software-engineer-backend-php-",
   "workplace": ""
  },
- "smartrecruiters:Sia:744000157081509": {
-  "category": "ai",
-  "closed_at": "2026-10-29T17:37:33+00:00",
-  "company": "Sia",
-  "company_key": "smartrecruiters:Sia",
-  "fingerprint": "sia|forward deployed engineer|abudhabi",
-  "first_seen": "2026-10-22T09:37:36+00:00",
-  "flags": [],
-  "loc_type": "uae",
-  "location": "Abu Dhabi, , United Arab Emirates",
-  "notified": "instant",
-  "posted_at": "2026-10-22T09:24:06.934Z",
-  "salary": "",
-  "score": 87,
-  "source": "smartrecruiters",
-  "status": "closed",
-  "title": "[UAE] Forward Deployed Engineer",
-  "uid": "smartrecruiters:Sia:744000157081509",
-  "url": "https://jobs.smartrecruiters.com/Sia/744000157081509--uae-forward-deployed-engineer",
-  "workplace": ""
- },
  "smartrecruiters:VirtuaAdvancedSolution:744000160849146": {
   "category": "frontend",
   "closed_at": "2026-11-23T11:37:41+00:00",
