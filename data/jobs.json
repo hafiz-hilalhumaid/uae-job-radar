@@ -5376,27 +5376,6 @@
   "url": "https://jobs.lever.co/jobgether/acb83117-ec72-4b9b-95d3-114c182efdf9",
   "workplace": "remote"
  },
- "lever:jobgether:b1676b9f-c7e3-411e-b8a2-8941660195a4": {
-  "category": "software",
-  "closed_at": "2026-10-29T00:37:34+00:00",
-  "company": "Jobgether",
-  "company_key": "lever:jobgether",
-  "fingerprint": "jobgether|software engineer storage|uae",
-  "first_seen": "2026-10-27T01:37:36+00:00",
-  "flags": [],
-  "loc_type": "uae",
-  "location": "United Arab Emirates",
-  "notified": "digest",
-  "posted_at": "2026-10-26T00:00:00",
-  "salary": "",
-  "score": 61,
-  "source": "lever",
-  "status": "closed",
-  "title": "Software Engineer - Storage",
-  "uid": "lever:jobgether:b1676b9f-c7e3-411e-b8a2-8941660195a4",
-  "url": "https://jobs.lever.co/jobgether/b1676b9f-c7e3-411e-b8a2-8941660195a4",
-  "workplace": "Remote Solely"
- },
  "lever:jobgether:c08eee00-dbd7-4bff-830b-0516e7cca0da": {
   "category": "software",
   "closed_at": "2026-11-24T20:37:36+00:00",
