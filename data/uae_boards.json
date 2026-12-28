@@ -4027,6 +4027,15 @@
   "uae_jobs": 1,
   "via": "sweep"
  },
+ "workable:360dialog-gmbh": {
+  "ats": "workable",
+  "found": "2026-12-28",
+  "id": "360dialog-gmbh",
+  "last_uae": "2026-12-28",
+  "name": "360Dialog Gmbh",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
  "workable:abu-dhabi-investment-council": {
   "ats": "workable",
   "found": "2026-09-28",
@@ -4115,6 +4124,15 @@
   "last_uae": "2026-12-28",
   "name": "Alpheya",
   "uae_jobs": 1,
+  "via": "sweep"
+ },
+ "workable:apm-monaco": {
+  "ats": "workable",
+  "found": "2026-12-28",
+  "id": "apm-monaco",
+  "last_uae": "2026-12-28",
+  "name": "Apm Monaco",
+  "uae_jobs": 3,
   "via": "sweep"
  },
  "workable:apt-resources": {
