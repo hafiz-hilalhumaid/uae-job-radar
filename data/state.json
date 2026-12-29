@@ -291,7 +291,7 @@
    "seeded": true
   },
   "ashby:mexdigital": {
-   "fails": 456,
+   "fails": 457,
    "last_error": "NotFound: https://api.ashbyhq.com/posting-api/job-board/mexdigital",
    "seeded": true
   },
@@ -2595,12 +2595,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 366,
+   "fails": 367,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 490,
+   "fails": 491,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -87164,7 +87164,6 @@
   "smartrecruiters:VirtuaAdvancedSolution:744000163192109": "2026-11-23T11:37:41+00:00",
   "smartrecruiters:VirtuaAdvancedSolution:744000166422049": "2026-12-10T11:37:33+00:00",
   "smartrecruiters:VirtuaAdvancedSolution:744000168458999": "2026-12-22T07:37:42+00:00",
-  "smartrecruiters:Wabtec:3743990016786166": "2026-11-14T23:37:38+00:00",
   "smartrecruiters:WildBrain:3743990016491276": "2026-12-14T00:37:36+00:00",
   "smartrecruiters:abbvie:3743990015885686": "2026-11-19T12:37:34+00:00",
   "smartrecruiters:abbvie:3743990017147426": "2026-12-01T09:37:34+00:00",
@@ -89943,14 +89942,8 @@
   "teamtailor:https://naffco.teamtailor.com:fb21d180-3600-471b-9a87-a44ee37f88e8": "2026-12-28T01:38:00+00:00",
   "teamtailor:https://naffco.teamtailor.com:fd3b71b8-388c-4e45-a7f7-102ee4fbe0c4": "2026-11-26T08:37:34+00:00",
   "teamtailor:https://naffco.teamtailor.com:ff523e1e-ec24-4a1f-b461-0d0a8b316b9f": "2026-11-23T06:37:34+00:00",
-  "teamtailor:https://praktika.teamtailor.com:0fb171ca-a872-402c-a6b8-6939ed7606e9": "2026-11-14T23:37:38+00:00",
-  "teamtailor:https://praktika.teamtailor.com:1cb4f040-1b01-4730-ad8e-ce0be45e3f6e": "2026-11-14T23:37:38+00:00",
-  "teamtailor:https://praktika.teamtailor.com:2838b476-a022-4ef6-8fb0-24cec36cae86": "2026-11-14T23:37:38+00:00",
   "teamtailor:https://praktika.teamtailor.com:2f1b6bb9-0edd-47d6-b910-fcb8b0071b6f": "2026-12-18T13:38:03+00:00",
-  "teamtailor:https://praktika.teamtailor.com:331f489b-db66-4770-8619-fbcbd20b8feb": "2026-11-14T23:37:38+00:00",
   "teamtailor:https://praktika.teamtailor.com:580ca271-9f50-4f12-a0c0-489278d54217": "2026-12-17T15:37:37+00:00",
-  "teamtailor:https://praktika.teamtailor.com:7d4fbaec-d3d4-4cd1-971f-1f0ce5e76ed0": "2026-11-14T23:37:38+00:00",
-  "teamtailor:https://praktika.teamtailor.com:bc7ccb40-7245-4a40-8b24-3013c6261f92": "2026-11-14T23:37:38+00:00",
   "teamtailor:https://praktika.teamtailor.com:ca333e2c-2263-49fc-82e2-3bfcd7b3c2e8": "2026-12-16T14:37:43+00:00",
   "teamtailor:https://praktika.teamtailor.com:dd995733-1fc6-4f47-86d1-7bc52d4cb0b5": "2026-12-11T12:37:36+00:00",
   "teamtailor:https://propertyfinder.teamtailor.com:01aae25a-ad1b-4f1a-a328-4f652fbde8ec": "2026-12-24T09:37:40+00:00",
