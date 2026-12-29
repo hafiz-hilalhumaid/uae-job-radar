@@ -291,7 +291,7 @@
    "seeded": true
   },
   "ashby:mexdigital": {
-   "fails": 440,
+   "fails": 441,
    "last_error": "NotFound: https://api.ashbyhq.com/posting-api/job-board/mexdigital",
    "seeded": true
   },
@@ -2591,12 +2591,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 350,
+   "fails": 351,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 474,
+   "fails": 475,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -11458,6 +11458,7 @@
   "ashby:Legora:ae121f4d-1b67-4e80-90a6-85c129524c24": "2026-11-25T15:37:35+00:00",
   "ashby:Legora:ae2bdfe4-b25f-4389-a7b4-cbef58337832": "2026-11-18T00:37:34+00:00",
   "ashby:Legora:aeb7fde9-ebb9-4056-a826-a34c1efc3267": "2026-11-16T09:37:34+00:00",
+  "ashby:Legora:aee9300a-6a7d-4cd3-84f6-dd09506a8bce": "2026-12-29T09:37:38+00:00",
   "ashby:Legora:af8c6604-3656-4a0c-8289-5d53d5ca584c": "2026-12-28T15:37:39+00:00",
   "ashby:Legora:b07c8a32-b2a7-4969-84e5-08e850975775": "2026-11-18T00:37:34+00:00",
   "ashby:Legora:b0dcbd44-38c5-46fc-aa9a-610fe881fc1c": "2026-11-18T00:37:34+00:00",
@@ -11573,6 +11574,7 @@
   "ashby:Legora:f835b884-d93b-473c-bf12-e754166f854d": "2026-11-18T00:37:34+00:00",
   "ashby:Legora:f8bcf51b-57b1-475a-8986-4a450b958d12": "2026-12-11T15:00:25+00:00",
   "ashby:Legora:f9352252-1c89-4b40-a591-220e9da15870": "2026-11-30T10:37:55+00:00",
+  "ashby:Legora:f9397a8d-3eaf-4e8c-a530-f08affa28057": "2026-12-29T09:37:38+00:00",
   "ashby:Legora:f9799422-d42c-4d4d-90a1-e5eb0b257728": "2026-12-11T15:00:25+00:00",
   "ashby:Legora:f9aed948-6b48-4d0f-b1b8-5cab8c952f22": "2026-11-15T22:37:33+00:00",
   "ashby:Legora:faba55fc-f2c0-4c6e-bad1-37d902aa4339": "2026-11-26T14:37:35+00:00",
@@ -19617,6 +19619,7 @@
   "ashby:legora:ae121f4d-1b67-4e80-90a6-85c129524c24": "2026-11-25T15:37:35+00:00",
   "ashby:legora:ae2bdfe4-b25f-4389-a7b4-cbef58337832": "2026-12-28T01:38:00+00:00",
   "ashby:legora:aeb7fde9-ebb9-4056-a826-a34c1efc3267": "2026-11-16T09:37:34+00:00",
+  "ashby:legora:aee9300a-6a7d-4cd3-84f6-dd09506a8bce": "2026-12-29T09:37:38+00:00",
   "ashby:legora:af8c6604-3656-4a0c-8289-5d53d5ca584c": "2026-12-28T15:37:39+00:00",
   "ashby:legora:b07c8a32-b2a7-4969-84e5-08e850975775": "2026-12-28T01:38:00+00:00",
   "ashby:legora:b0dcbd44-38c5-46fc-aa9a-610fe881fc1c": "2026-12-28T01:38:00+00:00",
@@ -19717,6 +19720,7 @@
   "ashby:legora:f835b884-d93b-473c-bf12-e754166f854d": "2026-12-28T01:38:00+00:00",
   "ashby:legora:f8bcf51b-57b1-475a-8986-4a450b958d12": "2026-12-11T15:00:25+00:00",
   "ashby:legora:f9352252-1c89-4b40-a591-220e9da15870": "2026-11-30T10:37:55+00:00",
+  "ashby:legora:f9397a8d-3eaf-4e8c-a530-f08affa28057": "2026-12-29T09:37:38+00:00",
   "ashby:legora:f9799422-d42c-4d4d-90a1-e5eb0b257728": "2026-12-11T15:00:25+00:00",
   "ashby:legora:f9aed948-6b48-4d0f-b1b8-5cab8c952f22": "2026-11-15T22:37:33+00:00",
   "ashby:legora:faba55fc-f2c0-4c6e-bad1-37d902aa4339": "2026-11-26T14:37:35+00:00",
@@ -30726,6 +30730,8 @@
   "greenhouse:binance:5088224101": "2026-12-25T14:37:37+00:00",
   "greenhouse:binance:5088388101": "2026-12-24T04:37:37+00:00",
   "greenhouse:binance:5088393101": "2026-12-24T04:37:37+00:00",
+  "greenhouse:binance:5088454101": "2026-12-29T09:37:38+00:00",
+  "greenhouse:binance:5088459101": "2026-12-29T09:37:38+00:00",
   "greenhouse:binance:5088778101": "2026-12-28T02:37:38+00:00",
   "greenhouse:binance:5089017101": "2026-12-28T08:37:40+00:00",
   "greenhouse:binance:5089811101": "2026-12-29T05:37:41+00:00",
