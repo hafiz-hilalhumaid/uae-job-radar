@@ -1,6 +1,6 @@
 {
  "bootstrapped": true,
- "fantastic_daily": "2026-12-28",
+ "fantastic_daily": "2026-12-29",
  "health": {
   "ashby:115ventures": {
    "fails": 0,
@@ -254,10 +254,6 @@
    "fails": 0,
    "seeded": true
   },
-  "ashby:immersivelabs": {
-   "fails": 0,
-   "seeded": true
-  },
   "ashby:infinitefield": {
    "fails": 0,
    "seeded": true
@@ -295,7 +291,7 @@
    "seeded": true
   },
   "ashby:mexdigital": {
-   "fails": 430,
+   "fails": 431,
    "last_error": "NotFound: https://api.ashbyhq.com/posting-api/job-board/mexdigital",
    "seeded": true
   },
@@ -871,10 +867,6 @@
    "seeded": true
   },
   "greenhouse:openfx": {
-   "fails": 0,
-   "seeded": true
-  },
-  "greenhouse:openspace": {
    "fails": 0,
    "seeded": true
   },
@@ -1482,10 +1474,6 @@
    "fails": 0,
    "seeded": true
   },
-  "smartrecruiters:Endava": {
-   "fails": 0,
-   "seeded": true
-  },
   "smartrecruiters:EtihadAirways5": {
    "fails": 0,
    "seeded": true
@@ -1763,10 +1751,6 @@
    "seeded": true
   },
   "smartrecruiters:egisgroup": {
-   "fails": 0,
-   "seeded": true
-  },
-  "smartrecruiters:endava": {
    "fails": 0,
    "seeded": true
   },
@@ -2607,12 +2591,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 340,
+   "fails": 341,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 464,
+   "fails": 465,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -8754,7 +8738,8 @@
   "total": 27048
  },
  "queue": [
-  "workable:alpheya:331F0F2495"
+  "workable:alpheya:331F0F2495",
+  "fantastic:2539278013"
  ],
  "rejected": {
   "ashby:115ventures:c72f8983-033a-4a23-b41e-5b524621d29c": "2026-12-19T00:37:41+00:00",
@@ -12432,6 +12417,7 @@
   "ashby:OpenAI:c58aecd7-b306-4c06-9648-8090d0a93217": "2026-11-25T01:37:35+00:00",
   "ashby:OpenAI:c7ac8c42-5718-492b-9e6e-bb6a05ee917a": "2026-12-11T21:37:36+00:00",
   "ashby:OpenAI:c7af5de8-ecd3-4d0e-99fb-72a8d81111e3": "2026-11-24T22:37:40+00:00",
+  "ashby:OpenAI:c7bcdaec-9714-44b0-8ba8-adc824594b54": "2026-12-29T01:37:41+00:00",
   "ashby:OpenAI:c7c5ef17-af83-483c-a825-f461f9f63b17": "2026-12-28T01:38:00+00:00",
   "ashby:OpenAI:c7f26e3d-7345-44a6-8e5a-3599679bfe9e": "2026-12-28T01:38:00+00:00",
   "ashby:OpenAI:c7fb8105-f760-40a6-84dc-0a49f9ed93da": "2026-12-14T22:34:09+00:00",
@@ -12752,6 +12738,7 @@
   "ashby:Rogo:40165ff0-e95f-4c84-841b-b2a27b4cbe17": "2026-11-23T21:37:34+00:00",
   "ashby:Rogo:468eded5-f9cd-4486-9299-9afc0f0db34f": "2026-12-28T01:38:00+00:00",
   "ashby:Rogo:46da838e-af45-4cb9-bb15-d1818613a876": "2026-12-28T01:38:00+00:00",
+  "ashby:Rogo:473a0cd5-b158-415e-9486-4d0c98072c13": "2026-12-29T01:37:41+00:00",
   "ashby:Rogo:47b446e1-5872-4d40-8e61-210fa3dc7ad8": "2026-11-28T17:37:33+00:00",
   "ashby:Rogo:480fc9f6-7eb1-4f61-9ce0-407d20c0e4df": "2026-12-28T01:38:00+00:00",
   "ashby:Rogo:4ba0410d-e51e-4ad2-b850-ffa62d58c24b": "2026-12-28T22:37:39+00:00",
@@ -13182,6 +13169,7 @@
   "ashby:Snowflake:b4ea4160-e57e-4604-9329-5398b94de202": "2026-12-24T19:37:38+00:00",
   "ashby:Snowflake:b6322e07-c781-4df1-81eb-8cc9f7e0dbaa": "2026-11-19T23:37:32+00:00",
   "ashby:Snowflake:b66fedf3-1202-4ff1-8830-eb92d91b8db8": "2026-11-26T13:37:34+00:00",
+  "ashby:Snowflake:b67291f8-f05d-4c29-ac08-55b831f2861d": "2026-12-29T01:37:41+00:00",
   "ashby:Snowflake:b6e0f4a7-7e69-4c92-b3cc-13d018bbabe9": "2026-12-28T01:38:00+00:00",
   "ashby:Snowflake:b7dc65f3-e27f-4309-9350-ad3f96a32e44": "2026-12-09T01:37:34+00:00",
   "ashby:Snowflake:b81e83f8-ad8e-420a-b8dd-2c4c919d8777": "2026-11-20T18:37:45+00:00",
@@ -18451,7 +18439,6 @@
   "ashby:horizon3ai:477bec02-0548-4631-804b-4cb4b1b05803": "2026-12-28T01:38:00+00:00",
   "ashby:horizon3ai:48ccb394-4ec1-41fd-aa44-b81e6fab5347": "2026-12-04T09:37:35+00:00",
   "ashby:horizon3ai:4b1c37e5-8e91-4059-9388-482ace126148": "2026-12-07T20:37:34+00:00",
-  "ashby:horizon3ai:4b5b2fd5-208b-4509-b205-097f3e118f70": "2026-11-14T01:37:34+00:00",
   "ashby:horizon3ai:4b9fd30b-8225-4f07-9bc4-17bf58f44ded": "2026-12-13T02:37:46+00:00",
   "ashby:horizon3ai:4c61e8cd-28db-407f-b540-37298d3e0ac9": "2026-12-10T20:37:37+00:00",
   "ashby:horizon3ai:4cdfa707-10ce-480e-a445-a2c3c8b11bde": "2026-12-28T01:38:00+00:00",
@@ -21545,6 +21532,7 @@
   "ashby:openai:c58aecd7-b306-4c06-9648-8090d0a93217": "2026-11-25T01:37:35+00:00",
   "ashby:openai:c7ac8c42-5718-492b-9e6e-bb6a05ee917a": "2026-12-11T21:37:36+00:00",
   "ashby:openai:c7af5de8-ecd3-4d0e-99fb-72a8d81111e3": "2026-11-24T22:37:40+00:00",
+  "ashby:openai:c7bcdaec-9714-44b0-8ba8-adc824594b54": "2026-12-29T01:37:41+00:00",
   "ashby:openai:c7c5ef17-af83-483c-a825-f461f9f63b17": "2026-12-23T22:37:50+00:00",
   "ashby:openai:c7f26e3d-7345-44a6-8e5a-3599679bfe9e": "2026-12-23T22:37:50+00:00",
   "ashby:openai:c7fb8105-f760-40a6-84dc-0a49f9ed93da": "2026-12-14T22:34:09+00:00",
@@ -22352,6 +22340,7 @@
   "ashby:rogo:40165ff0-e95f-4c84-841b-b2a27b4cbe17": "2026-11-23T21:37:34+00:00",
   "ashby:rogo:468eded5-f9cd-4486-9299-9afc0f0db34f": "2026-12-28T01:38:00+00:00",
   "ashby:rogo:46da838e-af45-4cb9-bb15-d1818613a876": "2026-12-28T01:38:00+00:00",
+  "ashby:rogo:473a0cd5-b158-415e-9486-4d0c98072c13": "2026-12-29T01:37:41+00:00",
   "ashby:rogo:47b446e1-5872-4d40-8e61-210fa3dc7ad8": "2026-11-28T17:37:33+00:00",
   "ashby:rogo:480fc9f6-7eb1-4f61-9ce0-407d20c0e4df": "2026-12-28T01:38:00+00:00",
   "ashby:rogo:4ba0410d-e51e-4ad2-b850-ffa62d58c24b": "2026-12-28T22:37:39+00:00",
@@ -22889,6 +22878,7 @@
   "ashby:snowflake:b4ea4160-e57e-4604-9329-5398b94de202": "2026-12-24T19:37:38+00:00",
   "ashby:snowflake:b6322e07-c781-4df1-81eb-8cc9f7e0dbaa": "2026-11-19T23:37:32+00:00",
   "ashby:snowflake:b66fedf3-1202-4ff1-8830-eb92d91b8db8": "2026-11-26T13:37:34+00:00",
+  "ashby:snowflake:b67291f8-f05d-4c29-ac08-55b831f2861d": "2026-12-29T01:37:41+00:00",
   "ashby:snowflake:b6e0f4a7-7e69-4c92-b3cc-13d018bbabe9": "2026-12-28T01:38:00+00:00",
   "ashby:snowflake:b7dc65f3-e27f-4309-9350-ad3f96a32e44": "2026-12-09T01:37:34+00:00",
   "ashby:snowflake:b81e83f8-ad8e-420a-b8dd-2c4c919d8777": "2026-11-20T18:37:45+00:00",
@@ -23779,6 +23769,7 @@
   "ashby:true-talent-solutions-partners:3f2961bb-df61-4ebe-b93f-8f5ee8d80d0a": "2026-12-13T18:37:34+00:00",
   "ashby:true-talent-solutions-partners:3f497e91-744d-4e7b-af6f-acf583664f96": "2026-12-21T05:35:19+00:00",
   "ashby:true-talent-solutions-partners:3fe4f499-9afa-4820-9b2e-0461cdb8df78": "2026-12-14T20:37:39+00:00",
+  "ashby:true-talent-solutions-partners:40ab6d0e-902a-4fcb-97e1-3efe9e8e571b": "2026-12-29T01:37:41+00:00",
   "ashby:true-talent-solutions-partners:40c312f9-a501-45d3-b868-aad48600a816": "2026-12-27T18:37:39+00:00",
   "ashby:true-talent-solutions-partners:40caea46-2866-416f-bc74-68e33f6206d8": "2026-12-20T02:37:39+00:00",
   "ashby:true-talent-solutions-partners:4104ca5f-7fbc-42ea-8083-808dff75d78a": "2026-12-24T18:37:41+00:00",
@@ -24395,6 +24386,7 @@
   "ashby:true-talent-solutions-partners:bc304a9e-0e03-451b-a2e0-842db7fd2509": "2026-12-13T02:37:46+00:00",
   "ashby:true-talent-solutions-partners:bc74b343-b248-4ea4-8375-87fc87b6985f": "2026-12-21T20:37:38+00:00",
   "ashby:true-talent-solutions-partners:bc94ba9d-270a-4987-ad16-e757c15e19e8": "2026-12-13T02:37:46+00:00",
+  "ashby:true-talent-solutions-partners:bc9c4462-154f-4327-b8a5-86ea05cb7ee9": "2026-12-29T01:37:41+00:00",
   "ashby:true-talent-solutions-partners:bcb937f6-8e00-4519-8d7d-92ca279d3a10": "2026-12-28T22:37:39+00:00",
   "ashby:true-talent-solutions-partners:bcbfa20a-7454-4a0b-8948-1a7e1d2eded3": "2026-12-22T18:37:39+00:00",
   "ashby:true-talent-solutions-partners:bcd1cd7f-1c1c-452a-a696-d8af1ca937b0": "2026-12-16T18:37:37+00:00",
@@ -24446,6 +24438,7 @@
   "ashby:true-talent-solutions-partners:c5db0b84-7645-4a2b-b0f6-079832bcf4f5": "2026-12-21T19:37:39+00:00",
   "ashby:true-talent-solutions-partners:c5e979ca-b573-452e-99fe-e93202eda455": "2026-12-13T02:37:46+00:00",
   "ashby:true-talent-solutions-partners:c628cd9b-e396-429b-a824-6961f1f4c438": "2026-12-13T07:37:45+00:00",
+  "ashby:true-talent-solutions-partners:c62a32e7-2e04-4eae-a396-7bf73f7d7345": "2026-12-29T01:37:41+00:00",
   "ashby:true-talent-solutions-partners:c6627969-3255-4b53-8ac9-83b74fd3787c": "2026-12-27T18:37:39+00:00",
   "ashby:true-talent-solutions-partners:c6873aa1-0693-4f25-821d-a2cf614c7e96": "2026-12-14T19:37:34+00:00",
   "ashby:true-talent-solutions-partners:c68e0393-c83f-480e-bdbb-4a651a5ce5b5": "2026-12-28T01:38:00+00:00",
@@ -24871,6 +24864,7 @@
   "ashby:universalagi:390cea90-5d93-4546-907f-466204459992": "2026-11-19T00:37:45+00:00",
   "ashby:universalagi:42c165fa-b248-4525-8ad8-ee95f26d7651": "2026-11-19T00:37:45+00:00",
   "ashby:universalagi:47a8512a-6257-4c2b-bfb0-60f85a973c4f": "2026-11-19T00:37:45+00:00",
+  "ashby:universalagi:54a5e29f-18c7-4c95-b123-4da9a6d13eb2": "2026-12-29T01:37:41+00:00",
   "ashby:universalagi:628ce4c9-58ce-4546-bacf-8909c9fd6f12": "2026-12-09T23:37:36+00:00",
   "ashby:universalagi:706a859c-c353-47a5-8c18-3f256e0b6ea1": "2026-11-19T00:37:45+00:00",
   "ashby:universalagi:87da4240-32a9-4bb3-bf07-cea3059a57c6": "2026-11-19T00:37:45+00:00",
@@ -25065,6 +25059,7 @@
   "fantastic:2524018817": "2026-12-18T01:37:35+00:00",
   "fantastic:2532352853": "2026-12-24T01:37:38+00:00",
   "fantastic:2532599934": "2026-12-24T01:37:38+00:00",
+  "fantastic:2539194452": "2026-12-29T01:37:41+00:00",
   "greenhouse:OKX:5831629003": "2026-11-15T04:37:34+00:00",
   "greenhouse:OKX:5949501003": "2026-11-15T04:37:34+00:00",
   "greenhouse:OKX:6016126003": "2026-11-15T04:37:34+00:00",
@@ -26635,7 +26630,6 @@
   "greenhouse:andurilindustries:5155522007": "2026-12-14T17:37:38+00:00",
   "greenhouse:andurilindustries:5155536007": "2026-12-28T01:38:00+00:00",
   "greenhouse:andurilindustries:5155872007": "2026-11-25T20:37:35+00:00",
-  "greenhouse:andurilindustries:5155891007": "2026-11-14T01:37:34+00:00",
   "greenhouse:andurilindustries:5156615007": "2026-11-14T21:28:18+00:00",
   "greenhouse:andurilindustries:5157743007": "2026-12-28T01:38:00+00:00",
   "greenhouse:andurilindustries:5158022007": "2026-12-28T01:38:00+00:00",
@@ -26865,7 +26859,6 @@
   "greenhouse:andurilindustries:5196155007": "2026-11-19T22:37:33+00:00",
   "greenhouse:andurilindustries:5196162007": "2026-11-14T22:37:35+00:00",
   "greenhouse:andurilindustries:5196254007": "2026-12-28T22:37:39+00:00",
-  "greenhouse:andurilindustries:5196267007": "2026-11-14T01:37:34+00:00",
   "greenhouse:andurilindustries:5196591007": "2026-11-16T00:37:34+00:00",
   "greenhouse:andurilindustries:5196730007": "2026-12-28T01:38:00+00:00",
   "greenhouse:andurilindustries:5196757007": "2026-12-28T01:38:00+00:00",
@@ -27293,6 +27286,7 @@
   "greenhouse:andurilindustries:5239144007": "2026-12-28T01:38:00+00:00",
   "greenhouse:andurilindustries:5239246007": "2026-12-28T01:38:00+00:00",
   "greenhouse:andurilindustries:5239414007": "2026-11-14T16:37:34+00:00",
+  "greenhouse:andurilindustries:5239420007": "2026-12-29T01:37:41+00:00",
   "greenhouse:andurilindustries:5239450007": "2026-11-19T23:37:32+00:00",
   "greenhouse:andurilindustries:5239466007": "2026-12-28T01:38:00+00:00",
   "greenhouse:andurilindustries:5239473007": "2026-12-28T01:38:00+00:00",
@@ -27379,6 +27373,7 @@
   "greenhouse:andurilindustries:5248464007": "2026-12-28T02:37:38+00:00",
   "greenhouse:andurilindustries:5249040007": "2026-12-15T03:37:34+00:00",
   "greenhouse:andurilindustries:5249099007": "2026-12-28T01:38:00+00:00",
+  "greenhouse:andurilindustries:5249125007": "2026-12-29T01:37:41+00:00",
   "greenhouse:andurilindustries:5249183007": "2026-12-28T01:38:00+00:00",
   "greenhouse:andurilindustries:5249190007": "2026-11-19T18:37:35+00:00",
   "greenhouse:andurilindustries:5249196007": "2026-12-04T16:37:34+00:00",
@@ -27432,9 +27427,6 @@
   "greenhouse:andurilindustries:5252500007": "2026-11-15T20:37:33+00:00",
   "greenhouse:andurilindustries:5252502007": "2026-11-15T20:37:33+00:00",
   "greenhouse:andurilindustries:5252504007": "2026-12-27T22:37:38+00:00",
-  "greenhouse:andurilindustries:5252657007": "2026-11-14T01:37:34+00:00",
-  "greenhouse:andurilindustries:5252658007": "2026-11-14T01:37:34+00:00",
-  "greenhouse:andurilindustries:5252663007": "2026-11-14T01:37:34+00:00",
   "greenhouse:andurilindustries:5252765007": "2026-11-14T12:37:36+00:00",
   "greenhouse:andurilindustries:5252895007": "2026-11-15T14:37:36+00:00",
   "greenhouse:andurilindustries:5252900007": "2026-11-14T17:04:52+00:00",
@@ -28149,9 +28141,12 @@
   "greenhouse:andurilindustries:5295235007": "2026-11-16T21:37:34+00:00",
   "greenhouse:andurilindustries:5295246007": "2026-11-16T17:37:33+00:00",
   "greenhouse:andurilindustries:5295258007": "2026-11-16T17:37:33+00:00",
+  "greenhouse:andurilindustries:5295260007": "2026-12-29T01:37:41+00:00",
+  "greenhouse:andurilindustries:5295265007": "2026-12-29T01:37:41+00:00",
+  "greenhouse:andurilindustries:5295270007": "2026-12-29T01:37:41+00:00",
   "greenhouse:andurilindustries:5295272007": "2026-11-16T17:37:33+00:00",
-  "greenhouse:andurilindustries:5295297007": "2026-11-14T01:37:34+00:00",
-  "greenhouse:andurilindustries:5295323007": "2026-11-14T01:37:34+00:00",
+  "greenhouse:andurilindustries:5295276007": "2026-12-29T01:37:41+00:00",
+  "greenhouse:andurilindustries:5295280007": "2026-12-29T01:37:41+00:00",
   "greenhouse:andurilindustries:5295391007": "2026-11-14T03:12:00+00:00",
   "greenhouse:andurilindustries:5295460007": "2026-11-14T11:37:34+00:00",
   "greenhouse:andurilindustries:5295926007": "2026-11-16T03:37:37+00:00",
@@ -29979,7 +29974,6 @@
   "greenhouse:axon:8008624003": "2026-11-15T20:37:33+00:00",
   "greenhouse:axon:8008862003": "2026-11-26T18:37:34+00:00",
   "greenhouse:axon:8008864003": "2026-11-30T21:27:20+00:00",
-  "greenhouse:axon:8008876003": "2026-11-14T01:37:34+00:00",
   "greenhouse:axon:8009625003": "2026-12-19T08:37:39+00:00",
   "greenhouse:axon:8009627003": "2026-12-01T19:37:35+00:00",
   "greenhouse:axon:8009906003": "2026-11-14T22:37:35+00:00",
@@ -32958,6 +32952,7 @@
   "greenhouse:castrol:5022174101": "2026-12-18T23:37:42+00:00",
   "greenhouse:castrol:5025347101": "2026-12-18T23:37:42+00:00",
   "greenhouse:castrol:5025996101": "2026-12-18T23:37:42+00:00",
+  "greenhouse:castrol:5026099101": "2026-12-29T01:37:41+00:00",
   "greenhouse:castrol:5026877101": "2026-12-18T23:37:42+00:00",
   "greenhouse:castrol:5026923101": "2026-12-18T23:37:42+00:00",
   "greenhouse:castrol:5026958101": "2026-12-18T23:37:42+00:00",
@@ -34332,6 +34327,7 @@
   "greenhouse:cloudflare:8510561": "2026-12-24T00:37:37+00:00",
   "greenhouse:cloudflare:8510984": "2026-12-24T03:37:40+00:00",
   "greenhouse:cloudflare:8511152": "2026-12-28T02:37:38+00:00",
+  "greenhouse:cloudflare:8518255": "2026-12-29T01:37:41+00:00",
   "greenhouse:cobblestoneenergy1:5059260003": "2026-12-28T01:38:00+00:00",
   "greenhouse:cobblestoneenergy1:7772334003": "2026-12-28T01:38:00+00:00",
   "greenhouse:cobblestoneenergy1:7772338003": "2026-12-28T01:38:00+00:00",
@@ -34506,10 +34502,6 @@
   "greenhouse:coinbase:8238602": "2026-11-16T19:37:36+00:00",
   "greenhouse:coinbase:8238716": "2026-11-16T21:37:34+00:00",
   "greenhouse:coinbase:8239099": "2026-11-15T09:21:52+00:00",
-  "greenhouse:coinbase:8241716": "2026-11-14T01:37:34+00:00",
-  "greenhouse:coinbase:8241720": "2026-11-14T01:37:34+00:00",
-  "greenhouse:coinbase:8241724": "2026-11-14T01:37:34+00:00",
-  "greenhouse:coinbase:8241748": "2026-11-14T01:37:34+00:00",
   "greenhouse:coinbase:8241752": "2026-11-14T02:37:33+00:00",
   "greenhouse:coinbase:8243517": "2026-11-14T19:37:35+00:00",
   "greenhouse:coinbase:8243697": "2026-12-09T22:37:33+00:00",
@@ -38319,6 +38311,7 @@
   "greenhouse:elastic:8239296": "2026-12-17T19:37:40+00:00",
   "greenhouse:elastic:8239998": "2026-12-24T15:37:40+00:00",
   "greenhouse:elastic:8240000": "2026-11-29T12:37:37+00:00",
+  "greenhouse:elastic:8240077": "2026-12-29T01:37:41+00:00",
   "greenhouse:elastic:8240105": "2026-11-23T22:37:34+00:00",
   "greenhouse:elastic:8243234": "2026-11-15T17:37:35+00:00",
   "greenhouse:elastic:8244449": "2026-11-19T20:37:35+00:00",
@@ -41721,13 +41714,8 @@
   "greenhouse:jensenhughes:5437826008": "2026-11-14T17:04:52+00:00",
   "greenhouse:jensenhughes:5437955008": "2026-12-07T23:37:33+00:00",
   "greenhouse:jensenhughes:5438099008": "2026-12-28T20:37:41+00:00",
+  "greenhouse:jensenhughes:5438331008": "2026-12-29T01:37:41+00:00",
   "greenhouse:jensenhughes:5438679008": "2026-11-14T17:37:33+00:00",
-  "greenhouse:jensenhughes:5439285008": "2026-11-14T01:37:34+00:00",
-  "greenhouse:jensenhughes:5439295008": "2026-11-14T01:37:34+00:00",
-  "greenhouse:jensenhughes:5439297008": "2026-11-14T01:37:34+00:00",
-  "greenhouse:jensenhughes:5439298008": "2026-11-14T01:37:34+00:00",
-  "greenhouse:jensenhughes:5439299008": "2026-11-14T01:37:34+00:00",
-  "greenhouse:jensenhughes:5439300008": "2026-11-14T01:37:34+00:00",
   "greenhouse:jensenhughes:5440237008": "2026-11-15T19:37:34+00:00",
   "greenhouse:jensenhughes:5440815008": "2026-11-15T14:37:36+00:00",
   "greenhouse:jensenhughes:5442874008": "2026-11-16T23:37:34+00:00",
@@ -44622,6 +44610,9 @@
   "greenhouse:opswat:4766650005": "2026-12-28T17:37:39+00:00",
   "greenhouse:opswat:4766764005": "2026-12-23T07:12:55+00:00",
   "greenhouse:opswat:4766973005": "2026-12-24T17:37:55+00:00",
+  "greenhouse:opswat:4767318005": "2026-12-29T01:37:41+00:00",
+  "greenhouse:opswat:4767323005": "2026-12-29T01:37:41+00:00",
+  "greenhouse:opswat:4767326005": "2026-12-29T01:37:41+00:00",
   "greenhouse:pallet:5186144007": "2026-12-28T01:38:00+00:00",
   "greenhouse:pallet:5220881007": "2026-12-28T01:38:00+00:00",
   "greenhouse:pallet:5241623007": "2026-12-28T01:38:00+00:00",
@@ -44865,7 +44856,6 @@
   "greenhouse:planetlabs:8345709": "2026-11-21T01:30:19+00:00",
   "greenhouse:planetlabs:8346050": "2026-12-21T14:37:44+00:00",
   "greenhouse:planetlabs:8350905": "2026-11-21T00:37:37+00:00",
-  "greenhouse:planetlabs:8353172": "2026-11-14T01:37:34+00:00",
   "greenhouse:planetlabs:8354040": "2026-11-17T19:37:36+00:00",
   "greenhouse:planetlabs:8354045": "2026-11-17T19:37:36+00:00",
   "greenhouse:planetlabs:8386123": "2026-12-19T00:37:41+00:00",
@@ -45313,7 +45303,6 @@
   "greenhouse:purestorage:8226163": "2026-11-21T07:37:33+00:00",
   "greenhouse:purestorage:8226182": "2026-11-19T07:37:34+00:00",
   "greenhouse:purestorage:8226648": "2026-12-28T01:38:00+00:00",
-  "greenhouse:purestorage:8231511": "2026-11-14T01:37:34+00:00",
   "greenhouse:purestorage:8232341": "2026-11-28T10:37:33+00:00",
   "greenhouse:purestorage:8232423": "2026-11-16T08:37:35+00:00",
   "greenhouse:purestorage:8232431": "2026-11-14T16:37:34+00:00",
@@ -45483,7 +45472,6 @@
   "greenhouse:purestorage:8356594": "2026-12-22T01:37:41+00:00",
   "greenhouse:purestorage:8357148": "2026-12-21T17:37:42+00:00",
   "greenhouse:purestorage:8357196": "2026-11-20T16:37:38+00:00",
-  "greenhouse:purestorage:8357686": "2026-11-14T01:37:34+00:00",
   "greenhouse:purestorage:8358469": "2026-12-21T10:37:40+00:00",
   "greenhouse:purestorage:8358499": "2026-12-21T11:37:38+00:00",
   "greenhouse:purestorage:8358502": "2026-12-21T11:37:38+00:00",
@@ -46222,7 +46210,6 @@
   "greenhouse:referralsuseonly:8213267": "2026-12-28T01:38:00+00:00",
   "greenhouse:referralsuseonly:8214191": "2026-12-28T01:38:00+00:00",
   "greenhouse:referralsuseonly:8232042": "2026-11-25T01:37:35+00:00",
-  "greenhouse:referralsuseonly:8241799": "2026-11-14T01:37:34+00:00",
   "greenhouse:referralsuseonly:8246557": "2026-11-15T17:37:35+00:00",
   "greenhouse:referralsuseonly:8255573": "2026-11-19T05:37:34+00:00",
   "greenhouse:referralsuseonly:8255800": "2026-11-19T11:37:39+00:00",
@@ -76072,6 +76059,7 @@
   "lever:palantir:8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e": "2026-12-23T22:37:50+00:00",
   "lever:palantir:8c95f750-9d42-456e-91fd-464ad87e4b83": "2026-12-23T22:37:50+00:00",
   "lever:palantir:8ed92b23-7e85-4659-84fb-87229d35632c": "2026-12-15T03:37:34+00:00",
+  "lever:palantir:8f15d728-99cc-4003-9add-928bd72a7f30": "2026-12-29T01:37:41+00:00",
   "lever:palantir:8f308f3e-43d2-49c9-accd-cc7af0f1565c": "2026-12-23T22:37:50+00:00",
   "lever:palantir:8f7bbffa-92aa-4d25-9586-943b3322a27d": "2026-12-23T22:37:50+00:00",
   "lever:palantir:90329118-d9b7-4b96-acdf-13377e3196ac": "2026-12-04T01:37:36+00:00",
@@ -86051,7 +86039,6 @@
   "smartrecruiters:EgisGroup:744000151529299": "2026-12-28T01:38:00+00:00",
   "smartrecruiters:EgisGroup:744000151576899": "2026-12-28T01:38:00+00:00",
   "smartrecruiters:EgisGroup:744000152153210": "2026-12-28T01:38:00+00:00",
-  "smartrecruiters:EgisGroup:744000152549949": "2026-11-14T01:37:34+00:00",
   "smartrecruiters:EgisGroup:744000152894089": "2026-11-15T12:37:34+00:00",
   "smartrecruiters:EgisGroup:744000153094479": "2026-11-16T06:37:33+00:00",
   "smartrecruiters:EgisGroup:744000153327209": "2026-11-17T11:37:35+00:00",
@@ -93458,7 +93445,6 @@
   "workable:d2b-1:59DCF98010": "2026-12-28T01:38:00+00:00",
   "workable:d2b-1:5AA37CAB1F": "2026-12-28T01:38:00+00:00",
   "workable:d2b-1:5BB0D1A3E1": "2026-12-28T11:37:39+00:00",
-  "workable:d2b-1:5C18F98374": "2026-11-14T01:37:34+00:00",
   "workable:d2b-1:5D94166866": "2026-11-16T05:37:37+00:00",
   "workable:d2b-1:5DF558D09C": "2026-12-28T01:38:00+00:00",
   "workable:d2b-1:5DFE0E4679": "2026-12-28T01:38:00+00:00",

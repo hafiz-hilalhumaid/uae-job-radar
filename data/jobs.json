@@ -3528,6 +3528,7 @@
  },
  "fantastic:2506075627": {
   "category": "software",
+  "closed_at": "2026-12-29T01:37:41+00:00",
   "company": "Emumba",
   "company_key": "fantastic",
   "expires": "2026-12-29T01:37:33+00:00",
@@ -3541,7 +3542,7 @@
   "salary": "",
   "score": 45,
   "source": "fantastic/pinpoint",
-  "status": "open",
+  "status": "closed",
   "title": "Senior Software Engineer – Networking (C/C++, DPDK/VPP)",
   "uid": "fantastic:2506075627",
   "url": "https://emumba.pinpointhq.com/en/postings/102c91e7-ac01-4d5f-8263-81ecd89cf703",
@@ -3549,6 +3550,7 @@
  },
  "fantastic:2506248258": {
   "category": "software",
+  "closed_at": "2026-12-29T01:37:41+00:00",
   "company": "Delivery Hero",
   "company_key": "fantastic",
   "expires": "2026-12-29T01:37:33+00:00",
@@ -3562,7 +3564,7 @@
   "salary": "",
   "score": 30,
   "source": "fantastic/smartrecruiters",
-  "status": "open",
+  "status": "closed",
   "title": "Staff Software engineer - Backend (Golang)",
   "uid": "fantastic:2506248258",
   "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000165739719-staff-software-engineer-backend-golang-",
@@ -3570,6 +3572,7 @@
  },
  "fantastic:2506275230": {
   "category": "fullstack",
+  "closed_at": "2026-12-29T01:37:41+00:00",
   "company": "Al Ghurair",
   "company_key": "fantastic",
   "expires": "2026-12-29T01:37:33+00:00",
@@ -3583,7 +3586,7 @@
   "salary": "",
   "score": 75,
   "source": "fantastic/oraclecloud",
-  "status": "open",
+  "status": "closed",
   "title": "Senior Specialist - Fullstack Engineer",
   "uid": "fantastic:2506275230",
   "url": "https://iaaxey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5715",
@@ -3591,6 +3594,7 @@
  },
  "fantastic:2506549183": {
   "category": "ai",
+  "closed_at": "2026-12-29T01:37:41+00:00",
   "company": "ai71",
   "company_key": "fantastic",
   "expires": "2026-12-29T01:37:33+00:00",
@@ -3604,7 +3608,7 @@
   "salary": "",
   "score": 75,
   "source": "fantastic/greenhouse",
-  "status": "open",
+  "status": "closed",
   "title": "Forward Deployed Engineer (Ask)",
   "uid": "fantastic:2506549183",
   "url": "https://ai71.ai/careers/?gh_jid=5049326101",
@@ -4347,6 +4351,29 @@
   "uid": "fantastic:2536032065",
   "url": "https://jobs.workable.com/view/8vrQfeZxXyhWX11fFtC9YR/senior-full-stack-engineer-in-abu-dhabi-at-unison-group",
   "workplace": "On-site"
+ },
+ "fantastic:2539278013": {
+  "category": "ai",
+  "company": "Cigna Healthcare",
+  "company_key": "fantastic",
+  "expires": "2027-01-19T01:37:41+00:00",
+  "fingerprint": "cignahealthcare|senior ai engineer nas neuron|dubai",
+  "first_seen": "2026-12-29T01:37:41+00:00",
+  "flags": [
+   "8+ yrs asked"
+  ],
+  "loc_type": "uae",
+  "location": "Dubai, Dubai, United Arab Emirates",
+  "notified": "queued",
+  "posted_at": "2026-12-28T00:00:00",
+  "salary": "",
+  "score": 58,
+  "source": "fantastic/workday",
+  "status": "open",
+  "title": "Senior AI Engineer - Nas Neuron",
+  "uid": "fantastic:2539278013",
+  "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/UAE-Dubai---Nas-Neuron/Senior-AI-Engineer_26013679",
+  "workplace": "Hybrid"
  },
  "greenhouse:ai71ai:4608506101": {
   "category": "ai",
