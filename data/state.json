@@ -291,7 +291,7 @@
    "seeded": true
   },
   "ashby:mexdigital": {
-   "fails": 450,
+   "fails": 451,
    "last_error": "NotFound: https://api.ashbyhq.com/posting-api/job-board/mexdigital",
    "seeded": true
   },
@@ -2591,12 +2591,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 360,
+   "fails": 361,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 484,
+   "fails": 485,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -24035,6 +24035,7 @@
   "ashby:true-talent-solutions-partners:73133bcb-e401-4411-a298-6c164a8ef59d": "2026-12-21T18:37:40+00:00",
   "ashby:true-talent-solutions-partners:73269f2c-9eeb-4c0a-a14c-e592934d5f7d": "2026-12-13T06:37:33+00:00",
   "ashby:true-talent-solutions-partners:733f8158-cf1c-401d-b6ec-16ea4199840d": "2026-12-27T18:37:39+00:00",
+  "ashby:true-talent-solutions-partners:735d3723-50ec-436a-b475-4515f7d377c6": "2026-12-29T18:37:41+00:00",
   "ashby:true-talent-solutions-partners:7374536c-1529-476b-a882-7940a5036e99": "2026-12-28T17:45:07+00:00",
   "ashby:true-talent-solutions-partners:73add6d1-7447-478e-8e11-799d17a609f2": "2026-12-28T19:37:38+00:00",
   "ashby:true-talent-solutions-partners:73be6e3a-24af-4bf6-90f3-f2099b8e4a61": "2026-12-28T19:37:38+00:00",
@@ -32902,6 +32903,7 @@
   "greenhouse:capco:8517476": "2026-12-28T16:37:40+00:00",
   "greenhouse:capco:8517676": "2026-12-29T12:37:38+00:00",
   "greenhouse:capco:8518455": "2026-12-29T13:37:41+00:00",
+  "greenhouse:capco:8521277": "2026-12-29T18:37:41+00:00",
   "greenhouse:careem:7004825002": "2026-12-23T22:37:50+00:00",
   "greenhouse:careem:7107610002": "2026-12-23T22:37:50+00:00",
   "greenhouse:careem:8620725002": "2026-11-15T14:37:36+00:00",
@@ -35383,6 +35385,7 @@
   "greenhouse:cssmerge:8999774002": "2026-12-24T22:38:17+00:00",
   "greenhouse:cssmerge:8999776002": "2026-12-24T23:37:39+00:00",
   "greenhouse:cssmerge:8999779002": "2026-12-24T23:37:39+00:00",
+  "greenhouse:cssmerge:9002714002": "2026-12-29T18:37:41+00:00",
   "greenhouse:databricks:4513122002": "2026-11-21T01:30:19+00:00",
   "greenhouse:databricks:4799387002": "2026-11-21T01:30:19+00:00",
   "greenhouse:databricks:5048461002": "2026-11-21T01:30:19+00:00",
@@ -39220,7 +39223,14 @@
   "greenhouse:esri:5330633007": "2026-12-18T18:37:40+00:00",
   "greenhouse:esri:5330641007": "2026-12-18T18:37:40+00:00",
   "greenhouse:esri:5331639007": "2026-12-23T16:37:38+00:00",
+  "greenhouse:esri:5331774007": "2026-12-29T18:37:41+00:00",
   "greenhouse:esri:5333482007": "2026-12-22T14:37:58+00:00",
+  "greenhouse:esri:5333580007": "2026-12-29T18:37:41+00:00",
+  "greenhouse:esri:5333632007": "2026-12-29T18:37:41+00:00",
+  "greenhouse:esri:5333920007": "2026-12-29T18:37:41+00:00",
+  "greenhouse:esri:5333923007": "2026-12-29T18:37:41+00:00",
+  "greenhouse:esri:5333934007": "2026-12-29T18:37:41+00:00",
+  "greenhouse:esri:5333983007": "2026-12-29T18:37:41+00:00",
   "greenhouse:esri:5333998007": "2026-12-28T16:37:40+00:00",
   "greenhouse:esri:5334451007": "2026-12-22T14:37:58+00:00",
   "greenhouse:esri:5334454007": "2026-12-22T14:37:58+00:00",
@@ -48861,6 +48871,7 @@
   "greenhouse:telnyx54:8238180003": "2026-12-17T21:37:35+00:00",
   "greenhouse:telnyx54:8238211003": "2026-12-17T21:37:35+00:00",
   "greenhouse:telnyx54:8240985003": "2026-12-21T21:37:40+00:00",
+  "greenhouse:telnyx54:8244934003": "2026-12-29T18:37:41+00:00",
   "greenhouse:tenableinc:4019356008": "2026-12-29T00:37:39+00:00",
   "greenhouse:tenableinc:4019516008": "2026-12-29T00:37:39+00:00",
   "greenhouse:tenableinc:4805413008": "2026-12-29T00:37:39+00:00",
@@ -100930,6 +100941,7 @@
   "workable:pavago:5CBA69CA48": "2026-12-28T05:37:39+00:00",
   "workable:pavago:5CCF45D13F": "2026-12-28T05:37:39+00:00",
   "workable:pavago:5CD1D3DEC1": "2026-12-10T20:37:37+00:00",
+  "workable:pavago:5CD405AC9C": "2026-12-29T18:37:41+00:00",
   "workable:pavago:5CF49DF31B": "2026-12-26T20:37:41+00:00",
   "workable:pavago:5D1B8DEE09": "2026-11-20T20:13:23+00:00",
   "workable:pavago:5D45BE1D6C": "2026-11-28T20:37:33+00:00",
@@ -101316,6 +101328,7 @@
   "workable:pavago:A5B09782F0": "2026-12-16T18:37:37+00:00",
   "workable:pavago:A6035625EA": "2026-12-03T15:37:34+00:00",
   "workable:pavago:A62CE341BB": "2026-12-28T05:37:39+00:00",
+  "workable:pavago:A67F6078A7": "2026-12-29T18:37:41+00:00",
   "workable:pavago:A69575011B": "2026-12-09T20:37:35+00:00",
   "workable:pavago:A71CFE3EE3": "2026-11-17T17:37:36+00:00",
   "workable:pavago:A72889E857": "2026-11-29T21:37:34+00:00",
@@ -101677,6 +101690,7 @@
   "workable:pavago:F3362DDC2E": "2026-12-11T20:37:57+00:00",
   "workable:pavago:F33B31364F": "2026-12-01T21:37:36+00:00",
   "workable:pavago:F3533817EB": "2026-11-20T20:13:23+00:00",
+  "workable:pavago:F35F52DE04": "2026-12-29T18:37:41+00:00",
   "workable:pavago:F3A7E3BB77": "2026-11-26T18:37:34+00:00",
   "workable:pavago:F44AB405E2": "2026-11-18T21:37:35+00:00",
   "workable:pavago:F4D621FB80": "2026-12-10T21:37:37+00:00",
