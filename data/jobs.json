@@ -5313,6 +5313,26 @@
   "url": "https://jobs.lever.co/jobgether/c08eee00-dbd7-4bff-830b-0516e7cca0da",
   "workplace": "remote"
  },
+ "lever:jobgether:cf4739b3-9cb6-485c-9134-10206e9e8b20": {
+  "category": "ai",
+  "company": "Jobgether",
+  "company_key": "lever:jobgether",
+  "fingerprint": "jobgether|senior ai engineer|uae",
+  "first_seen": "2026-12-29T08:37:37+00:00",
+  "flags": [],
+  "loc_type": "uae",
+  "location": "United Arab Emirates",
+  "notified": "instant",
+  "posted_at": "2026-12-29T07:44:06.840000+00:00",
+  "salary": "",
+  "score": 74,
+  "source": "lever",
+  "status": "open",
+  "title": "Senior AI Engineer",
+  "uid": "lever:jobgether:cf4739b3-9cb6-485c-9134-10206e9e8b20",
+  "url": "https://jobs.lever.co/jobgether/cf4739b3-9cb6-485c-9134-10206e9e8b20",
+  "workplace": "remote"
+ },
  "lever:jobgether:d8cad81e-dd26-4eed-a0d8-8af9daf2507e": {
   "category": "software",
   "closed_at": "2026-11-27T00:37:40+00:00",
