@@ -4374,6 +4374,30 @@
   "url": "https://job-boards.eu.greenhouse.io/ai71ai/jobs/5048989101",
   "workplace": "On-site"
  },
+ "greenhouse:ai71ai:5089952101": {
+  "category": "software",
+  "company": "ai71 _",
+  "company_key": "greenhouse:ai71ai",
+  "fingerprint": "ai71|software engineer backend|abudhabi",
+  "first_seen": "2026-12-29T11:37:37+00:00",
+  "flags": [
+   "8+ yrs asked",
+   "visa/relocation",
+   "UAE residents only"
+  ],
+  "loc_type": "uae",
+  "location": "New, Abu Dhabi, UAE",
+  "notified": "none",
+  "posted_at": "",
+  "salary": "",
+  "score": 13,
+  "source": "greenhouse",
+  "status": "open",
+  "title": "Software Engineer - Backend",
+  "uid": "greenhouse:ai71ai:5089952101",
+  "url": "https://job-boards.eu.greenhouse.io/ai71ai/jobs/5089952101",
+  "workplace": ""
+ },
  "greenhouse:aift:5820463004": {
   "category": "ai",
   "company": "AIFT",
