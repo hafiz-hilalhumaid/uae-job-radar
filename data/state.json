@@ -291,7 +291,7 @@
    "seeded": true
   },
   "ashby:mexdigital": {
-   "fails": 480,
+   "fails": 481,
    "last_error": "NotFound: https://api.ashbyhq.com/posting-api/job-board/mexdigital",
    "seeded": true
   },
@@ -2587,12 +2587,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 390,
+   "fails": 391,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 514,
+   "fails": 515,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -13561,6 +13561,7 @@
   "ashby:advanced-systems-group:a22e7fde-e418-4884-a3e7-1b3ceed38342": "2026-12-22T00:37:37+00:00",
   "ashby:advanced-systems-group:a4223175-1288-4156-992e-d6bc8fdb76f4": "2026-12-22T00:37:37+00:00",
   "ashby:advanced-systems-group:aa45e3e4-fcf1-4a04-92ad-da02fa0680c0": "2026-12-22T00:37:37+00:00",
+  "ashby:advanced-systems-group:adc7377e-eedb-4486-b471-501bcdaa778e": "2026-12-30T21:37:40+00:00",
   "ashby:advanced-systems-group:b94f4b15-cd51-4aef-9075-e319ff001018": "2026-12-22T00:37:37+00:00",
   "ashby:advanced-systems-group:b9774506-54d4-45ac-8924-52dc8846ac77": "2026-12-22T00:37:37+00:00",
   "ashby:advanced-systems-group:c35cea3a-9bc5-4065-bcca-73db6bcae4db": "2026-12-22T00:37:37+00:00",
@@ -42234,6 +42235,9 @@
   "greenhouse:marinomanagementllc:6278291004": "2026-12-03T20:37:37+00:00",
   "greenhouse:marinomanagementllc:6285236004": "2026-12-14T15:37:34+00:00",
   "greenhouse:marinomanagementllc:6291579004": "2026-12-17T18:37:37+00:00",
+  "greenhouse:marinomanagementllc:6307420004": "2026-12-30T21:37:40+00:00",
+  "greenhouse:marinomanagementllc:6307862004": "2026-12-30T21:37:40+00:00",
+  "greenhouse:marinomanagementllc:6307977004": "2026-12-30T21:37:40+00:00",
   "greenhouse:marinomanagementllc:6308096004": "2026-12-30T20:37:36+00:00",
   "greenhouse:menaconsultant:4532972101": "2026-12-10T23:37:35+00:00",
   "greenhouse:menaconsultant:4556442101": "2026-12-10T23:37:35+00:00",
