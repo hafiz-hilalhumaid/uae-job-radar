@@ -4398,6 +4398,7 @@
  },
  "greenhouse:ai71ai:5089952101": {
   "category": "software",
+  "closed_at": "2026-12-30T05:37:40+00:00",
   "company": "ai71 _",
   "company_key": "greenhouse:ai71ai",
   "fingerprint": "ai71|software engineer backend|abudhabi",
@@ -4414,7 +4415,7 @@
   "salary": "",
   "score": 13,
   "source": "greenhouse",
-  "status": "open",
+  "status": "closed",
   "title": "Software Engineer - Backend",
   "uid": "greenhouse:ai71ai:5089952101",
   "url": "https://job-boards.eu.greenhouse.io/ai71ai/jobs/5089952101",
