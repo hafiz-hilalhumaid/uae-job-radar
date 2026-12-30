@@ -6406,6 +6406,7 @@
  },
  "workable:deeplight:E814157952": {
   "category": "fullstack",
+  "closed_at": "2026-12-30T07:37:39+00:00",
   "company": "Deeplight",
   "company_key": "workable:deeplight",
   "fingerprint": "deeplight|senior full stack engineer|abudhabi",
@@ -6420,7 +6421,7 @@
   "salary": "",
   "score": 80,
   "source": "workable",
-  "status": "open",
+  "status": "closed",
   "title": "Senior Full Stack Engineer",
   "uid": "workable:deeplight:E814157952",
   "url": "https://apply.workable.com/j/E814157952",
