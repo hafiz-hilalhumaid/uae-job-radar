@@ -3590,6 +3590,7 @@
  },
  "fantastic:2510032435": {
   "category": "software",
+  "closed_at": "2026-12-31T01:37:43+00:00",
   "company": "Mirage",
   "company_key": "fantastic",
   "expires": "2026-12-31T01:37:34+00:00",
@@ -3603,7 +3604,7 @@
   "salary": "",
   "score": 52,
   "source": "fantastic/oraclecloud",
-  "status": "open",
+  "status": "closed",
   "title": "Senior Software Developer - BIM and Digital Solutions",
   "uid": "fantastic:2510032435",
   "url": "https://mirageoracle-iadeey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/241",
