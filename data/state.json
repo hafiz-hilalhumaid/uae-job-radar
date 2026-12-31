@@ -287,7 +287,7 @@
    "seeded": true
   },
   "ashby:mexdigital": {
-   "fails": 486,
+   "fails": 487,
    "last_error": "NotFound: https://api.ashbyhq.com/posting-api/job-board/mexdigital",
    "seeded": true
   },
@@ -2579,12 +2579,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 396,
+   "fails": 397,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 520,
+   "fails": 521,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -41474,6 +41474,7 @@
   "greenhouse:inmobi:8273775": "2026-11-17T03:50:39+00:00",
   "greenhouse:inmobi:8273823": "2026-11-17T03:50:39+00:00",
   "greenhouse:inmobi:8275865": "2026-11-28T13:37:35+00:00",
+  "greenhouse:inmobi:8280728": "2026-12-31T02:40:42+00:00",
   "greenhouse:inmobi:8281290": "2026-12-09T07:37:38+00:00",
   "greenhouse:inmobi:8285386": "2026-12-06T03:37:45+00:00",
   "greenhouse:inmobi:8300225": "2026-12-05T07:37:42+00:00",
@@ -52166,6 +52167,7 @@
   "greenhouse:zscaler:5159496007": "2026-12-28T01:38:00+00:00",
   "greenhouse:zscaler:5159502007": "2026-12-19T04:37:38+00:00",
   "greenhouse:zscaler:5164504007": "2026-12-28T01:38:00+00:00",
+  "greenhouse:zscaler:5174334007": "2026-12-31T02:40:42+00:00",
   "greenhouse:zscaler:5174743007": "2026-12-28T01:38:00+00:00",
   "greenhouse:zscaler:5174759007": "2026-12-28T01:38:00+00:00",
   "greenhouse:zscaler:5174765007": "2026-12-28T01:38:00+00:00",
@@ -52377,6 +52379,7 @@
   "greenhouse:zscaler:5284098007": "2026-12-28T08:37:40+00:00",
   "greenhouse:zscaler:5286989007": "2026-12-01T06:37:37+00:00",
   "greenhouse:zscaler:5286993007": "2026-11-18T12:37:34+00:00",
+  "greenhouse:zscaler:5287169007": "2026-12-31T02:40:42+00:00",
   "greenhouse:zscaler:5287171007": "2026-11-18T06:37:36+00:00",
   "greenhouse:zscaler:5287177007": "2026-11-17T09:37:47+00:00",
   "greenhouse:zscaler:5287746007": "2026-12-24T21:37:45+00:00",
@@ -95494,6 +95497,7 @@
   "workable:fuku:0BDCB5B028": "2026-12-28T01:38:00+00:00",
   "workable:fuku:0C0B78663B": "2026-12-12T08:37:43+00:00",
   "workable:fuku:0C205E6689": "2026-12-28T01:38:00+00:00",
+  "workable:fuku:0CC8676091": "2026-12-31T02:40:42+00:00",
   "workable:fuku:0CE9616F93": "2026-12-28T01:38:00+00:00",
   "workable:fuku:0CF74293D3": "2026-12-19T06:37:51+00:00",
   "workable:fuku:0D88893637": "2026-12-28T01:38:00+00:00",
@@ -96099,6 +96103,7 @@
   "workable:fuku:AD2F30F740": "2026-12-28T01:38:00+00:00",
   "workable:fuku:AD4B686CCD": "2026-12-09T11:38:19+00:00",
   "workable:fuku:AD6091CD88": "2026-12-04T06:37:36+00:00",
+  "workable:fuku:ADCF1BF5D7": "2026-12-31T02:40:42+00:00",
   "workable:fuku:ADD6710482": "2026-12-28T01:38:00+00:00",
   "workable:fuku:ADE76BEEA1": "2026-11-24T01:37:44+00:00",
   "workable:fuku:AE03820ED0": "2026-12-28T01:38:00+00:00",
@@ -96170,6 +96175,7 @@
   "workable:fuku:BC0AEDBD68": "2026-11-25T12:37:46+00:00",
   "workable:fuku:BC1D0240E5": "2026-11-19T07:37:34+00:00",
   "workable:fuku:BC471229A7": "2026-12-28T01:38:00+00:00",
+  "workable:fuku:BC969F33E1": "2026-12-31T02:40:42+00:00",
   "workable:fuku:BCD99F40BB": "2026-12-28T01:38:00+00:00",
   "workable:fuku:BD803ED518": "2026-12-28T01:38:00+00:00",
   "workable:fuku:BDF97918D7": "2026-12-28T01:38:00+00:00",
