@@ -4765,6 +4765,15 @@
   "uae_jobs": 1,
   "via": "sweep"
  },
+ "workable:ipid": {
+  "ats": "workable",
+  "found": "2026-12-31",
+  "id": "ipid",
+  "last_uae": "2026-12-31",
+  "name": "Ipid",
+  "uae_jobs": 1,
+  "via": "sweep"
+ },
  "workable:irth": {
   "ats": "workable",
   "found": "2026-09-28",
