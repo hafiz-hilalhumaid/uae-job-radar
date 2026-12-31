@@ -5529,6 +5529,7 @@
  },
  "recruitee:eworgmbh:2890118": {
   "category": "ai",
+  "closed_at": "2026-12-31T13:37:49+00:00",
   "company": "EWOR GmbH",
   "company_key": "recruitee:eworgmbh",
   "fingerprint": "eworgmbh|applied ai co founder coo|dubai",
@@ -5543,7 +5544,7 @@
   "salary": "",
   "score": 67,
   "source": "recruitee",
-  "status": "open",
+  "status": "closed",
   "title": "Applied AI Co-Founder / COO (100 % remote) (m/f/d)",
   "uid": "recruitee:eworgmbh:2890118",
   "url": "https://ewor.com/o/applied-ai-co-founder-coo-100-remote-mfd-34",
