@@ -988,30 +988,6 @@
   "url": "https://jobs.ashbyhq.com/ziina/fba4d650-5f20-4792-9ae7-472ef447b768",
   "workplace": "OnSite"
  },
- "fantastic:2410079301": {
-  "category": "ai",
-  "closed_at": "2026-11-02T20:45:06+00:00",
-  "company": "Salesforce",
-  "company_key": "fantastic",
-  "expires": "2026-11-02T20:37:37+00:00",
-  "fingerprint": "salesforce|data 360 lead principal forward deployed engineer|dubai",
-  "first_seen": "2026-10-12T20:37:37+00:00",
-  "flags": [
-   "8+ yrs asked"
-  ],
-  "loc_type": "uae",
-  "location": "Dubai, Dubai, United Arab Emirates",
-  "notified": "digest",
-  "posted_at": "2026-10-12T00:00:00",
-  "salary": "",
-  "score": 43,
-  "source": "fantastic/workday",
-  "status": "closed",
-  "title": "Data 360 - Lead/ Principal Forward Deployed Engineer",
-  "uid": "fantastic:2410079301",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Arab-Emirates---Dubai/Data-360---Lead--Principal-Forward-Deployed-Engineer_JR362852",
-  "workplace": "Hybrid"
- },
  "fantastic:2410501324": {
   "category": "ai",
   "closed_at": "2026-11-03T09:37:40+00:00",
