@@ -5082,27 +5082,6 @@
   "url": "https://jobs.lever.co/jobgether/30e0d84c-9c3a-49c4-92bf-61bf4921895d",
   "workplace": "remote"
  },
- "lever:jobgether:317003c6-aca6-4ef5-81e6-ec57e4115b3c": {
-  "category": "ai",
-  "closed_at": "2026-11-02T06:37:32+00:00",
-  "company": "Jobgether",
-  "company_key": "lever:jobgether",
-  "fingerprint": "jobgether|senior ml engineer malware detection|uae",
-  "first_seen": "2026-10-26T20:37:39+00:00",
-  "flags": [],
-  "loc_type": "uae",
-  "location": "United Arab Emirates",
-  "notified": "digest",
-  "posted_at": "2026-10-26T11:38:04.466000+00:00",
-  "salary": "",
-  "score": 63,
-  "source": "lever",
-  "status": "closed",
-  "title": "Senior ML Engineer - Malware Detection",
-  "uid": "lever:jobgether:317003c6-aca6-4ef5-81e6-ec57e4115b3c",
-  "url": "https://jobs.lever.co/jobgether/317003c6-aca6-4ef5-81e6-ec57e4115b3c",
-  "workplace": "remote"
- },
  "lever:jobgether:43a0fe1a-5397-472b-9b38-a6fa887cb194": {
   "category": "software",
   "closed_at": "2026-11-09T02:37:35+00:00",
