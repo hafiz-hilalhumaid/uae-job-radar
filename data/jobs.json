@@ -5017,27 +5017,6 @@
   "url": "https://jobs.lever.co/jobgether/25afc658-bfe6-4ae1-947f-3ebe8d645218",
   "workplace": "remote"
  },
- "lever:jobgether:2d07ed06-49f7-4d94-921f-3b5b86f27575": {
-  "category": "ai",
-  "closed_at": "2026-11-02T20:37:33+00:00",
-  "company": "Jobgether",
-  "company_key": "lever:jobgether",
-  "fingerprint": "jobgether|cinematic ai video creator generative ai|uae",
-  "first_seen": "2026-10-26T08:37:35+00:00",
-  "flags": [],
-  "loc_type": "uae",
-  "location": "United Arab Emirates",
-  "notified": "digest",
-  "posted_at": "2026-10-26T08:37:05.253000+00:00",
-  "salary": "",
-  "score": 57,
-  "source": "lever",
-  "status": "closed",
-  "title": "Cinematic AI Video Creator - Generative AI - (DTC Ads)",
-  "uid": "lever:jobgether:2d07ed06-49f7-4d94-921f-3b5b86f27575",
-  "url": "https://jobs.lever.co/jobgether/2d07ed06-49f7-4d94-921f-3b5b86f27575",
-  "workplace": "remote"
- },
  "lever:jobgether:2eb0c13e-df66-4b71-9d65-733c156b74fb": {
   "category": "fullstack",
   "closed_at": "2026-11-04T08:37:35+00:00",
