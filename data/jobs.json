@@ -5511,6 +5511,28 @@
   "url": "https://ewor.com/o/applied-ai-co-founder-coo-100-remote-mfd-34",
   "workplace": ""
  },
+ "recruitee:eworgmbh:2894742": {
+  "category": "ai",
+  "company": "EWOR GmbH",
+  "company_key": "recruitee:eworgmbh",
+  "fingerprint": "eworgmbh|applied ai co founder coo|dubai",
+  "first_seen": "2027-01-01T11:37:40+00:00",
+  "flags": [
+   "visa/relocation"
+  ],
+  "loc_type": "uae",
+  "location": "Dubai, Dubai, United Arab Emirates",
+  "notified": "queued",
+  "posted_at": "2027-01-01 10:49:21 UTC",
+  "salary": "",
+  "score": 67,
+  "source": "recruitee",
+  "status": "open",
+  "title": "Applied AI Co-Founder / COO (100 % remote) (m/f/d)",
+  "uid": "recruitee:eworgmbh:2894742",
+  "url": "https://ewor.com/o/applied-ai-co-founder-coo-100-remote-mfd-42",
+  "workplace": ""
+ },
  "recruitee:sfors:2733201": {
   "category": "ai",
   "company": "Sfors",
