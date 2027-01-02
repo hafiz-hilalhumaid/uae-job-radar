@@ -5530,27 +5530,6 @@
   "url": "https://careers.tether.io/o/fullstack-engineer-agenticops-100-remote-15",
   "workplace": "Remote"
  },
- "recruitee:tether:2797893": {
-  "category": "software",
-  "closed_at": "2026-11-03T18:25:34+00:00",
-  "company": "Tether",
-  "company_key": "recruitee:tether",
-  "fingerprint": "tether|senior node js software engineer holepunch|uae",
-  "first_seen": "2026-10-26T15:56:23+00:00",
-  "flags": [],
-  "loc_type": "uae",
-  "location": "Remote job",
-  "notified": "digest",
-  "posted_at": "2026-10-26 15:13:40 UTC",
-  "salary": "",
-  "score": 47,
-  "source": "recruitee",
-  "status": "closed",
-  "title": "Senior Node.js Software Engineer - Holepunch (100% Remote, Worldwide)",
-  "uid": "recruitee:tether:2797893",
-  "url": "https://careers.tether.io/o/senior-nodejs-software-engineer-holepunch-100-remote-worldwide-15",
-  "workplace": "Remote"
- },
  "smartrecruiters:DeliveryHero:744000104668570": {
   "category": "software",
   "company": "talabat (Delivery Hero)",
