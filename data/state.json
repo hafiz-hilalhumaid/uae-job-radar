@@ -287,7 +287,7 @@
    "seeded": true
   },
   "ashby:mexdigital": {
-   "fails": 551,
+   "fails": 552,
    "last_error": "NotFound: https://api.ashbyhq.com/posting-api/job-board/mexdigital",
    "seeded": true
   },
@@ -416,7 +416,7 @@
    "seeded": true
   },
   "ashby:syndica": {
-   "fails": 45,
+   "fails": 46,
    "last_error": "NotFound: https://api.ashbyhq.com/posting-api/job-board/syndica",
    "seeded": true
   },
@@ -2564,12 +2564,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 461,
+   "fails": 462,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 585,
+   "fails": 586,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
