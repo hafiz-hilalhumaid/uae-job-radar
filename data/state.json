@@ -287,7 +287,7 @@
    "seeded": true
   },
   "ashby:mexdigital": {
-   "fails": 544,
+   "fails": 545,
    "last_error": "NotFound: https://api.ashbyhq.com/posting-api/job-board/mexdigital",
    "seeded": true
   },
@@ -416,7 +416,7 @@
    "seeded": true
   },
   "ashby:syndica": {
-   "fails": 38,
+   "fails": 39,
    "last_error": "NotFound: https://api.ashbyhq.com/posting-api/job-board/syndica",
    "seeded": true
   },
@@ -2564,12 +2564,12 @@
    "seeded": true
   },
   "workday:parsons/Search": {
-   "fails": 454,
+   "fails": 455,
    "last_error": "RuntimeError: HTTP 429 from https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs",
    "seeded": true
   },
   "workday:unilever/Unilever_Experienced_Professionals": {
-   "fails": 578,
+   "fails": 579,
    "last_error": "RuntimeError: HTTP 429 from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seeded": true
   }
@@ -8867,6 +8867,7 @@
   "ashby:Airwallex:3b77ef83-5a92-45e2-b70f-b1c7be7685c5": "2026-12-06T15:37:35+00:00",
   "ashby:Airwallex:3b909c48-b8d2-4ef3-946f-2e8fe0385c3f": "2026-12-28T01:38:00+00:00",
   "ashby:Airwallex:3c1dff61-21a1-47be-a017-e8c3fa0f20bf": "2026-12-21T15:38:16+00:00",
+  "ashby:Airwallex:3c249883-acf0-4aa1-b325-496eab0ef155": "2027-01-02T05:37:33+00:00",
   "ashby:Airwallex:3c2e4da0-adfa-4382-85a0-5c0fce73ef53": "2026-12-28T01:38:00+00:00",
   "ashby:Airwallex:3c5176fb-6eee-4bf4-8031-36f0528c71a3": "2026-12-07T07:37:36+00:00",
   "ashby:Airwallex:3d3674e2-3139-4728-ba1a-ee340ba066b0": "2026-12-02T16:37:34+00:00",
@@ -12278,6 +12279,7 @@
   "ashby:OpenAI:a6ab3111-7092-4da2-a7a6-71e01351bfda": "2026-11-23T21:37:34+00:00",
   "ashby:OpenAI:a6ae5d2e-7f81-4046-ae43-2c7917c2e7b7": "2027-01-01T02:37:34+00:00",
   "ashby:OpenAI:a6c45d7f-b4ea-40a9-9049-7e1cf5efaf0c": "2026-12-02T09:37:38+00:00",
+  "ashby:OpenAI:a74e9a27-8170-47fd-8326-d2f3375ee697": "2027-01-02T05:37:33+00:00",
   "ashby:OpenAI:a7c93962-2e9c-44ec-98b0-600a9ecff0da": "2026-12-10T18:37:36+00:00",
   "ashby:OpenAI:a80e213f-c592-4337-a410-e5bf94f4e40d": "2026-12-28T01:38:00+00:00",
   "ashby:OpenAI:a8210588-a178-4afe-91e7-1fa2d269d2e8": "2026-11-20T21:37:33+00:00",
@@ -12866,7 +12868,6 @@
   "ashby:Snowflake:326397e8-63fe-4b32-aba3-62b1a732b3c4": "2026-12-21T16:37:57+00:00",
   "ashby:Snowflake:33082967-4ade-4094-a267-9bb670c70ec7": "2026-12-04T21:37:34+00:00",
   "ashby:Snowflake:332bad39-6641-484e-8d0a-5a84e728db5a": "2026-11-23T12:37:46+00:00",
-  "ashby:Snowflake:335e1aa1-9171-480e-8c25-190b1b36fa42": "2026-11-18T04:37:36+00:00",
   "ashby:Snowflake:3413667b-29e0-40d5-846e-d35f8503222d": "2026-12-17T06:37:33+00:00",
   "ashby:Snowflake:34f83a57-280d-4ee6-9f99-bcc06d8ab4ea": "2026-11-26T23:37:34+00:00",
   "ashby:Snowflake:351a3f36-1d15-415d-8ccf-b006ed99f223": "2026-11-30T21:37:34+00:00",
@@ -12929,6 +12930,7 @@
   "ashby:Snowflake:52e962ea-554c-4cea-91fa-29bbc32e6bab": "2026-11-23T16:37:37+00:00",
   "ashby:Snowflake:53062740-a42c-4fd2-8c33-c4d5dbee27bf": "2026-11-20T06:37:41+00:00",
   "ashby:Snowflake:53698ed6-039b-4d20-8f33-b5362a6663ac": "2026-12-19T21:14:57+00:00",
+  "ashby:Snowflake:55154cd9-a506-4912-9083-31a0e5d6df70": "2027-01-02T05:37:33+00:00",
   "ashby:Snowflake:55a792d4-bfae-4446-be45-b1aceee0fd27": "2026-11-24T12:37:36+00:00",
   "ashby:Snowflake:55e9aa63-e7b6-43b7-9ca7-8cc398dbbb00": "2026-12-28T01:38:00+00:00",
   "ashby:Snowflake:56643af8-6fc9-45d2-a8ec-bd142e25dfc8": "2026-12-08T19:37:34+00:00",
@@ -13654,6 +13656,7 @@
   "ashby:airwallex:3b77ef83-5a92-45e2-b70f-b1c7be7685c5": "2026-12-06T15:37:35+00:00",
   "ashby:airwallex:3b909c48-b8d2-4ef3-946f-2e8fe0385c3f": "2026-12-28T01:38:00+00:00",
   "ashby:airwallex:3c1dff61-21a1-47be-a017-e8c3fa0f20bf": "2026-12-21T15:38:16+00:00",
+  "ashby:airwallex:3c249883-acf0-4aa1-b325-496eab0ef155": "2027-01-02T05:37:33+00:00",
   "ashby:airwallex:3c2e4da0-adfa-4382-85a0-5c0fce73ef53": "2026-12-28T01:38:00+00:00",
   "ashby:airwallex:3c5176fb-6eee-4bf4-8031-36f0528c71a3": "2026-12-07T07:37:36+00:00",
   "ashby:airwallex:3d3674e2-3139-4728-ba1a-ee340ba066b0": "2026-12-02T16:37:34+00:00",
@@ -21319,6 +21322,7 @@
   "ashby:openai:a6ab3111-7092-4da2-a7a6-71e01351bfda": "2026-11-23T21:37:34+00:00",
   "ashby:openai:a6ae5d2e-7f81-4046-ae43-2c7917c2e7b7": "2027-01-01T02:37:34+00:00",
   "ashby:openai:a6c45d7f-b4ea-40a9-9049-7e1cf5efaf0c": "2026-12-02T09:37:38+00:00",
+  "ashby:openai:a74e9a27-8170-47fd-8326-d2f3375ee697": "2027-01-02T05:37:33+00:00",
   "ashby:openai:a7c93962-2e9c-44ec-98b0-600a9ecff0da": "2026-12-10T18:37:36+00:00",
   "ashby:openai:a80e213f-c592-4337-a410-e5bf94f4e40d": "2026-12-23T22:37:50+00:00",
   "ashby:openai:a8210588-a178-4afe-91e7-1fa2d269d2e8": "2026-11-20T21:37:33+00:00",
@@ -22468,7 +22472,6 @@
   "ashby:snowflake:326397e8-63fe-4b32-aba3-62b1a732b3c4": "2026-12-21T16:37:57+00:00",
   "ashby:snowflake:33082967-4ade-4094-a267-9bb670c70ec7": "2026-12-04T21:37:34+00:00",
   "ashby:snowflake:332bad39-6641-484e-8d0a-5a84e728db5a": "2026-11-23T12:37:46+00:00",
-  "ashby:snowflake:335e1aa1-9171-480e-8c25-190b1b36fa42": "2026-11-18T04:37:36+00:00",
   "ashby:snowflake:3413667b-29e0-40d5-846e-d35f8503222d": "2026-12-17T06:37:33+00:00",
   "ashby:snowflake:34f83a57-280d-4ee6-9f99-bcc06d8ab4ea": "2026-11-26T23:37:34+00:00",
   "ashby:snowflake:351a3f36-1d15-415d-8ccf-b006ed99f223": "2026-11-30T22:37:37+00:00",
@@ -22531,6 +22534,7 @@
   "ashby:snowflake:52e962ea-554c-4cea-91fa-29bbc32e6bab": "2026-11-23T16:37:37+00:00",
   "ashby:snowflake:53062740-a42c-4fd2-8c33-c4d5dbee27bf": "2026-11-20T06:37:41+00:00",
   "ashby:snowflake:53698ed6-039b-4d20-8f33-b5362a6663ac": "2026-12-19T21:14:57+00:00",
+  "ashby:snowflake:55154cd9-a506-4912-9083-31a0e5d6df70": "2027-01-02T05:37:33+00:00",
   "ashby:snowflake:55a792d4-bfae-4446-be45-b1aceee0fd27": "2026-11-24T12:37:36+00:00",
   "ashby:snowflake:55e9aa63-e7b6-43b7-9ca7-8cc398dbbb00": "2026-12-28T01:38:00+00:00",
   "ashby:snowflake:56643af8-6fc9-45d2-a8ec-bd142e25dfc8": "2026-12-08T19:37:34+00:00",
@@ -28044,7 +28048,6 @@
   "greenhouse:andurilindustries:5299104007": "2027-01-02T03:37:36+00:00",
   "greenhouse:andurilindustries:5299112007": "2026-11-19T13:37:35+00:00",
   "greenhouse:andurilindustries:5299141007": "2026-12-15T19:37:34+00:00",
-  "greenhouse:andurilindustries:5299201007": "2026-11-18T04:37:36+00:00",
   "greenhouse:andurilindustries:5300415007": "2026-12-01T17:37:42+00:00",
   "greenhouse:andurilindustries:5300435007": "2026-11-20T15:37:37+00:00",
   "greenhouse:andurilindustries:5300520007": "2026-11-18T16:37:48+00:00",
@@ -40656,6 +40659,7 @@
   "greenhouse:guidepoint:8943624002": "2027-01-01T20:37:50+00:00",
   "greenhouse:guidepoint:8944956002": "2027-01-01T20:37:50+00:00",
   "greenhouse:guidepoint:8946792002": "2026-11-25T08:37:35+00:00",
+  "greenhouse:guidepoint:8949445002": "2027-01-02T05:37:33+00:00",
   "greenhouse:guidepoint:8950740002": "2026-11-19T19:37:33+00:00",
   "greenhouse:guidepoint:8956066002": "2026-11-20T15:37:37+00:00",
   "greenhouse:guidepoint:8958256002": "2026-12-08T05:37:35+00:00",
@@ -41733,6 +41737,7 @@
   "greenhouse:landor:8358620": "2026-12-21T15:11:35+00:00",
   "greenhouse:landor:8358688": "2026-11-19T15:37:35+00:00",
   "greenhouse:landor:8359538": "2026-12-21T19:37:39+00:00",
+  "greenhouse:landor:8398145": "2027-01-02T05:37:33+00:00",
   "greenhouse:landor:8398450": "2026-11-19T05:37:34+00:00",
   "greenhouse:landor:8399036": "2026-11-18T15:37:36+00:00",
   "greenhouse:landor:8411267": "2026-11-24T16:37:34+00:00",
@@ -51841,6 +51846,7 @@
   "greenhouse:zscaler:5297229007": "2026-12-14T15:37:34+00:00",
   "greenhouse:zscaler:5297237007": "2026-12-01T05:37:36+00:00",
   "greenhouse:zscaler:5297249007": "2026-12-03T15:37:34+00:00",
+  "greenhouse:zscaler:5297253007": "2027-01-02T05:37:33+00:00",
   "greenhouse:zscaler:5297257007": "2026-11-23T22:37:34+00:00",
   "greenhouse:zscaler:5297271007": "2026-11-18T11:37:37+00:00",
   "greenhouse:zscaler:5297273007": "2026-11-18T11:37:37+00:00",
@@ -53162,7 +53168,6 @@
   "lever:jobgether:01e1c58f-acbf-4ccb-b3d7-abc934c29796": "2026-12-23T04:37:53+00:00",
   "lever:jobgether:01ea3d20-6fc7-4259-b5a6-eacdc594d4bc": "2026-11-27T06:37:43+00:00",
   "lever:jobgether:01ea8da0-92f0-42f0-8783-611b4ff9ac9f": "2026-12-23T15:37:43+00:00",
-  "lever:jobgether:01ec4fa5-94c2-4b73-90c9-ae577fd80a4c": "2026-11-18T04:37:36+00:00",
   "lever:jobgether:01ecf0f0-a71b-4a1a-8b33-8ae4f9528ce4": "2026-11-30T15:37:47+00:00",
   "lever:jobgether:01ed7ce2-fa42-4c56-a016-6a1bb81424aa": "2026-12-01T15:37:37+00:00",
   "lever:jobgether:01edcb83-017e-46dc-8d47-c9d2bff2919d": "2026-11-23T14:37:35+00:00",
@@ -61146,7 +61151,6 @@
   "lever:jobgether:64dbd4c9-18d7-4d00-b636-fc6d342fce96": "2026-12-24T05:37:37+00:00",
   "lever:jobgether:64dc6012-43a9-4989-94d6-37f2abc07901": "2026-11-27T06:37:43+00:00",
   "lever:jobgether:64dcf1d3-1a9f-419c-887d-530ddcac6c06": "2026-12-03T09:37:37+00:00",
-  "lever:jobgether:64e1d71a-c35f-47e6-a1fb-14812d162119": "2026-11-18T04:37:36+00:00",
   "lever:jobgether:64e421d0-f0d3-45d5-a5c2-df8ace8a0be6": "2026-12-10T12:37:34+00:00",
   "lever:jobgether:64e5f966-5393-4624-95a1-5958741cf633": "2026-11-25T05:37:46+00:00",
   "lever:jobgether:64ee68b6-7593-45eb-812a-7246b2f2fc2f": "2026-11-25T08:37:35+00:00",
@@ -108045,6 +108049,7 @@
   "workable:unisongroup:017C461D51": "2026-12-17T23:37:07+00:00",
   "workable:unisongroup:0364A53B96": "2026-12-17T23:37:07+00:00",
   "workable:unisongroup:039AD7BD37": "2026-12-18T10:37:43+00:00",
+  "workable:unisongroup:0536322334": "2027-01-02T05:37:33+00:00",
   "workable:unisongroup:06BE73039E": "2026-12-28T05:37:39+00:00",
   "workable:unisongroup:06EC1814C4": "2026-12-28T05:37:39+00:00",
   "workable:unisongroup:072004C496": "2026-12-17T23:37:07+00:00",
