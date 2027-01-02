@@ -988,28 +988,6 @@
   "url": "https://jobs.ashbyhq.com/ziina/fba4d650-5f20-4792-9ae7-472ef447b768",
   "workplace": "OnSite"
  },
- "fantastic:2410501324": {
-  "category": "ai",
-  "closed_at": "2026-11-03T09:37:40+00:00",
-  "company": "Mondia Group",
-  "company_key": "fantastic",
-  "expires": "2026-11-03T09:37:35+00:00",
-  "fingerprint": "mondia|agentic ai agent|dubai",
-  "first_seen": "2026-10-13T09:37:35+00:00",
-  "flags": [],
-  "loc_type": "uae",
-  "location": "Dubai, Dubai, United Arab Emirates",
-  "notified": "instant",
-  "posted_at": "2026-10-13T06:03:39.908",
-  "salary": "",
-  "score": 87,
-  "source": "fantastic/workable",
-  "status": "closed",
-  "title": "Agentic AI Agent",
-  "uid": "fantastic:2410501324",
-  "url": "https://jobs.workable.com/view/mFMVEjArNr6JDLVvQbd84H/agentic-ai-agent-in-dubai-at-mondia-group",
-  "workplace": "On-site"
- },
  "fantastic:2410613363": {
   "category": "fullstack",
   "closed_at": "2026-11-03T12:37:35+00:00",
